@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>شبیه‌سازی روش مماس دکارت</title>
+
+    <link rel="shortcut icon"
+        href="data:image/x-icon;base64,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" />
+    <style>
+        .site-logo {
+            width: 32px;
+            height: 32px;
+            margin-left: 0.5rem;
+            vertical-align: middle;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            /* بهتر است از فونت فارسی مناسب استفاده شود */
+            text-align: center;
+            margin: 15px;
+            direction: rtl;
+            background-color: #f4f4f4;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 850px;
+            /* کمی بزرگتر برای جا دادن همه چیز */
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        canvas {
+            border: 1px solid #ccc;
+            margin: 15px 0;
+            background-color: #fdfdfd;
+            display: block;
+            /* جلوگیری از فضای اضافی زیر کانواس */
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .controls {
+            margin: 20px 0;
+            padding: 15px;
+            background-color: #f0f0f0;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+        }
+
+        .slider-container {
+            margin: 12px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            /* برای نمایش بهتر در صفحه کوچک */
+        }
+
+        label {
+            margin-left: 10px;
+            width: 200px;
+            /* افزایش عرض برای متن فارسی */
+            text-align: left;
+            font-size: 0.9em;
+        }
+
+        input[type="range"] {
+            width: 250px;
+            /* کمی کوچکتر */
+            cursor: pointer;
+        }
+
+        .value-display {
+            width: 60px;
+            /* کمی بزرگتر برای اعداد اعشاری */
+            text-align: center;
+            margin-right: 10px;
+            font-family: monospace;
+            background-color: #eee;
+            padding: 2px 5px;
+            border-radius: 3px;
+            font-size: 0.9em;
+        }
+
+        select {
+            padding: 6px 10px;
+            margin: 10px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            padding: 8px 18px;
+            margin: 8px;
+            background-color: #007bff;
+            /* رنگ آبی بوت‌استرپ */
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 0.9em;
+            transition: background-color 0.2s ease;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+
+        button.stop-btn {
+            background-color: #dc3545;
+            /* قرمز برای توقف */
+        }
+
+        button.stop-btn:hover {
+            background-color: #c82333;
+        }
+
+
+        .info {
+            margin: 20px 0;
+            padding: 15px;
+            background-color: #e9f7fe;
+            border: 1px solid #bce8f1;
+            border-radius: 8px;
+            text-align: right;
+            font-size: 0.95em;
+            line-height: 1.6;
+        }
+
+        .tangent-info {
+            margin-top: 15px;
+            font-weight: bold;
+            min-height: 20px;
+            /* برای جلوگیری از پرش صفحه */
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <a href="sabaat_default_2.html"><img src="chipsylr/2024/12/cropped-symbol.webp" alt="Site Logo"
+                class="site-logo"></a>
+        <h1><a href="decart.html">شبیه‌سازی روش مماس دکارت</a></h1>
+
+        <div class="info">
+            <p>
+                <strong>توضیح:</strong> این شبیه‌سازی، ایده روش مماس دکارت و مفهوم دایره بوسان را نشان می‌دهد.
+                یک دایره کمکی را در نظر بگیرید که از نقطه P روی منحنی عبور می‌کند و مرکز آن (C) در امتداد خط نرمال (خط
+                عمود بر مماس در P) قرار دارد.
+                با تغییر فاصله مرکز C از نقطه P (با استفاده از اسلایدر دوم)، دایره تغییر می‌کند.
+                حالتی که دایره "بهترین مماس" را در نقطه P ایجاد می‌کند (دایره بوسان)، زمانی رخ می‌دهد که فاصله مرکز C تا
+                P برابر با <strong>شعاع انحنای</strong> منحنی در نقطه P باشد.
+                اسلایدر دوم، فاصله C از P در امتداد خط نرمال را کنترل می‌کند. مقدار پیش‌فرض آن برابر شعاع انحنا در نقطه
+                P اولیه است.
+            </p>
+        </div>
+
+        <canvas id="canvas" width="700" height="500"></canvas>
+        <div class="tangent-info" id="tangent-info-display">وضعیت مماس بودن: ...</div>
+
+
+        <div class="controls">
+            <div>
+                <label for="curve-select">انتخاب منحنی:</label>
+                <select id="curve-select">
+                    <option value="parabola">سهمی (y = 0.5x²)</option> <!-- ضریب اضافه شد تا انحنا جالب‌تر شود -->
+                    <option value="cubic">خوابیده (y = x³ - 3x)</option> <!-- تغییر به منحنی جالب‌تر -->
+                    <option value="sine">سینوسی (y = 2sin(x))</option> <!-- افزایش دامنه -->
+                    <option value="ellipse">بیضی (x²/9 + y²/4 = 1)</option> <!-- جایگزین دایره -->
+                </select>
+            </div>
+
+            <div class="slider-container">
+                <label for="point-slider">موقعیت نقطه P روی منحنی (مقدار x):</label>
+                <input type="range" id="point-slider" min="-3" max="3" step="0.05" value="1">
+                <span class="value-display" id="point-value">1.00</span>
+            </div>
+
+            <div class="slider-container">
+                <label for="normal-slider">فاصله مرکز دایره (C) از P روی خط نرمال:</label>
+                <!-- محدوده افزایش یافت و مقدار پیش‌فرض توسط کد تنظیم می‌شود -->
+                <input type="range" id="normal-slider" min="-20" max="20" step="0.1" value="1">
+                <span class="value-display" id="normal-value">1.0</span>
+            </div>
+
+            <button id="animate-btn">شروع انیمیشن</button>
+            <button id="reset-btn">بازنشانی به پیش‌فرض</button>
+        </div>
+    </div>
+
+    <script>
+        // --- تنظیمات کانواس ---
+        const canvas = document.getElementById('canvas');
+        const ctx = canvas.getContext('2d');
+        const width = canvas.width;
+        const height = canvas.height;
+        const originX = width / 2;
+        const originY = height * 0.6; // مرکز کمی پایین‌تر برای نمایش بهتر منحنی‌ها
+        const scale = 40; // مقیاس
+
+        // --- عناصر کنترل ---
+        const pointSlider = document.getElementById('point-slider');
+        const normalSlider = document.getElementById('normal-slider');
+        const pointValue = document.getElementById('point-value');
+        const normalValue = document.getElementById('normal-value');
+        const curveSelect = document.getElementById('curve-select');
+        const animateBtn = document.getElementById('animate-btn');
+        const resetBtn = document.getElementById('reset-btn');
+        const tangentInfoDisplay = document.getElementById('tangent-info-display');
+
+        let animating = false;
+        let animationId = null;
+        let animationDirection = 1; // برای حرکت رفت و برگشتی انیمیشن
+
+        // --- توابع کمکی مختصات ---
+        function toCanvasX(x) { return originX + x * scale; }
+        function toCanvasY(y) { return originY - y * scale; }
+        function fromCanvasX(cx) { return (cx - originX) / scale; }
+        function fromCanvasY(cy) { return (originY - cy) / scale; }
+
+        // --- توابع ریاضی منحنی‌ها و مشتقات ---
+        const curves = {
+            'parabola': {
+                func: x => 0.5 * x * x,
+                deriv: x => x,
+                deriv2: x => 1,
+                range: { min: -4, max: 4 }
+            },
+            'cubic': {
+                func: x => x * x * x / 5 - 1.5 * x, // کمی مقیاس برای نمایش بهتر
+                deriv: x => 3 * x * x / 5 - 1.5,
+                deriv2: x => 6 * x / 5,
+                range: { min: -3.5, max: 3.5 }
+            },
+            'sine': {
+                func: x => 2 * Math.sin(x),
+                deriv: x => 2 * Math.cos(x),
+                deriv2: x => -2 * Math.sin(x),
+                range: { min: -Math.PI * 1.5, max: Math.PI * 1.5 }
+            },
+            'ellipse': { // پارامتری برای سادگی رسم و محاسبه
+                xFunc: t => 3 * Math.cos(t), // x = a*cos(t)
+                yFunc: t => 2 * Math.sin(t), // y = b*sin(t)
+                xDeriv: t => -3 * Math.sin(t),
+                yDeriv: t => 2 * Math.cos(t),
+                xDeriv2: t => -3 * Math.cos(t),
+                yDeriv2: t => -2 * Math.sin(t),
+                // برای بیضی، اسلایدر نقطه P پارامتر t را کنترل می‌کند (0 تا 2pi)
+                range: { min: 0, max: 2 * Math.PI }
+            }
+        };
+
+        function getCurrentCurve() {
+            return curves[curveSelect.value];
+        }
+
+        function getPointP() {
+            const curve = getCurrentCurve();
+            const pVal = parseFloat(pointSlider.value);
+
+            if (curveSelect.value === 'ellipse') {
+                const t = pVal; // Slider controls parameter t
+                return { x: curve.xFunc(t), y: curve.yFunc(t), t: t };
+            } else {
+                const x = pVal; // Slider controls x
+                return { x: x, y: curve.func(x) };
+            }
+        }
+
+        function getDerivatives(p) {
+            const curve = getCurrentCurve();
+            const curveType = curveSelect.value;
+
+            if (curveType === 'ellipse') {
+                const t = p.t;
+                const x_t = curve.xDeriv(t);
+                const y_t = curve.yDeriv(t);
+                const x_tt = curve.xDeriv2(t);
+                const y_tt = curve.yDeriv2(t);
+
+                // dy/dx = (dy/dt) / (dx/dt)
+                const dydx = (x_t === 0) ? Infinity : y_t / x_t;
+
+                // d2y/dx2 = [ (d/dt)(dy/dx) ] / (dx/dt)
+                // (d/dt)(dy/dx) = (y_tt * x_t - y_t * x_tt) / (x_t)^2
+                let d2ydx2 = 0;
+                if (x_t !== 0) {
+                    const numerator = (y_tt * x_t - y_t * x_tt);
+                    const denominator = Math.pow(x_t, 3);
+                    d2ydx2 = (denominator === 0) ? Infinity : numerator / denominator;
+                } else {
+                    d2ydx2 = Infinity; // Vertical tangent
+                }
+                return { yPrime: dydx, yDoublePrime: d2ydx2 };
+
+            } else {
+                const x = p.x;
+                const yPrime = curve.deriv(x);
+                const yDoublePrime = curve.deriv2(x);
+                return { yPrime, yDoublePrime };
+            }
+        }
+
+
+        function getRadiusOfCurvature(yPrime, yDoublePrime) {
+            if (Math.abs(yDoublePrime) < 1e-9 || !isFinite(yPrime) || !isFinite(yDoublePrime)) {
+                return Infinity; // شعاع بی‌نهایت (خط راست یا نقطه عطف)
+            }
+            const numerator = Math.pow(1 + yPrime * yPrime, 1.5);
+            const R = Math.abs(numerator / yDoublePrime);
+            return R > 1000 ? Infinity : R; // محدود کردن شعاع بزرگ
+        }
+
+        function getNormalVector(yPrime) {
+            let nx, ny;
+            if (!isFinite(yPrime)) { // Tangent is vertical
+                nx = 1; ny = 0;
+            } else if (Math.abs(yPrime) < 1e-9) { // Tangent is horizontal
+                nx = 0; ny = 1;
+            } else {
+                // Normal vector is (-y', 1)
+                nx = -yPrime;
+                ny = 1;
+            }
+            // Normalize
+            const len = Math.sqrt(nx * nx + ny * ny);
+            if (len === 0) return { x: 0, y: 1 }; // Default if length is zero
+            return { x: nx / len, y: ny / len };
+        }
+
+
+        // --- توابع رسم ---
+
+        function drawAxes() {
+            ctx.save();
+            ctx.strokeStyle = '#ccc';
+            ctx.lineWidth = 1;
+            // محور X
+            ctx.beginPath();
+            ctx.moveTo(0, originY);
+            ctx.lineTo(width, originY);
+            ctx.stroke();
+            // محور Y
+            ctx.beginPath();
+            ctx.moveTo(originX, 0);
+            ctx.lineTo(originX, height);
+            ctx.stroke();
+
+            // Ticks and labels (optional - simplified)
+            ctx.fillStyle = '#aaa';
+            ctx.font = '10px Arial';
+            for (let x = -10; x <= 10; x++) {
+                if (x !== 0) ctx.fillText(x, toCanvasX(x), originY + 15);
+            }
+            for (let y = -10; y <= 10; y++) {
+                if (y !== 0) ctx.fillText(y, originX + 5, toCanvasY(y) + 4);
+            }
+            ctx.restore();
+        }
+
+        function drawCurve() {
+            const curve = getCurrentCurve();
+            ctx.save();
+            ctx.strokeStyle = '#0077CC';
+            ctx.lineWidth = 2;
+            ctx.beginPath();
+
+            if (curveSelect.value === 'ellipse') {
+                const steps = 200;
+                for (let i = 0; i <= steps; i++) {
+                    const t = (i / steps) * 2 * Math.PI;
+                    const x = curve.xFunc(t);
+                    const y = curve.yFunc(t);
+                    if (i === 0) ctx.moveTo(toCanvasX(x), toCanvasY(y));
+                    else ctx.lineTo(toCanvasX(x), toCanvasY(y));
+                }
+            } else {
+                const minDrawX = fromCanvasX(0);
+                const maxDrawX = fromCanvasX(width);
+                const steps = 400;
+                let firstPoint = true;
+                for (let i = 0; i <= steps; i++) {
+                    const x = minDrawX + (maxDrawX - minDrawX) * i / steps;
+                    try {
+                        const y = curve.func(x);
+                        if (isFinite(y)) {
+                            const cy = toCanvasY(y);
+                            // Only draw points within reasonable canvas bounds
+                            if (cy > -50 && cy < height + 50) {
+                                if (firstPoint) {
+                                    ctx.moveTo(toCanvasX(x), cy);
+                                    firstPoint = false;
+                                } else {
+                                    ctx.lineTo(toCanvasX(x), cy);
+                                }
+                            } else {
+                                // If point goes out of bounds, start a new line segment when it comes back
+                                firstPoint = true;
+                            }
+                        } else {
+                            firstPoint = true;
+                        }
+                    } catch (e) { firstPoint = true; }
+                }
+            }
+            ctx.stroke();
+            ctx.restore();
+        }
+
+        function drawPointP(p) {
+            ctx.save();
+            ctx.fillStyle = 'black'; // '#FF3366';
+            ctx.beginPath();
+            ctx.arc(toCanvasX(p.x), toCanvasY(p.y), 5, 0, 2 * Math.PI);
+            ctx.fill();
+            ctx.fillStyle = 'black';
+            ctx.font = '12px Arial';
+            ctx.fillText('P', toCanvasX(p.x) + 10, toCanvasY(p.y) - 10);
+            ctx.restore();
+        }
+
+        function drawTangentLine(p, yPrime) {
+            if (!isFinite(yPrime)) { // Vertical tangent
+                ctx.save();
+                ctx.strokeStyle = '#FF9900';
+                ctx.lineWidth = 1;
+                ctx.setLineDash([4, 2]);
+                ctx.beginPath();
+                ctx.moveTo(toCanvasX(p.x), 0);
+                ctx.lineTo(toCanvasX(p.x), height);
+                ctx.stroke();
+                ctx.restore();
+                return;
+            }
+
+            const b = p.y - yPrime * p.x;
+            const x1 = fromCanvasX(0);
+            const y1 = yPrime * x1 + b;
+            const x2 = fromCanvasX(width);
+            const y2 = yPrime * x2 + b;
+
+            ctx.save();
+            ctx.strokeStyle = '#FF9900'; // Orange
+            ctx.lineWidth = 1;
+            ctx.setLineDash([4, 2]);
+            ctx.beginPath();
+            ctx.moveTo(toCanvasX(x1), toCanvasY(y1));
+            ctx.lineTo(toCanvasX(x2), toCanvasY(y2));
+            ctx.stroke();
+            ctx.restore();
+        }
+
+        function drawNormalLineAndCenter(p, normalVec) {
+            const d = parseFloat(normalSlider.value); // Distance from slider
+            const centerX = p.x + d * normalVec.x;
+            const centerY = p.y + d * normalVec.y;
+
+            // Draw Normal line segment from P to C
+            ctx.save();
+            ctx.strokeStyle = '#33CC33'; // Green
+            ctx.lineWidth = 1;
+            ctx.setLineDash([3, 3]);
+            ctx.beginPath();
+            ctx.moveTo(toCanvasX(p.x), toCanvasY(p.y));
+            ctx.lineTo(toCanvasX(centerX), toCanvasY(centerY));
+            ctx.stroke();
+
+            // Draw Center C
+            ctx.fillStyle = 'red'; // '#6633CC'; // Purple
+            ctx.beginPath();
+            ctx.arc(toCanvasX(centerX), toCanvasY(centerY), 5, 0, 2 * Math.PI);
+            ctx.fill();
+            ctx.fillStyle = 'black';
+            ctx.font = '12px Arial';
+            ctx.fillText('C', toCanvasX(centerX) + 10, toCanvasY(centerY) - 10);
+            ctx.restore();
+
+            return { x: centerX, y: centerY };
+        }
+
+        function drawCircle(center, p) {
+            const dx = center.x - p.x;
+            const dy = center.y - p.y;
+            // Radius should be the absolute distance controlled by the slider
+            const radius = Math.abs(parseFloat(normalSlider.value)); // Use slider value for radius
+
+            if (radius < 1e-3 || radius > 1000) return; // Avoid drawing tiny or huge circles
+
+            ctx.save();
+            ctx.strokeStyle = '#9933CC'; // Purple
+            ctx.lineWidth = 1.5;
+            // Optional: make osculating circle thicker/different color
+            const currentRadiusOfCurvature = getRadiusOfCurvature(getDerivatives(p).yPrime, getDerivatives(p).yDoublePrime);
+            if (Math.abs(radius - currentRadiusOfCurvature) < 0.05) { // Tolerance for exact match
+                ctx.strokeStyle = '#FF00FF'; // Magenta for osculating circle
+                ctx.lineWidth = 2.5;
+            }
+
+            ctx.beginPath();
+            ctx.arc(toCanvasX(center.x), toCanvasY(center.y), radius * scale, 0, 2 * Math.PI);
+            ctx.stroke();
+            ctx.restore();
+        }
+
+        function showTangentInfo(p) {
+            const { yPrime, yDoublePrime } = getDerivatives(p);
+            const radiusOfCurvature = getRadiusOfCurvature(yPrime, yDoublePrime);
+            const currentDistance = parseFloat(normalSlider.value);
+
+            let status = "";
+            let color = "black";
+
+            if (!isFinite(radiusOfCurvature)) {
+                status = `نقطه P (${p.x.toFixed(2)}, ${p.y.toFixed(2)}): انحنا صفر (خط مستقیم یا نقطه عطف). شعاع انحنا: ∞`;
+                color = "#666";
+            } else {
+                const tolerance = 0.05 + Math.abs(currentDistance * 0.01); // Tolerance based on distance
+                if (Math.abs(Math.abs(currentDistance) - radiusOfCurvature) < tolerance) {
+                    status = `فاصله |C-P| ≈ شعاع انحنا (${radiusOfCurvature.toFixed(2)}): دایره بوسان (مماس)`;
+                    color = "green";
+                } else if (Math.abs(currentDistance) < radiusOfCurvature) {
+                    status = `فاصله |C-P| (${Math.abs(currentDistance).toFixed(2)}) < شعاع انحنا (${radiusOfCurvature.toFixed(2)})`;
+                    color = "blue";
+                } else {
+                    status = `فاصله |C-P| (${Math.abs(currentDistance).toFixed(2)}) > شعاع انحنا (${radiusOfCurvature.toFixed(2)})`;
+                    color = "orange";
+                }
+            }
+
+            tangentInfoDisplay.textContent = status;
+            tangentInfoDisplay.style.color = color;
+        }
+
+
+        // --- شبیه‌سازی اصلی ---
+
+        function drawSimulation() {
+            ctx.clearRect(0, 0, width, height); // Clear canvas
+            drawAxes();
+            drawCurve();
+
+            const p = getPointP();
+            // Validate point P
+            if (!isFinite(p.x) || !isFinite(p.y)) {
+                tangentInfoDisplay.textContent = "نقطه P خارج از محدوده معتبر است.";
+                tangentInfoDisplay.style.color = "red";
+                return; // Stop drawing if P is invalid
+            }
+
+            const { yPrime, yDoublePrime } = getDerivatives(p);
+
+            // Stop if derivatives are problematic (e.g., division by zero in calculation)
+            if (!isFinite(yPrime) && !isFinite(yDoublePrime) && curveSelect.value !== 'ellipse') { // Allow infinite yPrime for vertical tangents
+                tangentInfoDisplay.textContent = "مشتقات در این نقطه قابل محاسبه نیستند.";
+                tangentInfoDisplay.style.color = "red";
+                return;
+            }
+
+
+            drawPointP(p);
+            drawTangentLine(p, yPrime);
+            const normalVec = getNormalVector(yPrime);
+            const center = drawNormalLineAndCenter(p, normalVec);
+            drawCircle(center, p);
+            showTangentInfo(p); // Update status text
+        }
+
+        // --- مدیریت رویدادها و انیمیشن ---
+
+        function updateDisplayValues() {
+            pointValue.textContent = parseFloat(pointSlider.value).toFixed(3); // یا ۳
+            normalValue.textContent = parseFloat(normalSlider.value).toFixed(3); // یا ۳
+        }
+
+        function setDefaultNormalSlider() {
+            const p = getPointP();
+            const { yPrime, yDoublePrime } = getDerivatives(p);
+            const R = getRadiusOfCurvature(yPrime, yDoublePrime);
+
+            // Set slider value to R, considering the sign convention might matter
+            // Let's default to positive R. If R is infinite, set to a reasonable default.
+            let defaultVal = isFinite(R) ? R : 5.0;
+
+            // Adjust based on convexity/concavity?
+            // Normal vector points towards center of curvature.
+            // Center_y = Py + (1+y'^2)/y''. If y'' > 0 (concave up), center is above P.
+            // Our normal vector (nx, ny) = (-y'/len, 1/len). For y''>0, ny is positive (up).
+            // So positive distance 'd' usually moves C "upwards" along normal.
+            if (yDoublePrime < 0) { // Concave down, center is "below" P along normal
+                //defaultVal = -Math.abs(defaultVal); // Set to negative if needed
+            }
+            // Clamp default value to slider range just in case
+            defaultVal = Math.max(parseFloat(normalSlider.min), Math.min(parseFloat(normalSlider.max), defaultVal));
+
+
+            normalSlider.value = defaultVal.toFixed(3); // Set the actual slider
+            updateDisplayValues(); // Update the text display
+        }
+
+        pointSlider.addEventListener('input', () => {
+            // When point P changes, recalculate the default normal distance (radius of curvature)
+            setDefaultNormalSlider();
+            drawSimulation();
+        });
+
+        normalSlider.addEventListener('input', () => {
+            updateDisplayValues();
+            drawSimulation();
+        });
+
+        curveSelect.addEventListener('change', () => {
+            const curve = getCurrentCurve();
+            pointSlider.min = curve.range.min;
+            pointSlider.max = curve.range.max;
+            // Reset point slider to a reasonable value within the new range if needed
+            let currentPVal = parseFloat(pointSlider.value);
+            if (currentPVal < curve.range.min || currentPVal > curve.range.max) {
+                pointSlider.value = (curve.range.min + curve.range.max) / 2; // Go to middle
+            }
+
+            setDefaultNormalSlider(); // Set normal slider based on new curve/point
+            drawSimulation();
+        });
+
+
+        function animate() {
+            if (!animating) return;
+
+            let value = parseFloat(normalSlider.value);
+            const min = parseFloat(normalSlider.min);
+            const max = parseFloat(normalSlider.max);
+            const step = 0.1 * animationDirection; // Control speed/direction
+
+            value += step;
+
+            // Reverse direction at boundaries
+            if (value >= max || value <= min) {
+                animationDirection *= -1;
+                value = Math.max(min, Math.min(max, value)); // Clamp value
+            }
+
+            normalSlider.value = value.toFixed(1);
+            updateDisplayValues();
+            drawSimulation();
+
+            animationId = requestAnimationFrame(animate);
+        }
+
+        animateBtn.addEventListener('click', () => {
+            if (animating) {
+                animating = false;
+                cancelAnimationFrame(animationId);
+                animateBtn.textContent = 'شروع انیمیشن';
+                animateBtn.classList.remove('stop-btn');
+            } else {
+                animating = true;
+                animationDirection = 1; // Start moving in positive direction
+                animate();
+                animateBtn.textContent = 'توقف انیمیشن';
+                animateBtn.classList.add('stop-btn');
+            }
+        });
+
+        resetBtn.addEventListener('click', () => {
+            curveSelect.value = 'parabola'; // Default curve
+            const curve = getCurrentCurve(); // Get default curve settings
+            pointSlider.min = curve.range.min;
+            pointSlider.max = curve.range.max;
+            pointSlider.value = 1; // Default point x=1
+
+            // Stop animation if running
+            if (animating) {
+                animating = false;
+                cancelAnimationFrame(animationId);
+                animateBtn.textContent = 'شروع انیمیشن';
+                animateBtn.classList.remove('stop-btn');
+            }
+
+            // Set default normal slider AFTER setting curve and point
+            setDefaultNormalSlider();
+            drawSimulation();
+        });
+
+        // --- اجرای اولیه ---
+        setDefaultNormalSlider(); // Set initial normal slider value based on defaults
+        drawSimulation();
+
+    </script>
+    <script defer
+        src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015"
+        integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ=="
+        data-cf-beacon='{"rayId":"942a83d04a4f18ef","version":"2025.4.0-1-g37f21b1","r":1,"token":"71658ff74578441c97c09a1b68594270","serverTiming":{"name":{"cfExtPri":true,"cfL4":true,"cfSpeedBrain":true,"cfCacheStatus":true}}}'
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

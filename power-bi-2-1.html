@@ -1,0 +1,1663 @@
+<!doctype html>
+<html dir="rtl" lang="fa-IR" class="no-js" itemtype="https://schema.org/Blog" itemscope>
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+	<title>بخش ۱ از 3:مبانی پیشرفتهٔ تحلیل زمان، اتصال به منابع خارجی (اکسل، وب، PDF) و الحاق کوئری‌ها (Append) &#8211; ثبات</title>
+<meta name='robots' content='max-image-preview:large' />
+<link rel="alternate" type="application/rss+xml" title="ثبات &raquo; خوراک" href="feed/feed.html" />
+			<script>document.documentElement.classList.remove( 'no-js' );</script>
+			<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="wp-json/oembed/1.0/embed_73.json" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="wp-json/oembed/1.0/embed_73.xml" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--color--theme-palette-1: var(--global-palette1);--wp--preset--color--theme-palette-2: var(--global-palette2);--wp--preset--color--theme-palette-3: var(--global-palette3);--wp--preset--color--theme-palette-4: var(--global-palette4);--wp--preset--color--theme-palette-5: var(--global-palette5);--wp--preset--color--theme-palette-6: var(--global-palette6);--wp--preset--color--theme-palette-7: var(--global-palette7);--wp--preset--color--theme-palette-8: var(--global-palette8);--wp--preset--color--theme-palette-9: var(--global-palette9);--wp--preset--color--theme-palette-10: var(--global-palette10);--wp--preset--color--theme-palette-11: var(--global-palette11);--wp--preset--color--theme-palette-12: var(--global-palette12);--wp--preset--color--theme-palette-13: var(--global-palette13);--wp--preset--color--theme-palette-14: var(--global-palette14);--wp--preset--color--theme-palette-15: var(--global-palette15);--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: var(--global-font-size-small);--wp--preset--font-size--medium: var(--global-font-size-medium);--wp--preset--font-size--large: var(--global-font-size-large);--wp--preset--font-size--x-large: 42px;--wp--preset--font-size--larger: var(--global-font-size-larger);--wp--preset--font-size--xxlarge: var(--global-font-size-xxlarge);--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:root { --wp--style--global--content-size: var(--global-calc-content-width);--wp--style--global--wide-size: var(--global-calc-wide-content-width); }:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){font-style: inherit;font-weight: inherit;letter-spacing: inherit;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-theme-palette-1-color{color: var(--wp--preset--color--theme-palette-1) !important;}.has-theme-palette-2-color{color: var(--wp--preset--color--theme-palette-2) !important;}.has-theme-palette-3-color{color: var(--wp--preset--color--theme-palette-3) !important;}.has-theme-palette-4-color{color: var(--wp--preset--color--theme-palette-4) !important;}.has-theme-palette-5-color{color: var(--wp--preset--color--theme-palette-5) !important;}.has-theme-palette-6-color{color: var(--wp--preset--color--theme-palette-6) !important;}.has-theme-palette-7-color{color: var(--wp--preset--color--theme-palette-7) !important;}.has-theme-palette-8-color{color: var(--wp--preset--color--theme-palette-8) !important;}.has-theme-palette-9-color{color: var(--wp--preset--color--theme-palette-9) !important;}.has-theme-palette-10-color{color: var(--wp--preset--color--theme-palette-10) !important;}.has-theme-palette-11-color{color: var(--wp--preset--color--theme-palette-11) !important;}.has-theme-palette-12-color{color: var(--wp--preset--color--theme-palette-12) !important;}.has-theme-palette-13-color{color: var(--wp--preset--color--theme-palette-13) !important;}.has-theme-palette-14-color{color: var(--wp--preset--color--theme-palette-14) !important;}.has-theme-palette-15-color{color: var(--wp--preset--color--theme-palette-15) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-theme-palette-1-background-color{background-color: var(--wp--preset--color--theme-palette-1) !important;}.has-theme-palette-2-background-color{background-color: var(--wp--preset--color--theme-palette-2) !important;}.has-theme-palette-3-background-color{background-color: var(--wp--preset--color--theme-palette-3) !important;}.has-theme-palette-4-background-color{background-color: var(--wp--preset--color--theme-palette-4) !important;}.has-theme-palette-5-background-color{background-color: var(--wp--preset--color--theme-palette-5) !important;}.has-theme-palette-6-background-color{background-color: var(--wp--preset--color--theme-palette-6) !important;}.has-theme-palette-7-background-color{background-color: var(--wp--preset--color--theme-palette-7) !important;}.has-theme-palette-8-background-color{background-color: var(--wp--preset--color--theme-palette-8) !important;}.has-theme-palette-9-background-color{background-color: var(--wp--preset--color--theme-palette-9) !important;}.has-theme-palette-10-background-color{background-color: var(--wp--preset--color--theme-palette-10) !important;}.has-theme-palette-11-background-color{background-color: var(--wp--preset--color--theme-palette-11) !important;}.has-theme-palette-12-background-color{background-color: var(--wp--preset--color--theme-palette-12) !important;}.has-theme-palette-13-background-color{background-color: var(--wp--preset--color--theme-palette-13) !important;}.has-theme-palette-14-background-color{background-color: var(--wp--preset--color--theme-palette-14) !important;}.has-theme-palette-15-background-color{background-color: var(--wp--preset--color--theme-palette-15) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-theme-palette-1-border-color{border-color: var(--wp--preset--color--theme-palette-1) !important;}.has-theme-palette-2-border-color{border-color: var(--wp--preset--color--theme-palette-2) !important;}.has-theme-palette-3-border-color{border-color: var(--wp--preset--color--theme-palette-3) !important;}.has-theme-palette-4-border-color{border-color: var(--wp--preset--color--theme-palette-4) !important;}.has-theme-palette-5-border-color{border-color: var(--wp--preset--color--theme-palette-5) !important;}.has-theme-palette-6-border-color{border-color: var(--wp--preset--color--theme-palette-6) !important;}.has-theme-palette-7-border-color{border-color: var(--wp--preset--color--theme-palette-7) !important;}.has-theme-palette-8-border-color{border-color: var(--wp--preset--color--theme-palette-8) !important;}.has-theme-palette-9-border-color{border-color: var(--wp--preset--color--theme-palette-9) !important;}.has-theme-palette-10-border-color{border-color: var(--wp--preset--color--theme-palette-10) !important;}.has-theme-palette-11-border-color{border-color: var(--wp--preset--color--theme-palette-11) !important;}.has-theme-palette-12-border-color{border-color: var(--wp--preset--color--theme-palette-12) !important;}.has-theme-palette-13-border-color{border-color: var(--wp--preset--color--theme-palette-13) !important;}.has-theme-palette-14-border-color{border-color: var(--wp--preset--color--theme-palette-14) !important;}.has-theme-palette-15-border-color{border-color: var(--wp--preset--color--theme-palette-15) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-larger-font-size{font-size: var(--wp--preset--font-size--larger) !important;}.has-xxlarge-font-size{font-size: var(--wp--preset--font-size--xxlarge) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+<link rel='stylesheet' id='mcp-styles-css' href='lystoowh/curses/style.css' media='all' />
+<style id="mehdi-hoore-about-css-inline-css">
+/* Mehdi Hoore About Plugin Styles */
+.mehdi-hoore-about-container { font-family: "Vazirmatn", sans-serif; background-color: #FDFBF8; color: #4A4A4A; padding: 2rem; max-width: 1200px; margin: 0 auto; }
+.mh-header { text-align: center; margin-bottom: 3rem; }
+.mh-main-title { font-size: 3rem; font-weight: 700; color: #333; margin-bottom: 0.5rem; }
+.mh-subtitle { font-size: 1.125rem; color: #666; }
+.mh-navigation { position: sticky; top: 0; background: rgba(253, 251, 248, 0.9); backdrop-filter: blur(8px); z-index: 10; margin-bottom: 2.5rem; border-bottom: 1px solid #eee; padding: 1rem 0; }
+.mh-nav-container { display: flex; justify-content: center; gap: 2rem; }
+.mh-tab { cursor: pointer; padding-bottom: 8px; transition: all 0.3s ease; color: #666; text-decoration: none; border-bottom: 2px solid transparent; }
+.mh-tab:hover { color: #333; text-decoration: none; }
+.mh-active-tab { border-bottom-color: #C0A080; color: #333; font-weight: 600; }
+.mh-content-section { display: none; }
+.mh-content-section.mh-active { display: block; animation: fadeIn 0.5s ease-in-out; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+.mh-manifesto-container { background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); border: 1px solid #eee; }
+.mh-section-title { font-size: 1.5rem; font-weight: 600; color: #333; margin-bottom: 1rem; text-align: center; }
+.mh-manifesto-quote { border-right: 4px solid #C0A080; padding-right: 1rem; font-style: italic; color: #666; }
+.mh-quote-footer { margin-top: 1rem; font-size: 0.875rem; }
+.mh-quote-footer a { color: #C0A080; text-decoration: none; }
+.mh-quote-footer a:hover { text-decoration: underline; }
+.mh-section-header { text-align: center; margin-bottom: 2.5rem; }
+.mh-section-main-title { font-size: 2rem; font-weight: 700; color: #333; }
+.mh-section-subtitle { color: #666; margin-top: 0.5rem; }
+.mh-journey-content { background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); border: 1px solid #eee; }
+.mh-journey-text { margin-bottom: 1.5rem; color: #555; line-height: 1.8; }
+.mh-certifications-title { font-size: 1.25rem; font-weight: 600; color: #333; margin-bottom: 1rem; border-bottom: 1px solid #eee; padding-bottom: 0.5rem; }
+.mh-certifications-content { display: flex; flex-direction: column; gap: 0.5rem; }
+.mh-education-item { padding: 1rem; background: #f9f9f9; border-radius: 6px; }
+.mh-education-title { font-weight: 600; }
+.mh-accordion-toggle { width: 100%; text-align: right; padding: 1rem; background: #f1f1f1; border: none; border-radius: 6px; font-weight: 600; display: flex; justify-content: space-between; align-items: center; cursor: pointer; transition: background 0.3s ease; }
+.mh-accordion-toggle:hover { background: #e8e8e8; }
+.mh-accordion-icon { transform: rotate(0deg); transition: transform 0.3s ease; }
+.mh-accordion-content { max-height: 0; overflow: hidden; transition: max-height 0.5s ease-out; }
+.mh-certifications-list { list-style: disc inside; padding: 1rem; background: white; border: 1px solid #eee; border-radius: 0 0 6px 6px; margin: 0; }
+.mh-certifications-list li { margin-bottom: 0.5rem; }
+.mh-translations-section { margin-bottom: 3rem; }
+.mh-subsection-title { font-size: 1.5rem; font-weight: 600; color: #333; margin-bottom: 1.5rem; text-align: center; }
+.mh-translations-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; }
+.mh-translation-card { background: white; padding: 1.5rem; border-radius: 8px; text-align: center; border: 1px solid #eee; transition: transform 0.3s ease, box-shadow 0.3s ease; cursor: pointer; }
+.mh-translation-card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
+.mh-translation-title { font-weight: 700; font-size: 1.125rem; margin-bottom: 0.5rem; }
+.mh-translation-author { font-size: 0.875rem; color: #666; margin-bottom: 0.5rem; }
+.mh-translation-publisher { font-size: 0.75rem; color: #999; }
+.mh-projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; }
+.mh-project-card { background: white; padding: 1.5rem; border-radius: 8px; cursor: pointer; border: 1px solid #eee; transition: transform 0.3s ease, box-shadow 0.3s ease; text-align: center; }
+.mh-project-card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
+.mh-project-icon { font-size: 2.5rem; margin-bottom: 1rem; }
+.mh-project-title { font-weight: 700; font-size: 1.125rem; margin-bottom: 0.5rem; }
+.mh-project-description { font-size: 0.875rem; color: #666; }
+.mh-thinker-content { background: white; padding: 2rem; border-radius: 8px; display: flex; align-items: center; gap: 2rem; border: 1px solid #eee; flex-direction: column; }
+@media (min-width: 768px) { .mh-thinker-content { flex-direction: row; } }
+.mh-youtube-section { flex: 1; text-align: center; }
+@media (min-width: 768px) { .mh-youtube-section { text-align: right; } }
+.mh-youtube-title { font-size: 1.5rem; font-weight: 700; color: #333; margin-bottom: 0.75rem; }
+.mh-youtube-description { color: #666; margin-bottom: 1.5rem; line-height: 1.6; }
+.mh-youtube-link { display: inline-block; background: #C0A080; color: white; font-weight: 600; padding: 0.75rem 1.5rem; border-radius: 6px; text-decoration: none; transition: background 0.3s ease; }
+.mh-youtube-link:hover { background: rgba(192, 160, 128, 0.9); color: white; text-decoration: none; }
+.mh-youtube-icon { flex-shrink: 0; }
+.mh-play-button { width: 8rem; height: 8rem; background: #f0f0f0; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 3rem; color: #666; }
+.mh-connect-header { text-align: center; margin-bottom: 2rem; }
+.mh-connect-links { display: flex; justify-content: center; gap: 3rem; }
+.mh-connect-link { text-align: center; color: #666; text-decoration: none; transition: color 0.3s ease; }
+.mh-connect-link:hover { color: #C0A080; text-decoration: none; }
+.mh-connect-icon { font-size: 2.5rem; }
+.mh-connect-label { margin-top: 0.25rem; font-size: 0.875rem; }
+.mh-modal-backdrop { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.6); z-index: 1000; display: flex; align-items: center; justify-content: center; }
+.mh-modal-content { background: white; padding: 2rem; border-radius: 8px; max-width: 500px; width: 90%; }
+.mh-modal-title { font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; }
+.mh-modal-description { color: #666; margin-bottom: 1.5rem; line-height: 1.6; }
+.mh-modal-buttons { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.mh-modal-link { display: inline-block; background: #C0A080; color: white; font-weight: 600; padding: 0.75rem 1.25rem; border-radius: 6px; text-decoration: none; transition: background 0.3s ease; flex-grow: 1; text-align: center; }
+.mh-modal-link:hover { background: rgba(192, 160, 128, 0.9); color: white; text-decoration: none; }
+.mh-modal-close { padding: 0.75rem 1.25rem; background: #f0f0f0; border: none; border-radius: 6px; cursor: pointer; transition: background 0.3s ease; }
+.mh-modal-close:hover { background: #e0e0e0; }
+.mh-book-modal-content { display: flex; flex-direction: column; gap: 1.5rem; background: white; padding: 2rem; border-radius: 8px; max-width: 800px; width: 90%; max-height: 90vh; overflow-y: auto; }
+@media (min-width: 768px) { .mh-book-modal-content { flex-direction: row; } }
+.mh-modal-book-cover { width: 100%; max-width: 250px; height: auto; object-fit: cover; border-radius: 8px; margin: 0 auto; flex-shrink: 0; }
+.mh-modal-book-details { flex-grow: 1; }
+.mh-hidden { display: none !important; }
+@media (max-width: 768px) { .mh-main-title { font-size: 2rem; } .mh-nav-container { gap: 1rem; flex-wrap: wrap; } .mh-translations-grid, .mh-projects-grid { grid-template-columns: 1fr; } .mh-connect-links { gap: 2rem; } }
+/*# sourceURL=mehdi-hoore-about-css-inline-css */
+</style>
+<style id="jetpack-stats-inline-css">
+img#wpstats{display:none}
+/*# sourceURL=jetpack-stats-inline-css */
+</style>
+<link rel='stylesheet' id='searchbox-style-css' href='lystoowh/searchbox/searchbox.css' media='all' />
+<link rel='stylesheet' id='kadence-style-css' href='stetsoaf/style.css' media='all' />
+<link rel='stylesheet' id='sabaat-child-style-css' href='xeglisti/style.css' media='all' />
+<link rel='stylesheet' id='vazirmatn-font-css' href='https://sabaat.ir/xeglisti/fonts/vazirmatn.css?ver=1.0.0' media='all' />
+<link rel='stylesheet' id='kadence-global-css' href='stetsoaf/assets/css/global.min.css' media='all' />
+<style id="kadence-global-inline-css">
+/* Kadence Base CSS */
+:root{--global-palette1:#3182CE;--global-palette2:#2B6CB0;--global-palette3:#1A202C;--global-palette4:#2D3748;--global-palette5:#4A5568;--global-palette6:#718096;--global-palette7:#EDF2F7;--global-palette8:#F7FAFC;--global-palette9:#FFFFFF;--global-palette10:oklch(from var(--global-palette1) calc(l + 0.10 * (1 - l)) calc(c * 1.00) calc(h + 180) / 100%);--global-palette11:#13612e;--global-palette12:#1159af;--global-palette13:#b82105;--global-palette14:#f7630c;--global-palette15:#f5a524;--global-palette9rgb:255, 255, 255;--global-palette-highlight:var(--global-palette1);--global-palette-highlight-alt:var(--global-palette2);--global-palette-highlight-alt2:var(--global-palette9);--global-palette-btn-bg:var(--global-palette1);--global-palette-btn-bg-hover:var(--global-palette2);--global-palette-btn:var(--global-palette9);--global-palette-btn-hover:var(--global-palette9);--global-palette-btn-sec-bg:var(--global-palette7);--global-palette-btn-sec-bg-hover:var(--global-palette2);--global-palette-btn-sec:var(--global-palette3);--global-palette-btn-sec-hover:var(--global-palette9);--global-body-font-family:Vazirmatn, sans-serif;--global-heading-font-family:inherit;--global-primary-nav-font-family:inherit;--global-fallback-font:sans-serif;--global-display-fallback-font:sans-serif;--global-content-width:1290px;--global-content-wide-width:calc(1290px + 230px);--global-content-narrow-width:842px;--global-content-edge-padding:1.5rem;--global-content-boxed-padding:2rem;--global-calc-content-width:calc(1290px - var(--global-content-edge-padding) - var(--global-content-edge-padding) );--wp--style--global--content-size:var(--global-calc-content-width);}.wp-site-blocks{--global-vw:calc( 100vw - ( 0.5 * var(--scrollbar-offset)));}body{background:var(--global-palette8);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;}body, input, select, optgroup, textarea{font-style:normal;font-weight:900;font-size:17px;line-height:1.6;font-family:var(--global-body-font-family);color:var(--global-palette4);}.content-bg, body.content-style-unboxed .site{background:var(--global-palette9);}h1,h2,h3,h4,h5,h6{font-family:var(--global-heading-font-family);}h1{font-weight:700;font-size:32px;line-height:1.5;color:var(--global-palette3);}h2{font-weight:700;font-size:28px;line-height:1.5;color:var(--global-palette3);}h3{font-weight:700;font-size:24px;line-height:1.5;color:var(--global-palette3);}h4{font-weight:700;font-size:22px;line-height:1.5;color:var(--global-palette4);}h5{font-weight:700;font-size:20px;line-height:1.5;color:var(--global-palette4);}h6{font-weight:700;font-size:18px;line-height:1.5;color:var(--global-palette5);}.entry-hero .kadence-breadcrumbs, .entry-hero .search-form{font-style:normal;font-weight:900;font-size:18px;font-family:Vazirmatn, sans-serif;}.entry-hero .kadence-breadcrumbs{max-width:1290px;}.site-container, .site-header-row-layout-contained, .site-footer-row-layout-contained, .entry-hero-layout-contained, .comments-area, .alignfull > .wp-block-cover__inner-container, .alignwide > .wp-block-cover__inner-container{max-width:var(--global-content-width);}.content-width-narrow .content-container.site-container, .content-width-narrow .hero-container.site-container{max-width:var(--global-content-narrow-width);}@media all and (min-width: 1520px){.wp-site-blocks .content-container  .alignwide{margin-left:-115px;margin-right:-115px;width:unset;max-width:unset;}}@media all and (min-width: 1102px){.content-width-narrow .wp-site-blocks .content-container .alignwide{margin-left:-130px;margin-right:-130px;width:unset;max-width:unset;}}.content-style-boxed .wp-site-blocks .entry-content .alignwide{margin-left:calc( -1 * var( --global-content-boxed-padding ) );margin-right:calc( -1 * var( --global-content-boxed-padding ) );}.content-area{margin-top:5rem;margin-bottom:5rem;}@media all and (max-width: 1024px){.content-area{margin-top:3rem;margin-bottom:3rem;}}@media all and (max-width: 767px){.content-area{margin-top:2rem;margin-bottom:2rem;}}@media all and (max-width: 1024px){:root{--global-content-boxed-padding:2rem;}}@media all and (max-width: 767px){:root{--global-content-boxed-padding:1.5rem;}}.entry-content-wrap{padding:2rem;}@media all and (max-width: 1024px){.entry-content-wrap{padding:2rem;}}@media all and (max-width: 767px){.entry-content-wrap{padding:1.5rem;}}.entry.single-entry{box-shadow:0px 15px 15px -10px rgba(0,0,0,0.05);}.entry.loop-entry{box-shadow:0px 15px 15px -10px rgba(0,0,0,0.05);}.loop-entry .entry-content-wrap{padding:2rem;}@media all and (max-width: 1024px){.loop-entry .entry-content-wrap{padding:2rem;}}@media all and (max-width: 767px){.loop-entry .entry-content-wrap{padding:1.5rem;}}button, .button, .wp-block-button__link, input[type="button"], input[type="reset"], input[type="submit"], .fl-button, .elementor-button-wrapper .elementor-button, .wc-block-components-checkout-place-order-button, .wc-block-cart__submit{box-shadow:0px 0px 0px -7px rgba(0,0,0,0);}button:hover, button:focus, button:active, .button:hover, .button:focus, .button:active, .wp-block-button__link:hover, .wp-block-button__link:focus, .wp-block-button__link:active, input[type="button"]:hover, input[type="button"]:focus, input[type="button"]:active, input[type="reset"]:hover, input[type="reset"]:focus, input[type="reset"]:active, input[type="submit"]:hover, input[type="submit"]:focus, input[type="submit"]:active, .elementor-button-wrapper .elementor-button:hover, .elementor-button-wrapper .elementor-button:focus, .elementor-button-wrapper .elementor-button:active, .wc-block-cart__submit:hover{box-shadow:0px 15px 25px -7px rgba(0,0,0,0.1);}.kb-button.kb-btn-global-outline.kb-btn-global-inherit{padding-top:calc(px - 2px);padding-right:calc(px - 2px);padding-bottom:calc(px - 2px);padding-left:calc(px - 2px);}@media all and (min-width: 1025px){.transparent-header .entry-hero .entry-hero-container-inner{padding-top:80px;}}@media all and (max-width: 1024px){.mobile-transparent-header .entry-hero .entry-hero-container-inner{padding-top:80px;}}@media all and (max-width: 767px){.mobile-transparent-header .entry-hero .entry-hero-container-inner{padding-top:80px;}}#kt-scroll-up-reader, #kt-scroll-up{border-radius:0px 0px 0px 0px;bottom:30px;font-size:1.2em;padding:0.4em 0.4em 0.4em 0.4em;}#kt-scroll-up-reader.scroll-up-side-right, #kt-scroll-up.scroll-up-side-right{right:30px;}#kt-scroll-up-reader.scroll-up-side-left, #kt-scroll-up.scroll-up-side-left{left:30px;}.comment-metadata a:not(.comment-edit-link), .comment-body .edit-link:before{display:none;}
+/* Kadence Header CSS */
+@media all and (max-width: 1024px){.mobile-transparent-header #masthead{position:absolute;left:0px;right:0px;z-index:100;}.kadence-scrollbar-fixer.mobile-transparent-header #masthead{right:var(--scrollbar-offset,0);}.mobile-transparent-header #masthead, .mobile-transparent-header .site-top-header-wrap .site-header-row-container-inner, .mobile-transparent-header .site-main-header-wrap .site-header-row-container-inner, .mobile-transparent-header .site-bottom-header-wrap .site-header-row-container-inner{background:transparent;}.site-header-row-tablet-layout-fullwidth, .site-header-row-tablet-layout-standard{padding:0px;}}@media all and (min-width: 1025px){.transparent-header #masthead{position:absolute;left:0px;right:0px;z-index:100;}.transparent-header.kadence-scrollbar-fixer #masthead{right:var(--scrollbar-offset,0);}.transparent-header #masthead, .transparent-header .site-top-header-wrap .site-header-row-container-inner, .transparent-header .site-main-header-wrap .site-header-row-container-inner, .transparent-header .site-bottom-header-wrap .site-header-row-container-inner{background:transparent;}}.site-branding a.brand img{max-width:28px;}.site-branding a.brand img.svg-logo-image{width:28px;}.site-branding{padding:0px 0px 0px 0px;}.site-branding .site-title{font-weight:700;font-size:26px;line-height:1.2;color:var(--global-palette3);}#masthead, #masthead .kadence-sticky-header.item-is-fixed:not(.item-at-start):not(.site-header-row-container):not(.site-main-header-wrap), #masthead .kadence-sticky-header.item-is-fixed:not(.item-at-start) > .site-header-row-container-inner{background:#ffffff;}.site-main-header-inner-wrap{min-height:80px;}.header-navigation[class*="header-navigation-style-underline"] .header-menu-container.primary-menu-container>ul>li>a:after{width:calc( 100% - 1.2em);}.main-navigation .primary-menu-container > ul > li.menu-item > a{padding-left:calc(1.2em / 2);padding-right:calc(1.2em / 2);padding-top:0.6em;padding-bottom:0.6em;color:var(--global-palette5);}.main-navigation .primary-menu-container > ul > li.menu-item .dropdown-nav-special-toggle{right:calc(1.2em / 2);}.main-navigation .primary-menu-container > ul > li.menu-item > a:hover{color:var(--global-palette-highlight);}.main-navigation .primary-menu-container > ul > li.menu-item.current-menu-item > a{color:var(--global-palette3);}.header-navigation .header-menu-container ul ul.sub-menu, .header-navigation .header-menu-container ul ul.submenu{background:var(--global-palette3);box-shadow:0px 2px 13px 0px rgba(0,0,0,0.1);}.header-navigation .header-menu-container ul ul li.menu-item, .header-menu-container ul.menu > li.kadence-menu-mega-enabled > ul > li.menu-item > a{border-bottom:1px solid rgba(255,255,255,0.1);border-radius:0px 0px 0px 0px;}.header-navigation .header-menu-container ul ul li.menu-item > a{width:200px;padding-top:1em;padding-bottom:1em;color:var(--global-palette8);font-size:12px;}.header-navigation .header-menu-container ul ul li.menu-item > a:hover{color:var(--global-palette9);background:var(--global-palette4);border-radius:0px 0px 0px 0px;}.header-navigation .header-menu-container ul ul li.menu-item.current-menu-item > a{color:var(--global-palette9);background:var(--global-palette4);border-radius:0px 0px 0px 0px;}.mobile-toggle-open-container .menu-toggle-open, .mobile-toggle-open-container .menu-toggle-open:focus{color:var(--global-palette5);padding:0.4em 0.6em 0.4em 0.6em;font-size:14px;}.mobile-toggle-open-container .menu-toggle-open.menu-toggle-style-bordered{border:1px solid currentColor;}.mobile-toggle-open-container .menu-toggle-open .menu-toggle-icon{font-size:20px;}.mobile-toggle-open-container .menu-toggle-open:hover, .mobile-toggle-open-container .menu-toggle-open:focus-visible{color:var(--global-palette-highlight);}.mobile-navigation ul li{font-size:14px;}.mobile-navigation ul li a{padding-top:1em;padding-bottom:1em;}.mobile-navigation ul li > a, .mobile-navigation ul li.menu-item-has-children > .drawer-nav-drop-wrap{color:var(--global-palette8);}.mobile-navigation ul li.current-menu-item > a, .mobile-navigation ul li.current-menu-item.menu-item-has-children > .drawer-nav-drop-wrap{color:var(--global-palette-highlight);}.mobile-navigation ul li.menu-item-has-children .drawer-nav-drop-wrap, .mobile-navigation ul li:not(.menu-item-has-children) a{border-bottom:1px solid rgba(255,255,255,0.1);}.mobile-navigation:not(.drawer-navigation-parent-toggle-true) ul li.menu-item-has-children .drawer-nav-drop-wrap button{border-left:1px solid rgba(255,255,255,0.1);}#mobile-drawer .drawer-header .drawer-toggle{padding:0.6em 0.15em 0.6em 0.15em;font-size:24px;}
+/* Kadence Footer CSS */
+.site-bottom-footer-inner-wrap{padding-top:30px;padding-bottom:30px;grid-column-gap:30px;}.site-bottom-footer-inner-wrap .widget{margin-bottom:30px;}.site-bottom-footer-inner-wrap .site-footer-section:not(:last-child):after{right:calc(-30px / 2);}
+/*# sourceURL=kadence-global-inline-css */
+</style>
+<link rel='stylesheet' id='kadence-rtl-css' href='stetsoaf/assets/css/rtl.min.css' media='all' />
+<link rel='stylesheet' id='kadence-header-css' href='stetsoaf/assets/css/header.min.css' media='all' />
+<link rel='stylesheet' id='kadence-content-css' href='stetsoaf/assets/css/content.min.css' media='all' />
+<style id="kadence-content-inline-css">
+.posted-on, .posted-by, .comments-link { clip: rect(1px, 1px, 1px, 1px); height: 1px; position: absolute; overflow: hidden; width: 1px; }
+/*# sourceURL=kadence-content-inline-css */
+</style>
+<link rel='stylesheet' id='kadence-related-posts-css' href='stetsoaf/assets/css/related-posts.min.css' media='all' />
+<link rel='stylesheet' id='kad-splide-css' href='stetsoaf/assets/css/kadence-splide.min.css' media='all' />
+<link rel='stylesheet' id='kadence-footer-css' href='stetsoaf/assets/css/footer.min.css' media='all' />
+<script id="jquery-core-js" src="aphoocoa/js/jquery/jquery.min.js"></script>
+<script id="jquery-migrate-js" src="aphoocoa/js/jquery/jquery-migrate.min.js"></script>
+<script id="mehdi-hoore-about-js-js-after">
+document.addEventListener("DOMContentLoaded", function () {
+    // --- Tabs Logic ---
+    const tabsContainer = document.querySelector("#mh-nav-tabs");
+    if (tabsContainer) {
+        const tabs = tabsContainer.querySelectorAll(".mh-tab");
+        const sections = document.querySelectorAll(".mh-content-section");
+        tabs.forEach(tab => {
+            tab.addEventListener("click", function (e) {
+                e.preventDefault();
+                tabs.forEach(t => t.classList.remove("mh-active-tab"));
+                this.classList.add("mh-active-tab");
+                const targetId = this.getAttribute("data-target");
+                sections.forEach(section => {
+                    section.classList.toggle("mh-active", section.id === targetId);
+                });
+            });
+        });
+    }
+
+    // --- Accordion Logic ---
+    const accordionToggle = document.querySelector(".mh-accordion-toggle");
+    if (accordionToggle) {
+        accordionToggle.addEventListener("click", function() {
+            const content = this.nextElementSibling;
+            const icon = this.querySelector(".mh-accordion-icon");
+            if (content.style.maxHeight) {
+                content.style.maxHeight = null;
+                icon.style.transform = "rotate(0deg)";
+            } else {
+                content.style.maxHeight = content.scrollHeight + "px";
+                icon.style.transform = "rotate(180deg)";
+            }
+        });
+    }
+
+    // --- Projects Modal Logic ---
+    const projects = [{ title: "تحلیل فلسفه هگل", description: "ابزاری برای تحلیل و کاوش در مفاهیم پیچیده و ساختارهای منطقی فلسفه‌ی هگل.", link: "https://stahl.aihoore.ir", icon: "🧠" }, { title: "موتور جستجوی مفهومی", description: "یک موتور جستجوی تخصصی برای یافتن مفاهیم و ارتباطات در میان آثار هگل.", link: "https://philo.aihoore.ir", icon: "🔍" }, { title: "نقشه آسمان شب", description: "یک ابزار تعاملی برای رصدگران و منجمان آماتور جهت شناسایی اجرام آسمانی.", link: "https://nse.aihoore.ir", icon: "🔭" }, { title: "موقعیت سیارات", description: "نمایش زنده و دقیق موقعیت سیارات منظومه شمسی برای علاقه‌مندان به نجوم.", link: "https://planets.aihoore.ir", icon: "🪐" }, { title: "تقویم فارسی (PCalendar)", description: "پروژه پایان‌نامه کارشناسی؛ یک اپلیکیشن دسکتاپ ویندوز با #C برای نمایش تقویم فارسی.", link: "https://github.com/mehdihoore/PCalendar", icon: "📅" }];
+    const projectsGrid = document.getElementById("mh-projects-grid");
+    const projectModal = document.getElementById("mh-project-modal");
+    if (projectsGrid && projectModal) {
+        const modalTitle = document.getElementById("mh-modal-title");
+        const modalDescription = document.getElementById("mh-modal-description");
+        const modalLink = document.getElementById("mh-modal-link");
+        const modalClose = document.getElementById("mh-modal-close");
+        projects.forEach(project => {
+            const card = document.createElement("div");
+            card.className = "mh-project-card";
+            card.innerHTML = `<div class="mh-project-icon">${project.icon}</div><h4 class="mh-project-title">${project.title}</h4><p class="mh-project-description">برای جزئیات کلیک کنید</p>`;
+            card.addEventListener("click", () => {
+                modalTitle.textContent = project.title;
+                modalDescription.textContent = project.description;
+                modalLink.href = project.link;
+                projectModal.classList.remove("mh-hidden");
+            });
+            projectsGrid.appendChild(card);
+        });
+        modalClose.addEventListener("click", () => projectModal.classList.add("mh-hidden"));
+        projectModal.addEventListener("click", (e) => {
+            if (e.target === projectModal) projectModal.classList.add("mh-hidden");
+        });
+    }
+
+    // --- Book Modal Logic ---
+    const bookCards = document.querySelectorAll(".mh-translation-card");
+    const bookModal = document.getElementById("mh-book-modal");
+    if (bookCards.length > 0 && bookModal) {
+        const bookModalTitle = document.getElementById("mh-book-modal-title");
+        const bookModalImage = document.getElementById("mh-book-modal-image");
+        const bookModalDescription = document.getElementById("mh-book-modal-description");
+        const bookModalLink = document.getElementById("mh-book-modal-link");
+        const bookModalClose = document.getElementById("mh-book-modal-close");
+        bookCards.forEach(card => {
+            card.addEventListener("click", () => {
+                const title = card.querySelector(".mh-translation-title").textContent;
+                const imageSrc = card.dataset.image;
+                const description = card.dataset.description;
+                const link = card.dataset.link;
+                if (description && link && imageSrc) {
+                    bookModalTitle.textContent = title;
+                    bookModalImage.src = imageSrc;
+                    bookModalDescription.textContent = description;
+                    bookModalLink.href = link;
+                    bookModal.classList.remove("mh-hidden");
+                }
+            });
+        });
+        bookModalClose.addEventListener("click", () => bookModal.classList.add("mh-hidden"));
+        bookModal.addEventListener("click", (e) => {
+            if (e.target === bookModal) bookModal.classList.add("mh-hidden");
+        });
+    }
+});
+//# sourceURL=mehdi-hoore-about-js-js-after
+</script>
+<link rel="https://api.w.org/" href="wp-json/wp-json.html" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="xmlrpc.xml" />
+<link rel="canonical" href="power-bi-2-1.html" />
+<link rel='shortlink' href='https://sabaat.ir/?p=2828' />
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet"><meta name="description" content="بخش ۱ از 3: مبانی پیشرفتهٔ تحلیل زمان، اتصال به منابع خارجی (اکسل، وب، PDF) و الحاق کوئری‌ها (Append) ویکی مطالعاتی جامع: تحلیل داده و ابزار پاور کوئری (Power Query) در اکسل جلسهٔ دوم (فایل ۱ از ۳) | استخراج منحنی S از P6، مدیریت جامع تاریخ و زمان، استخراج داده از وب و PDF،&hellip;" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="بخش ۱ از ۳:مبانی پیشرفتهٔ تحلیل زمان، اتصال به منابع خارجی (اکسل، وب، PDF) و الحاق کوئری‌ها (Append)" />
+<meta property="og:url" content="https://sabaat.ir/courses/power-bi-2-1/" />
+<meta property="og:description" content="بخش ۱ از 3: مبانی پیشرفتهٔ تحلیل زمان، اتصال به منابع خارجی (اکسل، وب، PDF) و الحاق کوئری‌ها (Append) ویکی مطالعاتی جامع: تحلیل داده و ابزار پاور کوئری (Power Query) در اکسل جلسهٔ دوم (فایل ۱ از ۳)…" />
+<meta property="article:published_time" content="2026-10-14T06:00:46+00:00" />
+<meta property="article:modified_time" content="2026-10-14T09:34:51+00:00" />
+<meta property="og:site_name" content="ثبات" />
+<meta property="og:image" content="https://sabaat.ir/chipsylr/2024/12/cropped-symbol-1.webp" />
+<meta property="og:image:width" content="540" />
+<meta property="og:image:height" content="559" />
+<meta property="og:image:alt" content="" />
+<meta property="og:locale" content="fa_IR" />
+<meta name="twitter:text:title" content="بخش ۱ از ۳:مبانی پیشرفتهٔ تحلیل زمان، اتصال به منابع خارجی (اکسل، وب، PDF) و الحاق کوئری‌ها (Append)" />
+<meta name="twitter:image" content="https://sabaat.ir/chipsylr/2022/09/cropped-icon-copy-512-270x270.jpg" />
+<meta name="twitter:card" content="summary" />
+<link rel='stylesheet' id='kadence-fonts-gfonts-css' href='https://fonts.googleapis.com/css?family=Vazirmatn:900,700&#038;display=swap' media='all' />
+<link rel="icon" href="chipsylr/2022/09/cropped-icon-copy-512-32x32.jpg" sizes="32x32" />
+<link rel="icon" href="chipsylr/2022/09/cropped-icon-copy-512-192x192.jpg" sizes="192x192" />
+<link rel="apple-touch-icon" href="chipsylr/2022/09/cropped-icon-copy-512-180x180.jpg" />
+<meta name="msapplication-TileImage" content="https://sabaat.ir/chipsylr/2022/09/cropped-icon-copy-512-270x270.jpg" />
+<style id="wp-custom-css">
+/* Power BI lesson footer — paste in: Appearance > Customize > Additional CSS */
+.pbf{--ink:#17233a;--ink2:#2b3a57;--sun:#f2c811;--line:#e3e7ee;--bg:#f6f8fb;direction:rtl;text-align:right;max-width:980px;margin:40px auto 0;color:var(--ink);line-height:1.8}
+.pbf *{box-sizing:border-box}
+.pbf-progress{display:flex;align-items:center;gap:14px;margin-bottom:14px;font-size:.95rem;color:#39465f}
+.pbf-bar{flex:1;height:8px;background:var(--line);border-radius:99px;overflow:hidden}
+.pbf-bar i{display:block;height:100%;background:var(--sun);border-radius:99px}
+.pbf-nav{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:stretch}
+.pbf a.pbf-btn{display:flex;align-items:center;gap:12px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px 18px;text-decoration:none;color:var(--ink);transition:border-color .2s,box-shadow .2s,transform .2s}
+.pbf a.pbf-btn:hover,.pbf a.pbf-btn:focus-visible{border-color:var(--ink2);box-shadow:0 4px 14px rgba(23,35,58,.12);transform:translateY(-2px)}
+.pbf a.pbf-btn:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.pbf-btn small{display:block;font-size:.82rem;color:#5b6881;line-height:1.5}
+.pbf-btn b{display:block;font-size:1.02rem;line-height:1.5}
+.pbf-ic{flex:0 0 auto;width:36px;height:36px;border-radius:50%;background:var(--sun);display:flex;align-items:center;justify-content:center}
+.pbf-ic svg{width:18px;height:18px;stroke:var(--ink);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.pbf-next{justify-content:flex-end;text-align:left}
+.pbf-next .pbf-txt{text-align:left}
+.pbf a.pbf-index{background:var(--ink);color:#fff;border-color:var(--ink);justify-content:center;font-weight:600;white-space:nowrap}
+.pbf a.pbf-index:hover,.pbf a.pbf-index:focus-visible{border-color:var(--ink);background:var(--ink2)}
+.pbf a.pbf-index .pbf-ic{background:transparent}
+.pbf a.pbf-index .pbf-ic svg{stroke:var(--sun)}
+.pbf-end{display:flex;align-items:center;justify-content:flex-end;padding:14px 18px;border:1px dashed var(--line);border-radius:12px;color:#5b6881;font-size:.95rem}
+@media(max-width:720px){
+.pbf-nav{grid-template-columns:1fr}
+.pbf a.pbf-index{order:3}
+.pbf-next{justify-content:flex-start}
+}
+@media(prefers-reduced-motion:reduce){.pbf a.pbf-btn{transition:none}.pbf a.pbf-btn:hover{transform:none}}
+.pbf-p1{width:6%}
+.pbf-p2{width:11%}
+.pbf-p3{width:17%}
+.pbf-p4{width:22%}
+.pbf-p5{width:28%}
+.pbf-p6{width:33%}
+.pbf-p7{width:39%}
+.pbf-p8{width:44%}
+.pbf-p9{width:50%}
+.pbf-p10{width:56%}
+.pbf-p11{width:61%}
+.pbf-p12{width:67%}
+.pbf-p13{width:72%}
+.pbf-p14{width:78%}
+.pbf-p15{width:83%}
+.pbf-p16{width:89%}
+.pbf-p17{width:94%}
+.pbf-p18{width:100%}
+</style>
+</head>
+<body class="rtl wp-singular course-template-default single single-course postid-2828 wp-custom-logo wp-embed-responsive wp-theme-kadence wp-child-theme-kadence-child-theme footer-on-bottom animate-body-popup hide-focus-outline link-style-standard content-title-style-normal content-width-normal content-style-boxed content-vertical-padding-show non-transparent-header mobile-non-transparent-header date-hidden author-hidden comment-hidden">
+<div id="wrapper" class="site wp-site-blocks">
+			<a class="skip-link screen-reader-text scroll-ignore" href="power-bi-2-1.html#main">بازگشت به محتوا</a>
+		<header id="masthead" class="site-header" role="banner" itemtype="https://schema.org/WPHeader" itemscope>
+	<div id="main-header" class="site-header-wrap">
+		<div class="site-header-inner-wrap"
+				>
+			<div class="site-header-upper-wrap">
+				<div class="site-header-upper-inner-wrap"
+								>
+					<div class="site-main-header-wrap site-header-row-container site-header-focus-item site-header-row-layout-standard" data-section="kadence_customizer_header_main"
+>
+	<div class="site-header-row-container-inner">
+				<div class="site-container">
+			<div class="site-main-header-inner-wrap site-header-row site-header-row-has-sides site-header-row-no-center">
+									<div class="site-header-main-section-left site-header-section site-header-section-left">
+						<div class="site-header-item site-header-focus-item" data-section="title_tagline">
+	<div class="site-branding branding-layout-standard"><a class="brand has-logo-image" href="sabaat_default_2.html" rel="home"><img width="540" height="559" src="chipsylr/2024/12/cropped-symbol-1.webp" class="custom-logo" alt="ثبات" decoding="async" fetchpriority="high" srcset="https://sabaat.ir/chipsylr/2024/12/cropped-symbol-1.webp 540w, https://sabaat.ir/chipsylr/2024/12/cropped-symbol-1-290x300.webp 290w" sizes="(max-width: 540px) 100vw, 540px" /><div class="site-title-wrap"><p class="site-title">ثبات</p></div></a></div></div>
+					</div>
+																	<div class="site-header-main-section-right site-header-section site-header-section-right">
+						<div class="site-header-item site-header-focus-item site-header-item-main-navigation header-navigation-layout-stretch-false header-navigation-layout-fill-stretch-false" data-section="kadence_customizer_primary_navigation">
+		<nav id="site-navigation" class="main-navigation header-navigation hover-to-open nav--toggle-sub header-navigation-style-standard header-navigation-dropdown-animation-none" role="navigation" aria-label="اصلی">
+			<div class="primary-menu-container header-menu-container">
+	<ul id="primary-menu" class="menu"><li id="menu-item-2257" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-2257"><a href="sabaat_default_2.html">خانه</a></li>
+<li id="menu-item-1984" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-1984"><a href="ai.html" title="آخرین مقالات منتشر شده در این وبسایت"><span class="nav-drop-title-wrap">آخرین مقالات<span class="dropdown-nav-toggle"><span class="kadence-svg-iconset svg-baseline"><svg aria-hidden="true" class="kadence-svg-icon kadence-arrow-down-svg" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><title>بازکردن</title><path d="M5.293 9.707l6 6c0.391 0.391 1.024 0.391 1.414 0l6-6c0.391-0.391 0.391-1.024 0-1.414s-1.024-0.391-1.414 0l-5.293 5.293-5.293-5.293c-0.391-0.391-1.024-0.391-1.414 0s-0.391 1.024 0 1.414z"></path>
+				</svg></span></span></span></a>
+<ul class="sub-menu">
+	<li id="menu-item-2743" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2743"><a href="closing-europes-dynamism-deficit-carl-benedikt-frey.html" title="پویایی اقتصادی اروپا">جبران کسری پویایی در اروپا؛ کالبدشکافی تصلب اقتصادی قاره سبز | کارل بندیکت فری</a></li>
+	<li id="menu-item-1978" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1978"><a href="generative-ai-and-the-future-of-work.html">هوش مصنوعی تولیدکننده و آینده کار: یک بازنگری</a></li>
+	<li id="menu-item-2236" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-2236"><a href="understanding-the-limitations-ofllms.html">محدودیت‌های مدل‌های بزرگ زبانی در استدلال ریاضی( یا چرا مدل های زبانی قادر به ایجاد استدلال نیستند؟)</a></li>
+</ul>
+</li>
+<li id="menu-item-2130" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-has-children menu-item-2130"><a href="chatbot.html"><span class="nav-drop-title-wrap">رباتها<span class="dropdown-nav-toggle"><span class="kadence-svg-iconset svg-baseline"><svg aria-hidden="true" class="kadence-svg-icon kadence-arrow-down-svg" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><title>بازکردن</title><path d="M5.293 9.707l6 6c0.391 0.391 1.024 0.391 1.414 0l6-6c0.391-0.391 0.391-1.024 0-1.414s-1.024-0.391-1.414 0l-5.293 5.293-5.293-5.293c-0.391-0.391-1.024-0.391-1.414 0s-0.391 1.024 0 1.414z"></path>
+				</svg></span></span></span></a>
+<ul class="sub-menu">
+	<li id="menu-item-2254" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-2254"><a href="chatbot.html" title="رباتی برای تحقیق درباره متون کانت، هگل، فروید و لکان">ربات دستیار تحقیق روی کتابهای هگل</a></li>
+	<li id="menu-item-2114" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2114"><a href="nebula_ai.html" title="این ربات به شما امکان مکالمه به زبان انگلیسی و در هر موردی با مدل لاما 3 را می‌دهد.">Nebula AI</a></li>
+	<li id="menu-item-2190" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2190"><a href="image-generator.html" title="تبدیل متن به عکس">Image generator</a></li>
+	<li id="menu-item-2194" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2194"><a href="translate-ai.html" title="ترجمه متون از چند زبان به چند زبان با استفاده از هوش مصنوعی مترجم">Translate AI</a></li>
+</ul>
+</li>
+<li id="menu-item-1077" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-1077"><a href="کانت.html"><span class="nav-drop-title-wrap">مقالات کانت<span class="dropdown-nav-toggle"><span class="kadence-svg-iconset svg-baseline"><svg aria-hidden="true" class="kadence-svg-icon kadence-arrow-down-svg" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><title>بازکردن</title><path d="M5.293 9.707l6 6c0.391 0.391 1.024 0.391 1.414 0l6-6c0.391-0.391 0.391-1.024 0-1.414s-1.024-0.391-1.414 0l-5.293 5.293-5.293-5.293c-0.391-0.391-1.024-0.391-1.414 0s-0.391 1.024 0 1.414z"></path>
+				</svg></span></span></span></a>
+<ul class="sub-menu">
+	<li id="menu-item-2240" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-2240"><a href="نقدهای-اولیه-هگل-بر-کانت.html">نقدهای اولیه هگل بر کانت</a></li>
+</ul>
+</li>
+<li id="menu-item-2514" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-2514"><a href="kant/kant.html"><span class="nav-drop-title-wrap">صفحه کانت<span class="dropdown-nav-toggle"><span class="kadence-svg-iconset svg-baseline"><svg aria-hidden="true" class="kadence-svg-icon kadence-arrow-down-svg" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><title>بازکردن</title><path d="M5.293 9.707l6 6c0.391 0.391 1.024 0.391 1.414 0l6-6c0.391-0.391 0.391-1.024 0-1.414s-1.024-0.391-1.414 0l-5.293 5.293-5.293-5.293c-0.391-0.391-1.024-0.391-1.414 0s-0.391 1.024 0 1.414z"></path>
+				</svg></span></span></span></a>
+<ul class="sub-menu">
+	<li id="menu-item-2582" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2582"><a href="kant/kant-glossary.html">واژه نامه سنجش خرد ناب</a></li>
+</ul>
+</li>
+<li id="menu-item-1085" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-1085"><a href="books.html"><span class="nav-drop-title-wrap">کتاب<span class="dropdown-nav-toggle"><span class="kadence-svg-iconset svg-baseline"><svg aria-hidden="true" class="kadence-svg-icon kadence-arrow-down-svg" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><title>بازکردن</title><path d="M5.293 9.707l6 6c0.391 0.391 1.024 0.391 1.414 0l6-6c0.391-0.391 0.391-1.024 0-1.414s-1.024-0.391-1.414 0l-5.293 5.293-5.293-5.293c-0.391-0.391-1.024-0.391-1.414 0s-0.391 1.024 0 1.414z"></path>
+				</svg></span></span></span></a>
+<ul class="sub-menu">
+	<li id="menu-item-2695" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2695"><a href="the-development-of-modern-logic.html">تکوین و تحول منطق جدید</a></li>
+	<li id="menu-item-2032" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2032"><a target="_blank" href="der-gedanke-eine-logische-untersuchung.html" title="Frege,  Eine logische Untersuchung">اندیشه: یک بررسی منطقی(Der Gedanke. Eine logische Untersuchung) گوتلوب فرگه(Gottlob Frege)</a></li>
+	<li id="menu-item-1423" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1423"><a href="peirces-theory-of-abduction-fann.html">نظریه استنتاج بهترین تبیین پیرس (PEIRCE’S THEORY OF ABDUCTION) نوشته K. T. FANN</a></li>
+	<li id="menu-item-1456" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1456"><a href="speculation-within-and-about-science.html">گمان‌ورزی در و درباره علم نوشته پیتر آچینستاین (Speculation: Within and About Science (۲۰۱۸), Peter Achinstein)</a></li>
+	<li id="menu-item-1523" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1523"><a href="discourse-ethics-notes-on-a-program-of-philosophical-justification.html">اخلاق گفتمان: یادداشت‌هایی درباره برنامه‌ای برای توجیه فلسفی- یورگن هابرماس</a></li>
+	<li id="menu-item-1783" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1783"><a href="a-theory-of-practicaldiscourse.html">نظریه کاربست گفتمان رابرت الکسی (A THEORY OF PRACTICALDISCOURSE-ROBERT ALEXY)</a></li>
+	<li id="menu-item-1724" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1724"><a href="mctaggarts-paradox.html">پارادوکس مک‌تاگرت (McTaggart’s Paradox)</a></li>
+	<li id="menu-item-2239" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-2239"><a href="1957.html">تن- هرمان اشمیتس</a></li>
+</ul>
+</li>
+<li id="menu-item-1117" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-1117"><a href="تکنولوژی.html"><span class="nav-drop-title-wrap">تکنولوژی-مهندسی<span class="dropdown-nav-toggle"><span class="kadence-svg-iconset svg-baseline"><svg aria-hidden="true" class="kadence-svg-icon kadence-arrow-down-svg" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><title>بازکردن</title><path d="M5.293 9.707l6 6c0.391 0.391 1.024 0.391 1.414 0l6-6c0.391-0.391 0.391-1.024 0-1.414s-1.024-0.391-1.414 0l-5.293 5.293-5.293-5.293c-0.391-0.391-1.024-0.391-1.414 0s-0.391 1.024 0 1.414z"></path>
+				</svg></span></span></span></a>
+<ul class="sub-menu">
+	<li id="menu-item-1510" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1510"><a href="https://list.aihoore.ir/">لیست گذر از بسته‌گی</a></li>
+	<li id="menu-item-1118" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1118"><a href="برنامه-نویسی.html">برنامه نویسی</a></li>
+	<li id="menu-item-1511" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1511"><a href="https://stahl.aihoore.ir/">جدول اشتال آنلاین</a></li>
+	<li id="menu-item-1122" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1122"><a href="myip.html" title="نرم افزارهای دسکتاپی که برای کارهای مختلف نوشته‌ام">دانلود نرم افزار</a></li>
+	<li id="menu-item-1116" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1116"><a href="ستاره-شناسی.html">ستاره شناسی</a></li>
+	<li id="menu-item-1582" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1582"><a href="https://vg.aihoore.ir/" title="SSTP Servers + OPENVPN">سایت vpngate.net</a></li>
+	<li id="menu-item-1583" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1583"><a href="https://evt.aihoore.ir/" title="لیست سرورهای SSTP برگرفته از سایت vpngate">لیست SSTP</a></li>
+	<li id="menu-item-1585" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1585"><a href="https://github.com/mehdihoore/lengthstable">لیسپ برای اتوکد</a></li>
+	<li id="menu-item-1667" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1667"><a href="یک-vpn-برای-همه-دیوایسها.html">یک VPN برای همه دیوایسها</a></li>
+	<li id="menu-item-1711" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1711"><a target="_blank" href="https://im.sabaat.ir">IMDb Search</a></li>
+	<li id="menu-item-2515" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2515"><a href="چت-بات.html">چت بات</a></li>
+	<li id="menu-item-1954" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1954"><a href="https://we.aihoore.ir/">آب و هوا</a></li>
+</ul>
+</li>
+<li id="menu-item-1078" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-1078"><a href="a-re-examination-of-hegels-science-of-logic.html"><span class="nav-drop-title-wrap">منطق هگل<span class="dropdown-nav-toggle"><span class="kadence-svg-iconset svg-baseline"><svg aria-hidden="true" class="kadence-svg-icon kadence-arrow-down-svg" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><title>بازکردن</title><path d="M5.293 9.707l6 6c0.391 0.391 1.024 0.391 1.414 0l6-6c0.391-0.391 0.391-1.024 0-1.414s-1.024-0.391-1.414 0l-5.293 5.293-5.293-5.293c-0.391-0.391-1.024-0.391-1.414 0s-0.391 1.024 0 1.414z"></path>
+				</svg></span></span></span></a>
+<ul class="sub-menu">
+	<li id="menu-item-2309" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2309"><a href="زیباییشناسی-هگل.html">«زیبایی‌شناسی هگل»</a></li>
+</ul>
+</li>
+<li id="menu-item-1026" class="menu-item menu-item-type-post_type menu-item-object-page current_page_parent menu-item-has-children menu-item-1026"><a href="blog.html"><span class="nav-drop-title-wrap">روانکاوی<span class="dropdown-nav-toggle"><span class="kadence-svg-iconset svg-baseline"><svg aria-hidden="true" class="kadence-svg-icon kadence-arrow-down-svg" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><title>بازکردن</title><path d="M5.293 9.707l6 6c0.391 0.391 1.024 0.391 1.414 0l6-6c0.391-0.391 0.391-1.024 0-1.414s-1.024-0.391-1.414 0l-5.293 5.293-5.293-5.293c-0.391-0.391-1.024-0.391-1.414 0s-0.391 1.024 0 1.414z"></path>
+				</svg></span></span></span></a>
+<ul class="sub-menu">
+	<li id="menu-item-2161" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2161"><a href="جامعهٔ-شیدا-به-سوی-موقعیت-افسردگی-2.html">جامعهٔ شیدا: به سوی موقعیت افسردگی</a></li>
+	<li id="menu-item-1015" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-1015"><a href="power-bi-2-1.html#"><span class="nav-drop-title-wrap">فرمت نوشته ها<span class="dropdown-nav-toggle"><span class="kadence-svg-iconset svg-baseline"><svg aria-hidden="true" class="kadence-svg-icon kadence-arrow-down-svg" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><title>بازکردن</title><path d="M5.293 9.707l6 6c0.391 0.391 1.024 0.391 1.414 0l6-6c0.391-0.391 0.391-1.024 0-1.414s-1.024-0.391-1.414 0l-5.293 5.293-5.293-5.293c-0.391-0.391-1.024-0.391-1.414 0s-0.391 1.024 0 1.414z"></path>
+				</svg></span></span></span></a>
+	<ul class="sub-menu">
+		<li id="menu-item-1023" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1023"><a href="power-bi-2-1.html#littleWritings">خرده نگارش‌ها</a></li>
+	</ul>
+</li>
+</ul>
+</li>
+<li id="menu-item-1079" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-1079"><a href="نقد-باورهای-عامیانه.html"><span class="nav-drop-title-wrap">معرفی<span class="dropdown-nav-toggle"><span class="kadence-svg-iconset svg-baseline"><svg aria-hidden="true" class="kadence-svg-icon kadence-arrow-down-svg" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><title>بازکردن</title><path d="M5.293 9.707l6 6c0.391 0.391 1.024 0.391 1.414 0l6-6c0.391-0.391 0.391-1.024 0-1.414s-1.024-0.391-1.414 0l-5.293 5.293-5.293-5.293c-0.391-0.391-1.024-0.391-1.414 0s-0.391 1.024 0 1.414z"></path>
+				</svg></span></span></span></a>
+<ul class="sub-menu">
+	<li id="menu-item-1672" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1672"><a href="albrecht-wellmer.html">آلبرشت وِلمر (Albrecht Wellmer)</a></li>
+	<li id="menu-item-1673" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1673"><a href="friedrich-kambartel.html">فردریش کامبارتل(Friedrich Kambartel)</a></li>
+	<li id="menu-item-1674" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1674"><a href="carl-friedrich-gethmann.html">کارل فریدریش گتمان(Carl Friedrich Gethmann)</a></li>
+	<li id="menu-item-1715" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1715"><a href="john-mctaggart.html">جان مک تگارت الیس مک تگارت (John McTaggart Ellis McTaggart FBA)</a></li>
+	<li id="menu-item-1796" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1796"><a href="رابرت-الکسی-robert-alexy.html">رابرت الکسی Robert Alexy</a></li>
+	<li id="menu-item-2643" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-2643"><a href="crisis-and-critiqueـthomas-hertog.html">آیا جهان بدون انسان وجود دارد یا مساله دستی که قطع شده</a></li>
+</ul>
+</li>
+<li id="menu-item-2642" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-2642"><a href="category/سیاست/سیاست.html"><span class="nav-drop-title-wrap">سیاست<span class="dropdown-nav-toggle"><span class="kadence-svg-iconset svg-baseline"><svg aria-hidden="true" class="kadence-svg-icon kadence-arrow-down-svg" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><title>بازکردن</title><path d="M5.293 9.707l6 6c0.391 0.391 1.024 0.391 1.414 0l6-6c0.391-0.391 0.391-1.024 0-1.414s-1.024-0.391-1.414 0l-5.293 5.293-5.293-5.293c-0.391-0.391-1.024-0.391-1.414 0s-0.391 1.024 0 1.414z"></path>
+				</svg></span></span></span></a>
+<ul class="sub-menu">
+	<li id="menu-item-2641" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-2641"><a href="powellmemo.html">یادداشت پاول ترجمه متن به فارسی</a></li>
+	<li id="menu-item-1904" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1904"><a href="trading-on-terror.html">تجارت یا ترور</a></li>
+</ul>
+</li>
+<li id="menu-item-2418" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2418"><a href="سفرنامه.html">سفرنامه</a></li>
+<li id="menu-item-2609" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-2609"><a href="کمک-آموزشی.html"><span class="nav-drop-title-wrap">کمک آموزشی<span class="dropdown-nav-toggle"><span class="kadence-svg-iconset svg-baseline"><svg aria-hidden="true" class="kadence-svg-icon kadence-arrow-down-svg" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><title>بازکردن</title><path d="M5.293 9.707l6 6c0.391 0.391 1.024 0.391 1.414 0l6-6c0.391-0.391 0.391-1.024 0-1.414s-1.024-0.391-1.414 0l-5.293 5.293-5.293-5.293c-0.391-0.391-1.024-0.391-1.414 0s-0.391 1.024 0 1.414z"></path>
+				</svg></span></span></span></a>
+<ul class="sub-menu">
+	<li id="menu-item-2484" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2484"><a target="_blank" href="decart.html" title="شبیه‌سازی روش مماس دکارت">مماس دکارت</a></li>
+	<li id="menu-item-2611" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2611"><a href="integral.html">انتگرال</a></li>
+</ul>
+</li>
+<li id="menu-item-2506" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2506"><a href="aboutme.html">درباره من</a></li>
+<li id="menu-item-2527" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2527"><a href="historical-economic-databases.html">داده‌های تاریخ اقتصادی(Cliometrics)</a></li>
+<li id="menu-item-2670" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-2670"><a href="category/تغییرات-اقلیمی/تغییرات-اقلیمی.html"><span class="nav-drop-title-wrap">تغییرات اقلیمی<span class="dropdown-nav-toggle"><span class="kadence-svg-iconset svg-baseline"><svg aria-hidden="true" class="kadence-svg-icon kadence-arrow-down-svg" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><title>بازکردن</title><path d="M5.293 9.707l6 6c0.391 0.391 1.024 0.391 1.414 0l6-6c0.391-0.391 0.391-1.024 0-1.414s-1.024-0.391-1.414 0l-5.293 5.293-5.293-5.293c-0.391-0.391-1.024-0.391-1.414 0s-0.391 1.024 0 1.414z"></path>
+				</svg></span></span></span></a>
+<ul class="sub-menu">
+	<li id="menu-item-2671" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-2671"><a href="climate-changes-pakistan.html">تغییرات آب و هوایی و راه حل‌ها</a></li>
+</ul>
+</li>
+<li id="menu-item-2740" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-2740"><a href="category/project-control-unit/project-control-unit.html"><span class="nav-drop-title-wrap">کنترل پروژه<span class="dropdown-nav-toggle"><span class="kadence-svg-iconset svg-baseline"><svg aria-hidden="true" class="kadence-svg-icon kadence-arrow-down-svg" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><title>بازکردن</title><path d="M5.293 9.707l6 6c0.391 0.391 1.024 0.391 1.414 0l6-6c0.391-0.391 0.391-1.024 0-1.414s-1.024-0.391-1.414 0l-5.293 5.293-5.293-5.293c-0.391-0.391-1.024-0.391-1.414 0s-0.391 1.024 0 1.414z"></path>
+				</svg></span></span></span></a>
+<ul class="sub-menu">
+	<li id="menu-item-2843" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2843"><a href="power-bi.html">دوره Power BI</a></li>
+	<li id="menu-item-2542" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2542"><a href="project-control-wiki.html">دانشنامه برنامه‌ریزی، کنترل و پایش پروژه</a></li>
+	<li id="menu-item-2732" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2732"><a href="mdl-mdr-engineering-document-list-epc.html">MDL در پروژه‌های EPC</a></li>
+</ul>
+</li>
+<li id="menu-item-2799" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-2799"><a href="how-progress-ends-carl-benedikt-frey.html"><span class="nav-drop-title-wrap">ترجمه کتاب پایان پیشرفت از کارل بندیکت فری<span class="dropdown-nav-toggle"><span class="kadence-svg-iconset svg-baseline"><svg aria-hidden="true" class="kadence-svg-icon kadence-arrow-down-svg" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><title>بازکردن</title><path d="M5.293 9.707l6 6c0.391 0.391 1.024 0.391 1.414 0l6-6c0.391-0.391 0.391-1.024 0-1.414s-1.024-0.391-1.414 0l-5.293 5.293-5.293-5.293c-0.391-0.391-1.024-0.391-1.414 0s-0.391 1.024 0 1.414z"></path>
+				</svg></span></span></span></a>
+<ul class="sub-menu">
+	<li id="menu-item-2771" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2771"><a href="how-progress-ends-preface-planning-and-progress.html">پیش‌گفتار</a></li>
+	<li id="menu-item-2779" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-2779"><a href="how-progress-ends-chapter-1-mechanics-of-progress.html"><span class="nav-drop-title-wrap">فصل ۱<span class="dropdown-nav-toggle"><span class="kadence-svg-iconset svg-baseline"><svg aria-hidden="true" class="kadence-svg-icon kadence-arrow-down-svg" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><title>بازکردن</title><path d="M5.293 9.707l6 6c0.391 0.391 1.024 0.391 1.414 0l6-6c0.391-0.391 0.391-1.024 0-1.414s-1.024-0.391-1.414 0l-5.293 5.293-5.293-5.293c-0.391-0.391-1.024-0.391-1.414 0s-0.391 1.024 0 1.414z"></path>
+				</svg></span></span></span></a>
+	<ul class="sub-menu">
+		<li id="menu-item-2784" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2784"><a href="how-progress-ends-chapter-2-chinas-reversal-of-fortune.html">فصل ۲</a></li>
+		<li id="menu-item-2791" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2791"><a href="how-progress-ends-chapter-3-the-rise-of-europe.html">فصل ۳</a></li>
+		<li id="menu-item-2796" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2796"><a href="how-progress-ends-chapter-4-prussias-visible-hand.html">فصل ۴</a></li>
+		<li id="menu-item-2802" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2802"><a href="how-progress-ends-chapter-5-tsars-and-zaibatsus.html">فصل ۵</a></li>
+		<li id="menu-item-2846" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2846"><a href="how-progress-ends-chapter-6-innovation-in-america.html">فصل ۶</a></li>
+	</ul>
+</li>
+	<li id="menu-item-2851" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-2851"><a href="how-progress-ends-chapter-7-war-peace-and-progress.html"><span class="nav-drop-title-wrap">فصل ۷<span class="dropdown-nav-toggle"><span class="kadence-svg-iconset svg-baseline"><svg aria-hidden="true" class="kadence-svg-icon kadence-arrow-down-svg" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><title>بازکردن</title><path d="M5.293 9.707l6 6c0.391 0.391 1.024 0.391 1.414 0l6-6c0.391-0.391 0.391-1.024 0-1.414s-1.024-0.391-1.414 0l-5.293 5.293-5.293-5.293c-0.391-0.391-1.024-0.391-1.414 0s-0.391 1.024 0 1.414z"></path>
+				</svg></span></span></span></a>
+	<ul class="sub-menu">
+		<li id="menu-item-2856" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2856"><a href="how-progress-ends-chapter-8-the-age-of-planning.html">فصل ۸</a></li>
+		<li id="menu-item-2860" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2860"><a href="how-progress-ends-chapter-9-growth-with-gulags.html">فصل ۹</a></li>
+		<li id="menu-item-2864" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2864"><a href="how-progress-ends-chapter-10-centralization-crumbles.html">فصل ۱۰</a></li>
+		<li id="menu-item-2868" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2868"><a href="how-progress-ends-chapter-11-the-great-flattening.html">فصل ۱۱</a></li>
+		<li id="menu-item-2872" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2872"><a href="how-progress-ends-chapter-12-the-great-leap-backward.html">فصل ۱۲</a></li>
+		<li id="menu-item-2878" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2878"><a href="how-progress-ends-chapter-13-the-veneer-of-progress.html">فصل ۱۳</a></li>
+	</ul>
+</li>
+	<li id="menu-item-2881" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2881"><a href="how-progress-ends-epilogue-moravecs-paradox.html">موخره</a></li>
+</ul>
+</li>
+</ul>		</div>
+	</nav>
+	</div>
+					</div>
+							</div>
+		</div>
+	</div>
+</div>
+				</div>
+			</div>
+					</div>
+	</div>
+	
+<div id="mobile-header" class="site-mobile-header-wrap">
+	<div class="site-header-inner-wrap"
+		>
+		<div class="site-header-upper-wrap">
+			<div class="site-header-upper-inner-wrap"
+						>
+			<div class="site-main-header-wrap site-header-focus-item site-header-row-layout-standard site-header-row-tablet-layout-default site-header-row-mobile-layout-default "
+	>
+	<div class="site-header-row-container-inner">
+		<div class="site-container">
+			<div class="site-main-header-inner-wrap site-header-row site-header-row-has-sides site-header-row-no-center">
+									<div class="site-header-main-section-left site-header-section site-header-section-left">
+						<div class="site-header-item site-header-focus-item" data-section="title_tagline">
+	<div class="site-branding mobile-site-branding branding-layout-standard branding-tablet-layout-inherit branding-mobile-layout-inherit"><a class="brand has-logo-image" href="sabaat_default_2.html" rel="home"><img width="540" height="559" src="chipsylr/2024/12/cropped-symbol-1.webp" class="custom-logo" alt="ثبات" decoding="async" srcset="https://sabaat.ir/chipsylr/2024/12/cropped-symbol-1.webp 540w, https://sabaat.ir/chipsylr/2024/12/cropped-symbol-1-290x300.webp 290w" sizes="(max-width: 540px) 100vw, 540px" /><div class="site-title-wrap"><div class="site-title vs-md-false">ثبات</div></div></a></div></div>
+					</div>
+																	<div class="site-header-main-section-right site-header-section site-header-section-right">
+						<div class="site-header-item site-header-focus-item site-header-item-navgation-popup-toggle" data-section="kadence_customizer_mobile_trigger">
+		<div class="mobile-toggle-open-container">
+						<button id="mobile-toggle" class="menu-toggle-open drawer-toggle menu-toggle-style-default" aria-label="باز کردن فهرست" data-toggle-target="#mobile-drawer" data-toggle-body-class="showing-popup-drawer-from-right" aria-expanded="false" data-set-focus=".menu-toggle-close"
+					>
+						<span class="menu-toggle-icon"><span class="kadence-svg-iconset"><svg class="kadence-svg-icon kadence-menu3-svg" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16"><title>فهرست تاگل</title><path d="M6 3c0-1.105 0.895-2 2-2s2 0.895 2 2c0 1.105-0.895 2-2 2s-2-0.895-2-2zM6 8c0-1.105 0.895-2 2-2s2 0.895 2 2c0 1.105-0.895 2-2 2s-2-0.895-2-2zM6 13c0-1.105 0.895-2 2-2s2 0.895 2 2c0 1.105-0.895 2-2 2s-2-0.895-2-2z"></path>
+				</svg></span></span>
+		</button>
+	</div>
+	</div>
+					</div>
+							</div>
+		</div>
+	</div>
+</div>
+			</div>
+		</div>
+			</div>
+</div>
+</header>
+	<main id="inner-wrap" class="wrap kt-clear" role="main">
+		<div id="primary" class="content-area">
+	<div class="content-container site-container">
+		<div id="main" class="site-main">
+						<div class="content-wrap">
+				<article id="post-2828" class="entry content-bg single-entry post-footer-area-boxed post-2828 course type-course status-publish hentry">
+	<div class="entry-content-wrap">
+		<header class="entry-header course-title title-align-inherit title-tablet-align-inherit title-mobile-align-inherit">
+	<h1 class="entry-title">بخش ۱ از ۳:مبانی پیشرفتهٔ تحلیل زمان، اتصال به منابع خارجی (اکسل، وب، PDF) و الحاق کوئری‌ها (Append)</h1></header>
+<div class="entry-content single-content">
+	<p><script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script><br />
+<script>mermaid.initialize({ startOnLoad: true, theme: "default" });</script></p>
+<div dir="rtl" lang="fa" style="font-family: 'Vazirmatn', Tahoma, sans-serif; text-align: right; direction: rtl; line-height: 1.9;">
+<h2 id="part-1-of-2-title" style="color: #0d47a1; border-bottom: 2px solid #1e88e5; padding-bottom: 10px;">بخش ۱ از ۳:<br />
+مبانی پیشرفتهٔ تحلیل زمان، اتصال به منابع خارجی (اکسل، وب، PDF) و الحاق کوئری‌ها (Append)</h2>
+<p></p>
+<header style="border-bottom: 2px solid #90caf9; padding-bottom: 15px; margin-bottom: 25px;">
+<h1 id="session-header-s2" style="color: #0d47a1; margin-bottom: 8px;">ویکی مطالعاتی جامع: تحلیل داده و ابزار پاور<br />
+کوئری (Power Query) در اکسل</h1>
+<p style="color: #555; margin-top: 0; font-size: 0.95em;"><strong>جلسهٔ دوم (فایل ۱ از ۳) | استخراج منحنی S از P6،<br />
+مدیریت جامع تاریخ و زمان، استخراج داده از وب و PDF، پاک‌سازی فایل‌های نامنظم و الحاق ساختاری کوئری‌ها<br />
+(Append)</strong></p>
+<div style="overflow-x: auto;">
+<table dir="rtl" style="text-align: right; width: 100%; border-collapse: collapse; margin-top: 12px;">
+<tbody>
+<tr style="background: #f0f0f0;">
+<th style="border: 1px solid #cccccc; padding: 8px; width: 25%;">عنوان درس / کارگاه</th>
+<th style="border: 1px solid #cccccc; padding: 8px; width: 25%;">مدرس</th>
+<th style="border: 1px solid #cccccc; padding: 8px; width: 25%;">مدت زمان صوت</th>
+<th style="border: 1px solid #cccccc; padding: 8px; width: 25%;">ساختار آموزشی</th>
+</tr>
+<tr>
+<td style="border: 1px solid #cccccc; padding: 8px;">هوش تجاری و کنترل پروژه پیشرفته (Excel &amp; Power Query)</td>
+<td style="border: 1px solid #cccccc; padding: 8px;">در صوت ذکر نشد (استاد دورهٔ کنترل پروژه)</td>
+<td style="border: 1px solid #cccccc; padding: 8px;">حدود ۲ ساعت و ۵ دقیقه (۱۲۴ دقیقه و ۴۸ ثانیه)</td>
+<td style="border: 1px solid #cccccc; padding: 8px;">جلسه ۲ (بخش ۱ از ۳)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="session-topics-summary-s2" style="color: #1565c0; margin-top: 15px;">فهرست موضوعات کلیدی بررسی‌شده در این<br />
+جلسه:</h3>
+<ul dir="rtl" style="text-align: right; margin-right: 20px;">
+<li>حل گام‌به‌گام تمرین کلاسی شیت ۳-۳: تبدیل داده‌های توزیع بودجه روزانه پریماورا P6 (<span lang="en">TBL_P6</span>) به منحنی S هفتگی تجمعی درصد پیشرفت</li>
+<li>مهندسی ترنسپوز برای ماتریس‌های بودجه‌ای و حذف ردیف متادیتای مازاد با دستور <code>Remove Top Rows</code></li>
+<li>تکنیک اجتناب از استپ‌های تکراری: ویرایش مستقیم نوع داده در فرمول‌بار زبان اِم (تبدیل دستی<br />
+<code>type datetime</code> به <code>type date</code>)</li>
+<li>تحلیل تفاوت بنیادین داده‌های تجمعی (<span lang="en">Cumulative</span>) و دوره‌ای (<span lang="en">Interval</span>) در گروه‌بندی هفتگی: چرایی انتخاب تابع <code>Max</code> به جای <code>Sum</code> در<br />
+انتهای هفته (<span lang="en">End of Week</span>)</li>
+<li>محاسبه درصد پیشرفت در پاور کوئری از طریق عملگر <code>Standard -&gt; Divide</code> و نحوه مدیریت قالب درصدی در<br />
+تنظیمات فیلد پیوت‌تیبل (<span lang="en">Value Field Settings</span>) به جای ستون اکسل</li>
+<li>حل باگ گروه‌بندی خودکار ماهانه در پیوت‌چارت از طریق دستور <code>Ungroup</code> برای بازیابی تاریخ‌های واقعی<br />
+هفتگی</li>
+<li>تفکیک اجزای تاریخ در جدول مشتریان (<span lang="en">TBL_Customer</span>): استخراج سال، شماره ماه، نام ماه، روز،<br />
+و نام روز از تب <em>Add Column</em> در برابر تفکیک با دلیمیتر در تاریخ‌های شمسی</li>
+<li>ابزار تولید ستون بر مبنای الگو (<span lang="en">Column From Examples</span>) معادل فلش‌فیل (<span lang="en">Flash Fill</span>) پویا و نحوه الگودهی با چند نمونه در صورت عدم تشخیص هوش نرم‌افزار</li>
+<li>محاسبه سن پرسنل و مدت‌زمان سپری‌شده پروژه (<span lang="en">Elapsed Time</span>) با ابزار<br />
+<code>Date -&gt; Age</code> و تبدیل واحد پیوسته آن به سال و روز با دستور<br />
+<code>Duration -&gt; Total Years / Days</code></li>
+<li>مدیریت گزارش‌های مالی نامنظم و فیلتر کردن ردیف‌های سرجمع (<span lang="en">Total</span>) با فیلتر هوشمند<br />
+<code>null</code> بدون خطر حذف رکوردهای جدید در زمان رفرش</li>
+<li>فراخوانی داده از ورک‌بوک اکسل خارجی (<span lang="en">From Excel Workbook &#8211; Daily Report.xlsx</span>) و<br />
+کالبدشکافی رفتار پاور کوئری با سلول‌های ادغام‌شده (<span lang="en">Merged Cells</span>)</li>
+<li>پاک‌سازی گزارش احجام نیروی انسانی مستقیم و غیرمستقیم کارگاهی، ترکیب دسته‌های کارگری (ماهر، نیمه‌ماهر، ساده) و<br />
+فعال‌سازی <code>Total Row</code> در جدول اکسل</li>
+<li>بررسی خطای اشتراک‌گذاری (<span lang="en">Sharing Violation</span>)، قفل شدن فایل مبدا در زمان رفرش و<br />
+آسیب‌شناسی نسخه‌های غیراستاندارد آفیس</li>
+<li>اتصال زنده به وب‌سایت‌های اینترنتی (<span lang="en">From Web</span>) جهت استخراج جداول HTML، ادغام ستون‌های<br />
+نام و نام خانوادگی، و بررسی محدودیت‌های داده‌های لحظه‌ای (کریپتوکارنسی)</li>
+<li>استخراج مستقیم جداول از فایل‌های PDF (<span lang="en">From PDF</span>) و تمرین کلاسی پاک‌سازی ساختار شکست کار<br />
+(WBS) از گانت‌چارت چاپی پریماورا</li>
+<li>مبانی و معماری یکپارچه‌سازی چند فایل مشابه با تکنیک الحاق (<span lang="en">Append Queries</span>) در برابر<br />
+اتصال افقی (<span lang="en">Merge</span>)</li>
+<li>تنظیمات پیش‌فرض بارگذاری کوئری‌ها به عنوان <code>Only Create Connection</code> و تجمیع داده‌های سه‌ماهه<br />
+(ژانویه، فوریه، مارس) در کوئری نهایی <code>Final_Report</code></li>
+</ul>
+</header>
+<p></p>
+<section id="executive-summary-s2">
+<div dir="rtl" style="background: #e8eaf6; border-right: 5px solid #283593; padding: 14px 18px; margin: 18px 0; border-radius: 6px;">
+<h3 id="exec-summary-title" style="margin-top: 0; color: #1a237e;">📋 خلاصهٔ اجرایی کلاس</h3>
+<p>در این جلسه، آموزش پاور کوئری وارد فاز پیشرفته، ساختاری و تعامل با منابع چندگانه درون‌سازمانی و برون‌سازمانی<br />
+گردید. نخست، چالش استخراج منحنی S پیشرفت پروژه‌ای از جدول توزیع منابع نرم‌افزار پریماورا P6 پیاده‌سازی شد. مدرس<br />
+نشان داد که برای تبدیل داده‌های روزانه به هفتگی، به دلیل ماهیت تجمعی بودجه، عملیات <em>Group By</em> باید<br />
+الزاماً روی شاخص بیشینه (<code>Max</code>) قرار گیرد نه جمع (<code>Sum</code>)، و جهت جلوگیری از استپ‌های زاید،<br />
+نوع داده‌ها مستقیماً در فرمول‌بار اِم ویرایش شود. سپس جعبه‌ابزار توابع تاریخی تشریح و اثبات گردید که با ابزار<br />
+<code>Age</code> و زیرمجموعه <code>Duration</code> می‌توان سن افراد یا روزهای سپری‌شده پروژه را به شکلی کاملاً<br />
+پویا و متصل به ساعت و تاریخ جاری سیستم استخراج نمود. در ادامه، نحوه مقابله با فرمت‌های شلختهٔ سازمانی (سلول‌های<br />
+مرج‌شده، لوگوها، ردیف‌های توتال مزاحم) از طریق بازخوانی فایل‌های اکسل خارجی و استخراج جداول از منابع وب و<br />
+فایل‌های PDF آموزش داده شد. در ثلث پایانی جلسه، معماری الحاق (<span lang="en">Append Queries</span>) تدریس شد؛<br />
+مدرس با تغییر تنظیمات پیش‌فرض به <code>Only Create Connection</code>، داده‌های سه‌ماهه را بدون اشغال فضای شیت به<br />
+حافظه منتقل کرده و پس از الحاق در یک کوئری نهایی، گزارش و نمودار تجمیعی پیوت‌تیبل را استخراج نمود.</p>
+</div>
+</section>
+<p></p>
+<section id="table-of-contents-s2" style="background: #fafafa; padding: 15px; border-radius: 6px; border: 1px solid #e0e0e0; margin: 20px 0;">
+<h2 id="toc-main-title" style="color: #0d47a1; margin-top: 0;">📑 فهرست مطالب تفصیلی (کل جلسه ۲ &#8211; بخش‌های ۱ و ۲)</h2>
+<ul dir="rtl" style="text-align: right; line-height: 2;">
+<li><a href="power-bi-2-1.html#part-1-of-2-title">بخش ۱ از ۲: سیر مباحث و سناریوهای عملیاتی کلاس</a>
+<ul dir="rtl" style="text-align: right;">
+<li><a href="power-bi-2-1.html#session-header-s2">مشخصات جلسه و سرفصل‌ها</a></li>
+<li><a href="power-bi-2-1.html#executive-summary-s2">خلاصهٔ اجرایی کلاس</a></li>
+<li><a href="power-bi-2-1.html#intro-context-s2">۱. مقدمه و پیوستگی با جلسه اول</a></li>
+<li><a href="power-bi-2-1.html#sec-p6-scurve">۲. سناریوی تخصصی: تبدیل بودجه روزانه پریماورا P6 به منحنی S هفتگی</a>
+<ul dir="rtl" style="text-align: right;">
+<li><a href="power-bi-2-1.html#sub-transpose-header-p6">آماده‌سازی جدول خام P6 و ترنسپوز عمودی تاریخ‌ها</a></li>
+<li><a href="power-bi-2-1.html#sub-formula-bar-edit">ترفند حرفه‌ای: اصلاح نوع داده در فرمول‌بار اِم بدون ایجاد استپ<br />
+اضافی</a></li>
+<li><a href="power-bi-2-1.html#sub-weekly-grouping-max">یکسان‌سازی هفتگی (End of Week) و منطق ریاضی انتخاب تابع Max به جای<br />
+Sum</a></li>
+<li><a href="power-bi-2-1.html#sub-percentage-divide">محاسبه ستون درصدی با تقسیم بر عدد ثابت و فرمت‌بندی ایمن در<br />
+پیوت‌تیبل</a></li>
+<li><a href="power-bi-2-1.html#sub-pivot-ungroup-fix">رفع باگ تجمیع ماهانه ناخواسته پیوت‌چارت با دستور Ungroup</a></li>
+</ul>
+</li>
+<li><a href="power-bi-2-1.html#sec-date-extractions">۳. پردازش و تفکیک ساختار تاریخ در جدول مشتریان (TBL_Customer)</a>
+<ul dir="rtl" style="text-align: right;">
+<li><a href="power-bi-2-1.html#sub-split-vs-date-tools">مقایسه تفکیک متنی دلیمیتر با ابزارهای تب Add Column -&gt; Date</a></li>
+<li><a href="power-bi-2-1.html#sub-date-components">استخراج اجزای سال، ماه، نام ماه، روز و نام روز</a></li>
+</ul>
+</li>
+<li><a href="power-bi-2-1.html#sec-column-from-examples">۴. استخراج الگو با ابزار Column From Examples (فلش‌فیل پویا)</a></li>
+<li><a href="power-bi-2-1.html#sec-age-duration-calc">۵. محاسبه سن پرسنل و روزهای سپری‌شده پروژه با ابزارهای Age و Duration</a></li>
+<li><a href="power-bi-2-1.html#sec-unstructured-financial">۶. پاک‌سازی گزارش‌های مالی نامنظم و فیلتر هوشمند ردیف‌های توتال</a></li>
+<li><a href="power-bi-2-1.html#sec-external-excel-daily">۷. فراخوانی و استانداردسازی گزارش روزانه نیروی انسانی از فایل اکسل<br />
+بیرونی</a></p>
+<ul dir="rtl" style="text-align: right;">
+<li><a href="power-bi-2-1.html#sub-navigating-external-wb">پیمایش در ساختار ورک‌بوک خارجی و رفتار با سلول‌های ادغام‌شده<br />
+(Merge)</a></li>
+<li><a href="power-bi-2-1.html#sub-cleaning-labor-data">حذف ردیف‌های سربرگ و فیلتر کردن ردیف‌های جمع و مقادیر null</a></li>
+<li><a href="power-bi-2-1.html#sub-sum-labor-categories">تجمیع دسته‌های کارگری مستقیم و لود جدول تمیز در شیت فعال</a></li>
+<li><a href="power-bi-2-1.html#sub-refresh-sharing-violation">آزمون رفرش داینامیک و عیب‌یابی خطای Sharing Violation</a></li>
+</ul>
+</li>
+<li><a href="power-bi-2-1.html#sec-web-scraping">۸. استخراج داده‌های زنده از بستر وب (From Web) و شیرپوینت</a></li>
+<li><a href="power-bi-2-1.html#sec-pdf-importing">۹. استخراج، تبدیل و پاک‌سازی داده‌ها از فایل‌های PDF</a></li>
+<li><a href="power-bi-2-1.html#sec-append-queries">۱۰. معماری یکپارچه‌سازی و الحاق کوئری‌ها (Append Queries)</a>
+<ul dir="rtl" style="text-align: right;">
+<li><a href="power-bi-2-1.html#sub-append-concept">مفهوم الحاق ساختاری ردیف‌ها و مدیریت ستون‌های ناهمسان</a></li>
+<li><a href="power-bi-2-1.html#sub-default-connection-setting">تغییر تنظیمات پیش‌فرض نرم‌افزار به بارگذاری اتصالی<br />
+(Connection Only)</a></li>
+<li><a href="power-bi-2-1.html#sub-multi-month-append">الحاق کوئری‌های ژانویه، فوریه و مارس و ساخت پیوت‌تیبل جامع<br />
+Final_Report</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a href="power-bi-2-1.html#part-2-anchor">بخش ۲ از ۲: واژه‌نامه، ماتریس سناریوها، عیب‌یابی، تحلیل سیستم و خودآزمون</a>
+<ul dir="rtl" style="text-align: right;">
+<li><a href="power-bi-2-1.html#sec-glossary">۱۱. واژه‌نامهٔ جامع و تخصصی جلسه دوم</a></li>
+<li><a href="power-bi-2-1.html#sec-examples-matrix">۱۲. جدول ماتریس سناریوها و مطالعات موردی</a></li>
+<li><a href="power-bi-2-1.html#sec-stats-settings">۱۳. جدول شناسه‌ها، آمار، تنظیمات نرم‌افزاری و مسیرها</a></li>
+<li><a href="power-bi-2-1.html#sec-exam-points">۱۴. کپسول نکات کلیدی امتحانی و استخدامی</a></li>
+<li><a href="power-bi-2-1.html#sec-side-notes">۱۵. جزئیات تکمیلی، توصیه‌های نرم‌افزاری و حاشیه‌های استاد</a></li>
+<li><a href="power-bi-2-1.html#sec-qa-class">۱۶. میز پرسش و پاسخ‌های فنی دانشجویان</a></li>
+<li><a href="power-bi-2-1.html#sec-deep-analysis">۱۷. تحلیل عمیق و منطق جریان داده (نمودار فلوچارت Mermaid)</a></li>
+<li><a href="power-bi-2-1.html#sec-final-conclusion">۱۸. نتیجه‌گیری اصلی و پیام راهبردی جلسه دوم</a></li>
+<li><a href="power-bi-2-1.html#sec-self-test">۱۹. خودآزمون جامع سنجش یادگیری (تستی، کوتاه‌پاسخ و تشریحی)</a></li>
+</ul>
+</li>
+</ul>
+</section>
+<p></p>
+<section id="intro-context-s2">
+<h2 id="intro-context-title" style="color: #0d47a1; border-bottom: 1px solid #90caf9; padding-bottom: 5px;">۱. مقدمه<br />
+و پیوستگی با جلسه اول</h2>
+<p>در جلسه اول، زیربنای کار با پاور کوئری شامل شناخت محیط ویرایشگر، خط‌لوله مراحل اعمال‌شده (<span lang="en">Applied<br />
+Steps</span>)، اصول عدم استفاده از Ctrl+Z، کیس‌سنسیتیو بودن و تفاوت تبدیل درجا (<span lang="en">Transform</span>) با تولید ستون نو (<span lang="en">Add Column</span>) پایه‌ریزی شد. اما در محیط‌های<br />
+واقعی پروژه‌ای، داده‌ها به ندرت در قالب یک جدول پاکیزه در شیت اکسل جاری آماده هستند؛ بلکه داده‌ها در قالب فایل‌های<br />
+خروجی پریماورا P6، فایل‌های گزارش روزانه ارسال‌شده توسط پیمانکاران، صفحات وب سازمانی و حتی گزارش‌های متنی اسکن‌شده<br />
+یا پی‌دی‌اف قرار دارند.</p>
+<p>هدف جلسه دوم، آموزش روش‌های پیشرفتهٔ ورود داده از منابع بیرونی به اکسل، آماده‌سازی داده‌های زمانی جهت ترسیم<br />
+منحنی‌های پیشرفت پروژه‌ای (<span lang="en">S-Curve</span>)، مهندسی محاسبات سن و روزهای سپری‌شده با استفاده از<br />
+توابع <span lang="en">Age</span> و <span lang="en">Duration</span>، و در نهایت تسلط بر تکنیک بسیار مهم الحاق<br />
+کوئری‌ها (<a href="power-bi-2-1.html#gl-append">Append Queries</a>) جهت تجمیع فایل‌های دوره‌ای بدون دخالت دست است [حدود ۰۰:۰۵ تا<br />
+۰۲:۴۰].</p>
+</section>
+<p></p>
+<section id="sec-p6-scurve">
+<h2 id="p6-scurve-title" style="color: #0d47a1; border-bottom: 1px solid #90caf9; padding-bottom: 5px;">۲. سناریوی<br />
+تخصصی: تبدیل بودجه روزانه پریماورا P6 به منحنی S هفتگی</h2>
+<p>در شیت ۳-۳، جدولی به نام <code>TBL_P6</code> حاوی خروجی تخصیص منابع (<span lang="en">Resource Assignment</span>)<br />
+از نرم‌افزار پریماورا پی‌سیکس قرار دارد. داده‌های بودجه به تفکیک روزها در راستای افقی چیده شده‌اند و هدف ما تبدیل<br />
+این داده‌ها به یک منحنی S پیشرفت هفتگی است [حدود ۰۲:۴۵].</p>
+<h3 id="sub-transpose-header-p6">آماده‌سازی جدول خام P6 و ترنسپوز عمودی تاریخ‌ها [حدود ۰۲:۵۰ تا ۰۶:۳۵]</h3>
+<p>برای ورود داده‌ها به پاور کوئری:</p>
+<ol dir="rtl" style="text-align: right;">
+<li>محدوده سلولی با زدن کلید <code>Ctrl + T</code> به جدول اکسل تبدیل می‌شود. از آنجا که ردیف اول حاوی تاریخ‌های<br />
+متوالی است و همان‌طور که در جلسه پیش تأکید شد نباید تاریخ در سرستون اکسل قرار گیرد، <strong>تیک گزینهٔ My table<br />
+has headers را برمی‌داریم</strong> تا سرستون‌های عمومی اکسل ایجاد شوند [حدود ۰۳:۱۵].</li>
+<li>نام جدول به <code>TBL_P6</code> تغییر داده شده و با گزینهٔ <code>Data -&gt; From Table/Range</code> وارد ویرایشگر<br />
+پاور کوئری می‌شویم.</li>
+<li><strong>حذف ستون‌های اضافی:</strong> ستون‌های ۲ تا ۸ که حاوی اطلاعات متادیتای پروژه هستند انتخاب و حذف می‌شوند<br />
+(<span lang="en">Remove Columns</span>)؛ فقط ستون نام پروژه و ستون‌های تاریخ (از ستون ۹ به بعد) باقی می‌مانند<br />
+[حدود ۰۵:۱۵ تا ۰۵:۴۵].</li>
+<li><strong>چرخش داده‌ها (Transpose):</strong> از تب <em>Transform</em> دکمهٔ <a href="power-bi-2-1.html#gl-transpose">Transpose</a> فشرده می‌شود تا سطر تاریخ‌ها و ردیف مقادیر مصرف بودجه متناظر با آن‌ها،<br />
+تبدیل به دو ستون عمودی گردند [حدود ۰۶:۱۵].</li>
+<li><strong>حذف سطر اول مازاد:</strong> پس از ترنسپوز، سطر اول جدول شامل عناوین متنی مازاد است. از تب<br />
+<code>Home -&gt; Remove Rows -&gt; Remove Top Rows</code> عدد <code>1</code> وارد می‌شود تا ردیف اول پاک گردد [حدود<br />
+۰۷:۴۵ تا ۰۷:۵۵].</li>
+<li>تغییر نام دو ستون حاصل به: <code>Data Date</code> (ستون تاریخ) و <code>Budget</code> (ستون بودجه تجمعی) [حدود<br />
+۰۸:۰۰].</li>
+</ol>
+<h3 id="sub-formula-bar-edit">ترفند حرفه‌ای: اصلاح نوع داده در فرمول‌بار اِم بدون ایجاد استپ اضافی [حدود ۰۸:۳۵ تا<br />
+۱۰:۳۵]</h3>
+<div dir="rtl" style="background: #fff8e1; border-right: 5px solid #f9a825; padding: 12px 16px; margin: 14px 0; border-radius: 6px;"><strong>⭐ ترفند سرعت و پاکیزگی پایپ‌لاین (ویرایش مستقیم کد M در نوار فرمول):</strong><br />
+اگر در استپ تشخیص خودکار نوع داده (<span lang="en">Changed Type</span>)، ستون <em>Data Date</em> به فرمت تاریخ و<br />
+ساعت (<span lang="en">Date/Time</span>) شناسایی شده باشد، بیشتر کاربران روی آیکون کلیک کرده و گزینهٔ <em>Date</em><br />
+را انتخاب می‌کنند که این کار یک استپ جدید در پنل Applied Steps می‌سازد.<strong>روش مهندسی استاد:</strong> کافی است در همان مرحلهٔ <em>Changed Type</em> به نوار فرمول‌بار (<span lang="en">Formula Bar</span>) نگاه کنید. در کد زبان اِم، عبارت <code>{"Data Date", type datetime}</code> نوشته<br />
+شده است. کافی است واژهٔ <code>datetime</code> را به <code>date</code> ویرایش کرده و تیک سبز رنگ سمت چپ فرمول‌بار<br />
+را بزنید. استپ موجود درجا اصلاح می‌شود و هیچ استپ اضافی تولید نمی‌گردد [حدود ۱۰:۱۰ تا ۱۰:۳۰].</p>
+</div>
+<h3 id="sub-weekly-grouping-max">یکسان‌سازی هفتگی (End of Week) و منطق ریاضی انتخاب تابع Max به جای Sum [حدود ۱۱:۰۳<br />
+تا ۱۶:۳۰]</h3>
+<p>هدف مدیریت، تهیه گزارش پیشرفت هفتگی است. مدرس دو گام اساسی را تشریح نمود:</p>
+<ul dir="rtl" style="text-align: right;">
+<li><strong>گام اول &#8211; تبدیل تاریخ‌ها به پایان هفته:</strong> روی ستون <em>Data Date</em> کلیک راست کرده -&gt; منوی<br />
+<code>Transform -&gt; Week -&gt; End of Week</code> را انتخاب می‌کنیم [حدود ۱۱:۳۵]. این ابزار تمام روزهای پراکنده<br />
+متعلق به یک هفته میلادی را به آخرین روز همان هفته تبدیل می‌کند تا یک کلید شناسایی واحد شکل گیرد.</li>
+</ul>
+<div dir="rtl" style="background: #fff8e1; border-right: 5px solid #f9a825; padding: 12px 16px; margin: 14px 0; border-radius: 6px;"><strong>⭐ نکته کلیدی کنکوری و تحلیلی کنترل پروژه (تفاوت داده تجمیعی با دوره‌ای):</strong><br />
+چالش بزرگ کلاسی: در زمان گروه‌بندی هفتگی، چه عملیاتی (<span lang="en">Operation</span>) باید روی ستون بودجه اعمال<br />
+شود؟</p>
+<ul dir="rtl" style="text-align: right; margin-bottom: 0;">
+<li>اگر داده‌های بودجه از نوع <strong>دوره‌ای / بازه‌ای (<span lang="en">Interval</span>)</strong> بودند (یعنی<br />
+میزان مصرف روزانه به تنهایی)، عملیات باید <strong>مجموع (<span lang="en">Sum</span>)</strong> انتخاب می‌شد.</li>
+<li>اما چون داده‌های خروجی پریماورا از نوع <strong>تجمعی (<span lang="en">Cumulative</span>)</strong> هستند،<br />
+بودجه روز جمعه شامل بودجه تمام روزهای ماقبل خود در آن هفته است! اگر شما دستور <code>Sum</code> را بزنید، اعداد<br />
+تجمعی را دوباره با هم جمع می‌زند و مقدار بودجه به شکلی نجومی و کاملاً غلط چندبرابر می‌شود.</li>
+<li>بنابراین، عملیات صحیح برای داده‌های تجمعی در پنجره Group By منحصراً مقدار <strong>بیشینه (<span lang="en">Max</span>)</strong> است؛ زیرا ماکسیممِ مقادیر تجمعی یک هفته، دقیقاً بیانگر رقم پایانی بودجه در<br />
+پایان آن هفته است [حدود ۱۲:۲۵ تا ۱۲:۵۵].</li>
+</ul>
+</div>
+<p>برای اجرای این فرآیند: کلیک راست روی ستون <em>Data Date</em> -&gt; انتخاب <a href="power-bi-2-1.html#gl-group-by">Group By</a> -&gt; نام<br />
+ستون جدید: <code>Weekly Budget</code> -&gt; نوع عملیات: <code>Max</code> -&gt; ستون مبنا: <code>Budget</code> [حدود<br />
+۱۲:۵۸].</p>
+<h3 id="sub-percentage-divide">محاسبه ستون درصدی با تقسیم بر عدد ثابت و فرمت‌بندی ایمن در پیوت‌تیبل [حدود ۱۷:۴۰ تا<br />
+۲۱:۳۰]</h3>
+<p>با بررسی انتهای ستون بودجه مشخص گردید که کل بودجه پروژه عدد <code>1000</code> است. برای تبدیل مبالغ ریالی به<br />
+درصدهای پیشرفت فیزیکی بین ۰ تا ۱:</p>
+<ol dir="rtl" style="text-align: right;">
+<li>انتخاب ستون <em>Weekly Budget</em> -&gt; ورود به تب <code>Transform -&gt; Standard -&gt; Divide</code> [حدود ۲۰:۰۵].</li>
+<li>در کادر مقسوم‌علیه، عدد <code>1000</code> تایپ شده و OK می‌شود.</li>
+<li>اکنون اعداد بین ۰ تا ۱ هستند. استاد تأکید کرد که در پاور کوئری نباید فرمت ستون را روی Percentage بگذارید، زیرا<br />
+در زمان لود به اکسل دوباره به عدد اعشاری (Decimal) بازمی‌گردد و سربار ایجاد می‌کند [حدود ۲۱:۱۰].</li>
+</ol>
+<h3 id="sub-pivot-ungroup-fix">رفع باگ تجمیع ماهانه ناخواسته پیوت‌چارت با دستور Ungroup [حدود ۲۲:۰۰ تا ۲۴:۳۰]</h3>
+<p>کوئری از طریق <code>Close &amp; Load To... -&gt; PivotChart</code> در یک شیت جدید بارگذاری می‌شود. فیلد <em>Data<br />
+Date</em> در محور افقی (Axis) و فیلد <em>Weekly Budget</em> در بخش مقادیر (Values) قرار داده شده و نوع چارت به<br />
+نمودار خطی (<span lang="en">Line Chart</span>) تغییر می‌یابد [حدود ۲۲:۱۵].</p>
+<div dir="rtl" style="background: #e8f4fd; border-right: 5px solid #1e88e5; padding: 12px 16px; margin: 14px 0; border-radius: 6px;"><strong>📌 باگ اکسل در تاریخ‌های پیوت‌تیبل و راه‌حل آن:</strong><br />
+اکسل به صورت خودکار تاریخ‌ها را در پیوت‌تیبل به «ماه» دسته‌بندی می‌کند (<span lang="en">Auto-Grouping</span>) و در<br />
+نتیجه به جای تاریخ‌های هفتگی، ماه‌های میلادی روی نمودار دیده می‌شوند! راه‌حل: روی یکی از تاریخ‌ها درون جدول<br />
+پیوت‌تیبل کلیک راست کرده و گزینهٔ <strong>آن‌گروپ (<span lang="en">Ungroup</span>)</strong> را می‌زنیم تا<br />
+خوشه‌بندی ماهانه اکسل بشکند و همان تاریخ‌های هفتگی خروجی پاور کوئری نمایان شوند [حدود ۲۲:۴۵].سپس برای درصدی کردن نمایش: در پنل PivotTable Fields روی فلش فیلد مقادیر کلیک کرده -&gt;<br />
+<code>Value Field Settings -&gt; Number Format -&gt; Percentage</code> را انتخاب می‌کنیم تا صرفاً بازهٔ جدول درصدی شود و<br />
+منابع اکسل هدر نرود [حدود ۲۵:۲۰].</p>
+</div>
+</section>
+<p></p>
+<section id="sec-date-extractions">
+<h2 id="date-extractions-title" style="color: #0d47a1; border-bottom: 1px solid #90caf9; padding-bottom: 5px;">۳.<br />
+پردازش و تفکیک ساختار تاریخ در جدول مشتریان (TBL_Customer)</h2>
+<p>در شیت ۴، جدولی شامل محصولات، خریداران، تاریخ سفارش (<em>Date Order</em>) و قیمت به نام <code>TBL_Customer</code><br />
+قرار دارد. ابتدا با کلید <code>Ctrl + T</code> جدول ساخته شده و وارد پاور کوئری می‌شود [حدود ۲۷:۰۵]. در استپ<br />
+<em>Changed Type</em>، بخش ساعت تاریخ با ویرایش کلمه <code>type datetime</code> به <code>type date</code> در<br />
+فرمول‌بار اِم حذف می‌گردد [حدود ۲۸:۰۰].</p>
+<h3 id="sub-split-vs-date-tools">مقایسه تفکیک متنی دلیمیتر با ابزارهای تب Add Column -&gt; Date [حدود ۲۸:۵۰ تا ۳۱:۰۰]</h3>
+<p>اگر داده‌های تاریخ ما <strong>شمسی</strong> باشند، به دلیل اینکه موتور پاور کوئری توابع گاه‌شماری خورشیدی را به<br />
+صورت ذاتی نمی‌شناسد، چاره‌ای جز استفاده از ابزار <a href="power-bi-2-1.html#gl-split-delimiter">Split Column by Delimiter</a> (با<br />
+جداکننده اسلش <code>/</code>) نداریم که تاریخ را به سه ستون عدد سال، ماه و روز تفکیک می‌کند.</p>
+<p>اما اگر تاریخ از نوع <strong>میلادی استاندارد (<span lang="en">Date</span>)</strong> باشد، پاور کوئری ابزارهای<br />
+توکار بسیار هوشمندی در تب <em>Add Column</em> فراهم کرده است که محاسبات تقویمی را بدون قطعه‌قطعه کردن متن انجام<br />
+می‌دهند [حدود ۲۹:۴۰].</p>
+<h3 id="sub-date-components">استخراج اجزای سال، ماه، نام ماه، روز و نام روز [حدود ۳۱:۰۰ تا ۳۳:۳۰]</h3>
+<p>با انتخاب ستون <em>Date Order</em> و ورود به تب <em>Add Column</em>، منوی کرکره‌ای <a href="power-bi-2-1.html#gl-date-menu">Date</a> امکانات زیر را ارائه می‌دهد:</p>
+<ul dir="rtl" style="text-align: right;">
+<li><strong>استخراج سال:</strong> <code>Date -&gt; Year -&gt; Year</code> (تولید ستونی حاوی عدد سال، مثلاً ۲۰۲۲) [حدود<br />
+۳۱:۰۸].</li>
+<li><strong>استخراج شماره ماه:</strong> <code>Date -&gt; Month -&gt; Month</code> (تولید عدد ماه، مثلاً ۱ برای ژانویه، ۲<br />
+برای فوریه).</li>
+<li><strong>استخراج نام کامل ماه:</strong> <code>Date -&gt; Month -&gt; Name of Month</code> (تولید رشته متنی لاتین،<br />
+مثلاً <em>January, February</em>) [حدود ۳۲:۱۰].</li>
+<li><strong>استخراج شماره روز:</strong> <code>Date -&gt; Day -&gt; Day</code> (تولید عدد روز ماه از ۱ تا ۳۱ [حدود<br />
+۳۲:۴۵].</li>
+<li><strong>استخراج نام روز هفته:</strong> <code>Date -&gt; Day -&gt; Name of Day</code> (تولید نام متنی روز هفته، مثلاً<br />
+<em>Monday, Friday</em>) [حدود ۳۳:۱۵]. این ابزار برای تحلیل‌های پروژه‌ای مانند بررسی روزهای دارای بیشترین تاخیر<br />
+در تحویل مدارک یا روزهای وقوع حوادث کارگاهی کاربرد فراوان دارد.</li>
+</ul>
+</section>
+<p></p>
+<section id="sec-column-from-examples">
+<h2 id="col-from-examples-title" style="color: #0d47a1; border-bottom: 1px solid #90caf9; padding-bottom: 5px;">۴.<br />
+استخراج الگو با ابزار Column From Examples (فلش‌فیل پویا)</h2>
+<p>در صورتی که ترکیبی از متن، تاریخ یا کدها مد نظر باشد و کاربر تمایلی به فرمول‌نویسی نداشته باشد، ابزار <a href="power-bi-2-1.html#gl-column-from-examples">Column From Examples</a> در تب <em>Add Column</em> معادل ابزار فلش‌فیل (<span lang="en">Flash Fill</span>) اکسل اما با ماهیت داینامیک است [حدود ۳۴:۲۰].</p>
+<p>نحوه کارکرد:</p>
+<ol dir="rtl" style="text-align: right;">
+<li>ستون مبنا (مثلاً تاریخ سفارش) را انتخاب کرده و از منوی <code>Add Column -&gt; Column From Examples</code> گزینهٔ<br />
+<em>From Selection</em> را می‌زنیم.</li>
+<li>یک ستون خالی در سمت راست جدول باز می‌شود. کافی است در ردیف اول، فرمت دلخواه خود را تایپ کنیم؛ مثلاً اگر تاریخ<br />
+<code>2022-01-15</code> است، تایپ کنیم: <code>Jan-2022</code> [حدود ۳۵:۰۰].</li>
+<li>با زدن کلید اینتر، هوش مصنوعی پاور کوئری الگو را شناسایی کرده و پیش‌نویس خاکستری سایر ردیف‌ها را پر می‌کند و<br />
+تابع متناظر در زبان اِم (مثلاً <code>Date.ToText([Date Order], "MMM-yyyy")</code>) را در بالای جدول نشان می‌دهد.</li>
+</ol>
+<div dir="rtl" style="background: #fff8e1; border-right: 5px solid #f9a825; padding: 12px 16px; margin: 14px 0; border-radius: 6px;"><strong>⭐ ترفند کلاسی در زمان عدم تشخیص هوش نرم‌افزار:</strong><br />
+اگر ساختار داده‌ها پیچیده بود و نرم‌افزار با یک نمونه الگو را اشتباه تشخیص داد، دکمه OK را نزنید! کافی است به سطر<br />
+دوم یا سوم بروید و یک نمونهٔ دیگر را نیز به صورت دستی تایپ کنید. با دو یا سه نمونه (<span lang="en">Sample<br />
+Training</span>)، ضریب خطای هوش نرم‌افزار به صفر می‌رسد [حدود ۳۶:۱۰ تا ۳۶:۴۰].</div>
+</section>
+<p></p>
+<section id="sec-age-duration-calc">
+<h2 id="age-calc-title" style="color: #0d47a1; border-bottom: 1px solid #90caf9; padding-bottom: 5px;">۵. محاسبه سن<br />
+پرسنل و روزهای سپری‌شده پروژه با ابزارهای Age و Duration</h2>
+<p>در سیستم‌های اداری و کنترل پروژه، محاسبه سن پرسنل بر مبنای تاریخ تولد یا محاسبه روزهای سپری‌شده از شروع پروژه<br />
+(<span lang="en">Elapsed Time</span>) چالش همیشگی است. در اکسل سنتی از فرمول‌های نامطمئن مانند<br />
+<code>DATEDIF</code> یا تفریق از تابع <code>TODAY()</code> استفاده می‌شود [حدود ۳۸:۱۰].</p>
+<p>فرآیند استاندارد در پاور کوئری:</p>
+<ol dir="rtl" style="text-align: right;">
+<li>انتخاب ستون تاریخ تولد پرسنل -&gt; ورود به تب <code>Add Column -&gt; Date -&gt; Age</code> [حدود ۳۹:۰۰].</li>
+<li><strong>ماهیت خروجی Age:</strong> این دستور ستونی با نوع داده مدت‌زمان (<a href="power-bi-2-1.html#gl-duration">Duration</a>)<br />
+ایجاد می‌کند. فرمت این ستون به شکل <code>روز.ساعت:دقیقه:ثانیه</code> است (مثلاً <code>14250.08:30:00</code>) که<br />
+نشان‌دهنده فاصله زمانی دقیق میان آن تاریخ تا ثانیهٔ جاری فراخوانی است.</li>
+<li><strong>تبدیل به سال یا روز کامل:</strong> روی ستون ساخته‌شده کلیک کرده و از تب<br />
+<code>Transform -&gt; Duration</code> گزینهٔ <strong>Total Years</strong> را انتخاب می‌کنیم تا طول زمان به سال<br />
+اعشاری (مثلاً ۳۹.۰۴ سال) تبدیل شود [حدود ۴۰:۱۵].</li>
+<li>در نهایت، روی آیکون نوع داده کلیک کرده و آن را به عدد صحیح (<a href="power-bi-2-1.html#gl-whole-number">Whole Number</a>) تبدیل<br />
+می‌کنیم تا اعشار اضافه حذف گردد. این فرآیند با هر بار رفرش، سن واقعی را نسبت به تاریخ روز جاری سیستم بازنشانی<br />
+می‌کند [حدود ۴۱:۲۰].</li>
+</ol>
+</section>
+<p></p>
+<section id="sec-unstructured-financial">
+<h2 id="unstructured-fin-title" style="color: #0d47a1; border-bottom: 1px solid #90caf9; padding-bottom: 5px;">۶.<br />
+پاک‌سازی گزارش‌های مالی نامنظم و فیلتر هوشمند ردیف‌های توتال</h2>
+<p>در شیت ۵، یک گزارش مالی پر از سلول‌های خالی، خطوط عنوان گزارش و ردیف‌های جمع (<span lang="en">Subtotal /<br />
+Total</span>) در انتهای دسته‌ها قرار دارد [حدود ۴۳:۰۰]. اگر این داده‌ها مستقیماً وارد پیوت‌تیبل شوند، ردیف‌های<br />
+توتال با ارقام اصلی جمع شده و گزارش‌های مالی دو برابر نشان داده می‌شوند.</p>
+<div dir="rtl" style="background: #fff8e1; border-right: 5px solid #f9a825; padding: 12px 16px; margin: 14px 0; border-radius: 6px;"><strong>⭐ تکنیک مهندسی فیلتر کردن ردیف‌های Total:</strong><br />
+اشتباه رایج: باز کردن فیلتر ستون دسته‌بندی و برداشتن دستی تیک کلمهٔ <code>Total</code>. این روش خطرناک است زیرا<br />
+اگر در ماه آینده کلمه‌ای به نام <code>Subtotal</code> یا <code>جمع نهایی</code> اضافه شود، در فیلتر باقی<br />
+می‌ماند!<br />
+<strong>روش پایدار:</strong> ستون شماره سند یا تاریخ را بررسی کنید. ردیف‌های توتال و سطرهای خالی عنوان، معمولاً<br />
+فاقد کد تراکنش یا تاریخ هستند و در آن ستون‌ها مقدار <code>null</code> دارند. کافی است روی فلش فیلتر ستون تاریخ<br />
+کلیک کرده و گزینهٔ <strong>Remove Empty</strong> را انتخاب کنید یا تیک مقدار <code>null</code> را بردارید. کل<br />
+سطرهای جمع و خطوط خالی در سراسر جدول با یک استپ پاک‌سازی می‌شوند و در ماه‌های بعد نیز خطا نخواهند داد [حدود ۴۵:۳۰<br />
+تا ۴۷:۱۰].</div>
+</section>
+<p></p>
+<section id="sec-external-excel-daily">
+<h2 id="external-excel-title" style="color: #0d47a1; border-bottom: 1px solid #90caf9; padding-bottom: 5px;">۷.<br />
+فراخوانی و استانداردسازی گزارش روزانه نیروی انسانی از فایل اکسل بیرونی</h2>
+<p>در پروژه‌ها، گزارش روزانه کارگاه (<span lang="en">Daily Report</span>) در قالب فایل‌های اکسل مستقل توسط<br />
+پیمانکاران ارسال می‌شود. هدف ما فراخوانی فایل خارجی <code>Daily Report.xlsx</code> و پاک‌سازی جدول احجام نیروی<br />
+انسانی مستقیم و غیرمستقیم است [حدود ۵۰:۱۰].</p>
+<h3 id="sub-navigating-external-wb">پیمایش در ساختار ورک‌بوک خارجی و رفتار با سلول‌های ادغام‌شده (Merge) [حدود ۵۱:۰۰<br />
+تا ۵۴:۳۰]</h3>
+<p>مسیر فراخوانی: تب <code>Data -&gt; Get Data -&gt; From File -&gt; From Excel Workbook</code> و انتخاب فایل از روی حافظه<br />
+رایانه [حدود ۵۱:۲۰].</p>
+<ul dir="rtl" style="text-align: right;">
+<li><strong>پنجره راهبر (Navigator):</strong> ساختار فایل را نشان می‌دهد. اگر جدول رسمی اکسل تعریف شده باشد با<br />
+آیکون جدول (آبی) و اگر شیت خام باشد با آیکون برگ نمایان است. شیت مورد نظر انتخاب و دکمهٔ <em>Transform Data</em><br />
+فشرده می‌شود.</li>
+<li><strong>رفتار پاور کوئری با سلول‌های Merge:</strong> پاور کوئری مفهوم مرج سلولی را متلاشی می‌کند. محتوای متن<br />
+در سلول بالا-چپ باقی مانده و سایر سلول‌های ادغام‌شده تبدیل به مقادیر خالی (<a href="power-bi-2-1.html#gl-null">null</a>) می‌شوند<br />
+[حدود ۵۳:۱۰].</li>
+</ul>
+<h3 id="sub-cleaning-labor-data">حذف ردیف‌های سربرگ و فیلتر کردن ردیف‌های جمع و مقادیر null [حدود ۵۵:۰۰ تا ۵۹:۰۰]</h3>
+<p>فایل دارای ۴ ردیف سربرگ شرکتی و تاریخ گزارش است. مراحل استانداردسازی:</p>
+<ol dir="rtl" style="text-align: right;">
+<li>دستور <code>Remove Rows -&gt; Remove Top Rows</code> و وارد کردن عدد <code>4</code> جهت پاک کردن هدرهای اضافه<br />
+[حدود ۵۵:۳۵].</li>
+<li>دستور <code>Use First Row as Headers</code> تا ردیف عناوین واقعی (دیسیپلین، رده‌های کارگری و&#8230;) به عنوان<br />
+سرستون رسمی قرار گیرند [حدود ۵۶:۱۰].</li>
+<li>ستون دسته‌بندی کارگری فیلتر شده و تیک گزینه‌های <code>Total Direct</code>، <code>Total Indirect</code> و<br />
+<code>null</code> برداشته می‌شود تا ردیف‌های خالص پرسنلی باقی بمانند [حدود ۵۸:۱۵].</li>
+</ol>
+<h3 id="sub-sum-labor-categories">تجمیع دسته‌های کارگری مستقیم و لود جدول تمیز در شیت فعال [حدود ۵۹:۳۰ تا ۶۶:۰۰]</h3>
+<p>ستون‌های کارگر ساده (<span lang="en">Unskilled</span>)، نیمه‌ماهر (<span lang="en">Semi-Skilled</span>) و ماهر<br />
+(<span lang="en">Skilled</span>) با کلید <code>Ctrl</code> انتخاب شده و از تب<br />
+<code>Add Column -&gt; Statistics -&gt; Sum</code> ستون مجموع نفرات مستقیم تحت عنوان <code>Total Labor</code> تولید<br />
+می‌شود [حدود ۶۰:۱۵].</p>
+<p>سپس با زدن <em>Close &amp; Load</em> داده‌ها در فایل اصلی لود می‌شوند. در جدول اکسل، مدرس ویژگی ردیف سرجمع جدول<br />
+را فعال کرد: کلیک درون جدول -&gt; تب <code>Table Design -&gt; Total Row</code> تا در پایین جدول مجموع کل نیروی انسانی<br />
+حاضر در کارگاه با تابع ایمن <code>SUBTOTAL</code> محاسبه گردد [حدود ۶۴:۳۰].</p>
+<h3 id="sub-refresh-sharing-violation">آزمون رفرش داینامیک و عیب‌یابی خطای Sharing Violation [حدود ۶۷:۰۰ تا ۷۱:۳۰]</h3>
+<div dir="rtl" style="background: #fdecea; border-right: 5px solid #e53935; padding: 12px 16px; margin: 14px 0; border-radius: 6px;"><strong>⚠️ خطای سیستمی اشتراک‌گذاری فایل (Sharing Violation):</strong><br />
+مدرس فایل مبدا <code>Daily Report.xlsx</code> را در ویندوز باز کرد، تعداد کارگران را تغییر داد و بدون بستن فایل<br />
+مبدا، در فایل مقصد دکمهٔ <em>Refresh</em> را زد. عملیات متوقف شد و ارور قرمز زیر صادر گردید:<em>«The process cannot access the file because it is being used by another process.»</em></p>
+<p><strong>ریشه و راه‌حل:</strong> وقتی یک فایل اکسل در سیستم باز است، سیستم‌عامل ویندوز یک قفل موقت روی آن<br />
+ایجاد می‌کند. موتور پاور کوئری برای خواندن بیت‌های داده نیازمند دسترسی خواندن انحصاری است. برای رفرش موفق، فایل<br />
+مبدا اکسل باید حتماً ذخیره و <strong>بسته (<span lang="en">Close</span>)</strong> شود [حدود ۶۸:۲۰ تا ۶۹:۱۰].</p>
+</div>
+</section>
+<p></p>
+<section id="sec-web-scraping">
+<h2 id="web-scraping-title" style="color: #0d47a1; border-bottom: 1px solid #90caf9; padding-bottom: 5px;">۸.<br />
+استخراج داده‌های زنده از بستر وب (From Web) و شیرپوینت</h2>
+<p>یکی از قابلیت‌های برجسته پاور کوئری، وب‌اسکرپینگ (<span lang="en">Web Scraping</span>) ساختاریافته بدون نیاز به<br />
+برنامه‌نویسی پایتون است [حدود ۷۴:۰۰].</p>
+<ul dir="rtl" style="text-align: right;">
+<li>مسیر اجرا: <code>Data -&gt; Get Data -&gt; From Other Sources -&gt; From Web</code>.</li>
+<li>در کادر بازشده آدرس اینترنتی (<span lang="en">URL</span>) صفحه حاوی جدول وارد می‌شود.</li>
+<li><strong>موتور تحلیل HTML:</strong> پاور کوئری کدهای صفحه را اسکن کرده و تمام تگ‌های <code>&lt;table&gt;</code><br />
+را به صورت جداول شماره‌گذاری‌شده (Table ۱, Table ۲) در Navigator فهرست می‌کند [حدود ۷۵:۴۰].</li>
+<li>با انتخاب جدول و ورود به محیط Transform، می‌توان ستون‌های نام و نام خانوادگی را با دستور <em>Merge<br />
+Columns</em> ادغام کرد و داده‌های وب را در اکسل لود نمود [حدود ۷۸:۱۰].</li>
+</ul>
+<div dir="rtl" style="background: #eef7ee; border-right: 5px solid #43a047; padding: 12px 16px; margin: 14px 0; border-radius: 6px;"><strong>💡 محدودیت مهم در استخراج داده‌های زنده رمزارز و بورس:</strong><br />
+در پاسخ به سوال دانشجو پیرامون اتصال به قیمت لحظه‌ای بیت‌کوین یا طلا، استاد توضیح داد که پاور کوئری ساختار ایستا<br />
+(<span lang="en">Static DOM</span>) صفحات وب را می‌خواند. داده‌های لحظه‌ای که با فناوری جاوااسکریپت و وب‌سوکت مدام<br />
+رندر می‌شوند با وب‌کانکتور ساده اکسل خوانده نمی‌شوند و برای آن‌ها باید از وب‌سرویس‌های ارائه‌دهنده <strong>API<br />
+(فرمت JSON)</strong> استفاده کرد [حدود ۷۹:۳۰ تا ۸۱:۰۰].</div>
+</section>
+<p></p>
+<section id="sec-pdf-importing">
+<h2 id="pdf-import-title" style="color: #0d47a1; border-bottom: 1px solid #90caf9; padding-bottom: 5px;">۹. استخراج،<br />
+تبدیل و پاک‌سازی داده‌ها از فایل‌های PDF</h2>
+<p>در بسیاری از مناقصات و پروژه‌ها، گانت‌چارت یا صورت‌وضعیت مالی صرفاً به صورت فایل غیرقابل ویرایش PDF در اختیار<br />
+واحد کنترل پروژه قرار می‌گیرد [حدود ۸۳:۰۰].</p>
+<ol dir="rtl" style="text-align: right;">
+<li>مسیر اجرا: <code>Data -&gt; Get Data -&gt; From File -&gt; From PDF</code>.</li>
+<li>پاور کوئری سند پی‌دی‌اف را آنالیز کرده و دو ساختار ارائه می‌دهد: جداول شناسایی‌شده در هر صفحه (<span lang="en">Table 001</span>) یا کل داده‌های صفحه (<span lang="en">Page 001</span>) [حدود ۸۴:۲۰].</li>
+<li><strong>تمرین کلاسی ساختار شکست کار (WBS):</strong> مدرس یک فایل پی‌دی‌اف خروجی چاپ پریماورا P6 را فراخوانی<br />
+کرد. با حذف سطرهای متفرقه و جداسازی کدهای فعالیت از طریق <em>Split Column</em>، کل داده‌های محبوس در PDF در کمتر<br />
+از دو دقیقه تبدیل به جدول ساختاریافته اکسل شدند [حدود ۸۵:۱۰ تا ۸۸:۳۰].</li>
+</ol>
+</section>
+<p></p>
+<section id="sec-append-queries">
+<h2 id="append-queries-title" style="color: #0d47a1; border-bottom: 1px solid #90caf9; padding-bottom: 5px;">۱۰.<br />
+معماری یکپارچه‌سازی و الحاق کوئری‌ها (Append Queries)</h2>
+<p>در پروژه‌های سازمانی، داده‌ها معمولاً ماهانه، هفتگی یا بر اساس ایستگاه‌های کاری در شیت‌ها یا فایل‌های مجزا ثبت<br />
+می‌شوند. چالش اساسی، قرار دادن این داده‌ها زیر پای هم در یک جدول واحد است [حدود ۹۰:۰۰].</p>
+<h3 id="sub-append-concept">مفهوم الحاق ساختاری ردیف‌ها و مدیریت ستون‌های ناهمسان [حدود ۹۰:۵۰ تا ۹۴:۰۰]</h3>
+<div dir="rtl" style="background: #f5f0ff; border-right: 5px solid #7e57c2; padding: 12px 16px; margin: 14px 0; border-radius: 6px;"><strong>📖 تعریف الحاق (Append):</strong><br />
+عملیات الحاق (<span lang="en">Append</span>) به معنای متصل کردن رکوردهای دو یا چند جدول به صورت عمودی زیر همدیگر<br />
+است (معادل <code>UNION ALL</code> در زبان SQL). این عملیات با پیوند افقی (<span lang="en">Merge / Join</span>) که<br />
+ستون‌ها را بر اساس کلید مشترک کنار هم می‌گذارد، تفاوت ماهوی دارد.</div>
+<div dir="rtl" style="background: #fff8e1; border-right: 5px solid #f9a825; padding: 12px 16px; margin: 14px 0; border-radius: 6px;"><strong>⭐ قانون طلایی الحاق (تطابق کامل هدرها):</strong><br />
+پاور کوئری ردیف‌ها را بر مبنای <strong>نام ستون (<span lang="en">Column Header</span>)</strong> زیر هم می‌چیند نه<br />
+بر مبنای ترتیب فیزیکی آن‌ها! بنابراین:</p>
+<ul dir="rtl" style="text-align: right; margin-bottom: 0;">
+<li>اگر در جدول اول ستونی به نام <code>Cost</code> باشد و در جدول دوم با حرف کوچک <code>cost</code> نوشته شده<br />
+باشد، به دلیل حساسیت به حروف، پاور کوئری دو ستون مجزا در جدول نهایی می‌سازد که یکی برای ماه‌های اول پر و برای<br />
+ماه دوم خالی است!</li>
+<li>قبل از اجرای Append، املای تمام سرستون‌ها و حتی فواصل خالی آن‌ها باید یکسان‌سازی شوند [حدود ۹۳:۲۰ تا ۹۴:۱۰].</li>
+</ul>
+</div>
+<h3 id="sub-default-connection-setting">تغییر تنظیمات پیش‌فرض نرم‌افزار به بارگذاری اتصالی (Connection Only) [حدود<br />
+۹۵:۱۰ تا ۹۸:۳۰]</h3>
+<p>اگر بخواهیم ۱۲ فایل مربوط به ۱۲ ماه سال را وارد اکسل کنیم، به صورت پیش‌فرض اکسل ۱۲ شیت جدید باز می‌کند و فایل<br />
+فوق‌العاده سنگین و شلوغ می‌شود. استاد تغییر این رفتار سیستمی را آموزش داد:</p>
+<ul dir="rtl" style="text-align: right;">
+<li>مسیر تنظیمات: <code>File -&gt; Options and settings -&gt; Query Options -&gt; Current Workbook -&gt; Data Load</code>.</li>
+<li>گزینهٔ پیش‌فرض را از حالت <em>Default Load Settings</em> خارج کرده و روی <strong>Specify custom default load<br />
+settings</strong> می‌گذاریم.</li>
+<li>تیک <em>Load to worksheet</em> را برداشته و تیک <strong>Only Create Connection</strong> را فعال می‌کنیم [حدود<br />
+۹۶:۴۰ تا ۹۷:۲۰].</li>
+<li>از این پس، هر جدولی که وارد پاور کوئری شود، بدون ایجاد شیت فیزیکی در اکسل، صرفاً به حافظهٔ موقت موتور کوئری<br />
+متصل می‌گردد.</li>
+</ul>
+<h3 id="sub-multi-month-append">الحاق کوئری‌های ژانویه، فوریه و مارس و ساخت پیوت‌تیبل جامع Final_Report [حدود ۹۹:۰۰<br />
+تا ۱۰۷:۰۰]</h3>
+<p>سناریوی عملیاتی: سه جدول فروش ماهانه به نام‌های <code>Jan</code>، <code>Feb</code> و <code>Mar</code> وارد کوئری<br />
+می‌شوند:</p>
+<ol dir="rtl" style="text-align: right;">
+<li>از تب <code>Home -&gt; Append Queries</code> فلش کوچک کنار آن را زده و گزینهٔ <a href="power-bi-2-1.html#gl-append-as-new">Append<br />
+Queries as New</a> را انتخاب می‌کنیم تا جداول اولیه دست‌نخورده باقی بمانند [حدود ۱۰۱:۱۵].</li>
+<li>در پنجره بازشده، رادیوباتن <strong>Three or more tables</strong> را انتخاب می‌کنیم.</li>
+<li>جداول <em>Jan</em>، <em>Feb</em> و <em>Mar</em> را از کادر چپ به کادر راست اضافه کرده و OK می‌کنیم [حدود<br />
+۱۰۲:۰۰].</li>
+<li>نام کوئری جدید به <code>Final_Report</code> تغییر داده می‌شود. تمام ردیف‌های سه‌ماهه با حفظ یکپارچگی زیر هم<br />
+مستقر شده‌اند.</li>
+<li>از تب <em>Home</em> گزینهٔ <code>Close &amp; Load To... -&gt; PivotTable Report</code> انتخاب شده و گزارش تحلیلی<br />
+سه‌ماهه همراه با اسلایسر در یک شیت پاکیزه پیاده‌سازی می‌گردد [حدود ۱۰۵:۰۰ تا ۱۰۷:۰۰].</li>
+</ol>
+</section>
+<p></p>
+<section id="sec-glossary">
+<h2 id="glossary-title-s2" style="color: #0d47a1; border-bottom: 1px solid #90caf9; padding-bottom: 5px;">۱۱.<br />
+واژه‌نامهٔ جامع و تخصصی جلسه دوم</h2>
+<div style="overflow-x: auto;">
+<table dir="rtl" style="text-align: right; width: 100%; border-collapse: collapse; margin-bottom: 20px;">
+<tbody>
+<tr style="background: #f0f0f0;">
+<th style="border: 1px solid #cccccc; padding: 8px; width: 20%;">اصطلاح (فارسی و لاتین)</th>
+<th style="border: 1px solid #cccccc; padding: 8px; width: 35%;">تعریف طبق محتوای کلاس</th>
+<th style="border: 1px solid #cccccc; padding: 8px; width: 30%;">توضیح و زمینهٔ استفاده</th>
+<th style="border: 1px solid #cccccc; padding: 8px; width: 15%;">تأکید امتحانی؟</th>
+</tr>
+<tr id="gl-append">
+<td style="border: 1px solid #cccccc; padding: 8px;"><strong>الحاق کوئری‌ها (<span lang="en">Append<br />
+Queries</span>)</strong></td>
+<td style="border: 1px solid #cccccc; padding: 8px;">عملیات تجمیع عمودی و قرار دادن سطرهای چند جدول هم‌ساختار<br />
+زیر یکدیگر.</td>
+<td style="border: 1px solid #cccccc; padding: 8px;">معادل UNION ALL؛ تجمیع فایل‌های ماهانه یا گزارش‌های<br />
+دوره‌ای.</td>
+<td style="border: 1px solid #cccccc; padding: 8px; text-align: center;">بله</td>
+</tr>
+<tr id="gl-append-as-new">
+<td style="border: 1px solid #cccccc; padding: 8px;"><strong>الحاق به عنوان کوئری جدید (<span lang="en">Append<br />
+Queries as New</span>)</strong></td>
+<td style="border: 1px solid #cccccc; padding: 8px;">دستوری که خروجی الحاق را در یک کوئری مستقل جدید می‌سازد و<br />
+جداول پایه را دست‌نخورده نگه می‌دارد.</td>
+<td style="border: 1px solid #cccccc; padding: 8px;">روش استاندارد جهت حفظ ساختار ماژولار پایپ‌لاین.</td>
+<td style="border: 1px solid #cccccc; padding: 8px; text-align: center;">بله</td>
+</tr>
+<tr id="gl-duration">
+<td style="border: 1px solid #cccccc; padding: 8px;"><strong>مدت‌زمان (<span lang="en">Duration</span>)</strong></td>
+<td style="border: 1px solid #cccccc; padding: 8px;">نوع داده زمانی در پاور کوئری که طول فاصله بین دو زمان را با<br />
+مقیاس روز، ساعت، دقیقه و ثانیه نگه می‌دارد.</td>
+<td style="border: 1px solid #cccccc; padding: 8px;">خروجی دستور Age؛ تبدیل به سال کامل با دستور Total Years.</td>
+<td style="border: 1px solid #cccccc; padding: 8px; text-align: center;">بله</td>
+</tr>
+<tr id="gl-column-from-examples">
+<td style="border: 1px solid #cccccc; padding: 8px;"><strong>ستون بر مبنای الگو (<span lang="en">Column From<br />
+Examples</span>)</strong></td>
+<td style="border: 1px solid #cccccc; padding: 8px;">ابزار تولید خودکار ستون با کدنویسی M هوشمند با تایپ نمونه<br />
+خروجی توسط کاربر.</td>
+<td style="border: 1px solid #cccccc; padding: 8px;">معادل پویا و داینامیک Flash Fill در محیط اکسل سنتی.</td>
+<td style="border: 1px solid #cccccc; padding: 8px; text-align: center;">بله</td>
+</tr>
+<tr id="gl-end-of-week">
+<td style="border: 1px solid #cccccc; padding: 8px;"><strong>پایان هفته (<span lang="en">End of<br />
+Week</span>)</strong></td>
+<td style="border: 1px solid #cccccc; padding: 8px;">تبدیل روزهای مختلف یک هفته به تاریخ آخرین روز همان هفته.</td>
+<td style="border: 1px solid #cccccc; padding: 8px;">کلید گروه‌بندی جهت تجمیع هفتگی بودجه‌های روزانه P6.</td>
+<td style="border: 1px solid #cccccc; padding: 8px; text-align: center;">بله</td>
+</tr>
+<tr id="gl-null">
+<td style="border: 1px solid #cccccc; padding: 8px;"><strong>نال / تهی (<span lang="en">null</span>)</strong></td>
+<td style="border: 1px solid #cccccc; padding: 8px;">نشان‌دهنده فقدان کامل مقدار در دیتابیس؛ حاصل شکستن سلول‌های<br />
+ادغام‌شده اکسل.</td>
+<td style="border: 1px solid #cccccc; padding: 8px;">معیار فیلتر کردن ردیف‌های خالی و ردیف‌های جمع گزارش‌های<br />
+مالی.</td>
+<td style="border: 1px solid #cccccc; padding: 8px; text-align: center;">بله</td>
+</tr>
+<tr id="gl-ungroup">
+<td style="border: 1px solid #cccccc; padding: 8px;"><strong>آن‌گروپ (<span lang="en">Ungroup</span>)</strong></td>
+<td style="border: 1px solid #cccccc; padding: 8px;">دستوری در پیوت‌تیبل اکسل برای شکستن دسته‌بندی خودکار ماهانه<br />
+و نمایش تاریخ‌های خام.</td>
+<td style="border: 1px solid #cccccc; padding: 8px;">جهت نمایش صحیح تاریخ‌های هفتگی در نمودار S پیشرفت.</td>
+<td style="border: 1px solid #cccccc; padding: 8px; text-align: center;">بله</td>
+</tr>
+<tr id="gl-split-delimiter">
+<td style="border: 1px solid #cccccc; padding: 8px;"><strong>تفکیک با دلیمیتر (<span lang="en">Split by<br />
+Delimiter</span>)</strong></td>
+<td style="border: 1px solid #cccccc; padding: 8px;">شکستن رشته متنی بر مبنای کاراکتر جداکننده مانند اسلش یا<br />
+خط‌تیره.</td>
+<td style="border: 1px solid #cccccc; padding: 8px;">تنها راهکار تفکیک اجزای تاریخ‌های شمسی در پاور کوئری.</td>
+<td style="border: 1px solid #cccccc; padding: 8px; text-align: center;">خیر</td>
+</tr>
+<tr id="gl-date-menu">
+<td style="border: 1px solid #cccccc; padding: 8px;"><strong>منوی تاریخ (<span lang="en">Date<br />
+Menu</span>)</strong></td>
+<td style="border: 1px solid #cccccc; padding: 8px;">مجموعه ابزارهای استخراج بخش‌های تقویمی از داده‌های<br />
+استاندارد Date.</td>
+<td style="border: 1px solid #cccccc; padding: 8px;">استخراج مستقیم Year ،Month ،Name of Month و Name of Day.</td>
+<td style="border: 1px solid #cccccc; padding: 8px; text-align: center;">بله</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<p></p>
+<section id="sec-examples-matrix">
+<h2 id="examples-matrix-title-s2" style="color: #0d47a1; border-bottom: 1px solid #90caf9; padding-bottom: 5px;">۱۲.<br />
+جدول ماتریس سناریوها و مطالعات موردی</h2>
+<div style="overflow-x: auto;">
+<table dir="rtl" style="text-align: right; width: 100%; border-collapse: collapse; margin-bottom: 20px;">
+<tbody>
+<tr style="background: #f0f0f0;">
+<th style="border: 1px solid #cccccc; padding: 8px; width: 20%;">عنوان سناریو</th>
+<th style="border: 1px solid #cccccc; padding: 8px; width: 45%;">شرح رویداد و مسئله کلاسی</th>
+<th style="border: 1px solid #cccccc; padding: 8px; width: 25%;">راه‌حل و نتیجه‌گیری استاد</th>
+<th style="border: 1px solid #cccccc; padding: 8px; width: 10%;">لینک</th>
+</tr>
+<tr>
+<td style="border: 1px solid #cccccc; padding: 8px;"><strong>استخراج منحنی S از TBL_P6</strong></td>
+<td style="border: 1px solid #cccccc; padding: 8px;">تبدیل بودجه تجمعی روزانه افقی به پیشرفت درصدی هفتگی برای<br />
+رسم چارت S.</td>
+<td style="border: 1px solid #cccccc; padding: 8px;">ترنسپوز، استفاده از Max به جای Sum در Group By هفتگی، تقسیم<br />
+بر ۱۰۰۰ و Ungroup در پیوت.</td>
+<td style="border: 1px solid #cccccc; padding: 8px;"><a href="power-bi-2-1.html#sec-p6-scurve">بخش ۲</a></td>
+</tr>
+<tr>
+<td style="border: 1px solid #cccccc; padding: 8px;"><strong>محاسبه سن پرسنل با تابع Age</strong></td>
+<td style="border: 1px solid #cccccc; padding: 8px;">محاسبه سن دقیق و پویا بر مبنای ستون تاریخ تولد پرسنل بدون<br />
+فرمول‌های متزلزل سنتی.</td>
+<td style="border: 1px solid #cccccc; padding: 8px;">اعمال Age، تبدیل واحد با<br />
+<code>Duration -&gt; Total Years</code> و گرد کردن به Whole Number.</td>
+<td style="border: 1px solid #cccccc; padding: 8px;"><a href="power-bi-2-1.html#sec-age-duration-calc">بخش ۵</a></td>
+</tr>
+<tr>
+<td style="border: 1px solid #cccccc; padding: 8px;"><strong>فیلتر ردیف‌های جمع گزارش مالی</strong></td>
+<td style="border: 1px solid #cccccc; padding: 8px;">وجود ردیف‌های Total که باعث دوبرابر شدن ارقام در تحلیل‌های<br />
+بعدی می‌شد.</td>
+<td style="border: 1px solid #cccccc; padding: 8px;">فیلتر کردن مقادیر null روی ستون تاریخ یا شناسه جهت حذف<br />
+مطمئن تمام ردیف‌های جمع.</td>
+<td style="border: 1px solid #cccccc; padding: 8px;"><a href="power-bi-2-1.html#sec-unstructured-financial">بخش ۶</a></td>
+</tr>
+<tr>
+<td style="border: 1px solid #cccccc; padding: 8px;"><strong>خطای Sharing Violation در فایل خارجی</strong></td>
+<td style="border: 1px solid #cccccc; padding: 8px;">بروز ارور قرمز به دلیل باز بودن فایل منبع اکسل Daily Report<br />
+حین رفرش در فایل مقصد.</td>
+<td style="border: 1px solid #cccccc; padding: 8px;">بستن و آزادسازی فایل مبدا در ویندوز جهت امکان دسترسی موتور<br />
+کوئری به سکتورهای داده.</td>
+<td style="border: 1px solid #cccccc; padding: 8px;"><a href="power-bi-2-1.html#sub-refresh-sharing-violation">بخش ۷</a></td>
+</tr>
+<tr>
+<td style="border: 1px solid #cccccc; padding: 8px;"><strong>الحاق فایل‌های سه‌ماهه (Jan, Feb, Mar)</strong></td>
+<td style="border: 1px solid #cccccc; padding: 8px;">تجمیع داده‌های فروش سه ماهه مجزا بدون ایجاد شیت‌های اضافه و<br />
+متفرقه در فایل.</td>
+<td style="border: 1px solid #cccccc; padding: 8px;">تنظیم بارگذاری اتصالی (Connection Only) و استفاده از Append<br />
+Queries as New.</td>
+<td style="border: 1px solid #cccccc; padding: 8px;"><a href="power-bi-2-1.html#sub-multi-month-append">بخش ۱۰</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<p></p>
+<section id="sec-stats-settings">
+<h2 id="stats-settings-title-s2" style="color: #0d47a1; border-bottom: 1px solid #90caf9; padding-bottom: 5px;">۱۳.<br />
+جدول شناسه‌ها، آمار، تنظیمات نرم‌افزاری و مسیرها</h2>
+<div style="overflow-x: auto;">
+<table dir="rtl" style="text-align: right; width: 100%; border-collapse: collapse; margin-bottom: 20px;">
+<tbody>
+<tr style="background: #f0f0f0;">
+<th style="border: 1px solid #cccccc; padding: 8px; width: 25%;">مورد / عبارت</th>
+<th style="border: 1px solid #cccccc; padding: 8px; width: 25%;">مشخصه یا مقدار</th>
+<th style="border: 1px solid #cccccc; padding: 8px; width: 20%;">دسته‌بندی فنی</th>
+<th style="border: 1px solid #cccccc; padding: 8px; width: 30%;">توضیح کاربرد در کلاس</th>
+</tr>
+<tr>
+<td style="border: 1px solid #cccccc; padding: 8px;"><strong>بودجه کل پروژه</strong></td>
+<td style="border: 1px solid #cccccc; padding: 8px;">عدد ۱۰۰۰</td>
+<td style="border: 1px solid #cccccc; padding: 8px;">مقسوم‌علیه ریاضی</td>
+<td style="border: 1px solid #cccccc; padding: 8px;">مبنای تقسیم مبالغ بودجه در ابزار Divide جهت تبدیل به درصد<br />
+پیشرفت فیزیکی.</td>
+</tr>
+<tr>
+<td style="border: 1px solid #cccccc; padding: 8px;"><strong>Daily Report.xlsx</strong></td>
+<td style="border: 1px solid #cccccc; padding: 8px;">نام فایل اکسل بیرونی</td>
+<td style="border: 1px solid #cccccc; padding: 8px;">منبع خارجی داده</td>
+<td style="border: 1px solid #cccccc; padding: 8px;">گزارش روزانه کارگاهی جهت آموزش پیمایش، حذف سربرگ و پاک‌سازی<br />
+داده نیروی انسانی.</td>
+</tr>
+<tr>
+<td style="border: 1px solid #cccccc; padding: 8px;"><strong>Final_Report</strong></td>
+<td style="border: 1px solid #cccccc; padding: 8px;">نام کوئری تجمیعی</td>
+<td style="border: 1px solid #cccccc; padding: 8px;">شیء پاور کوئری</td>
+<td style="border: 1px solid #cccccc; padding: 8px;">کوئری حاصل از دستور الحاق ۳ ماهه (Jan, Feb, Mar) که به<br />
+پیوت‌تیبل متصل شد.</td>
+</tr>
+<tr>
+<td style="border: 1px solid #cccccc; padding: 8px;"><strong>تنظیم Only Create Connection</strong></td>
+<td style="border: 1px solid #cccccc; padding: 8px;">تنظیم Global / Current Workbook</td>
+<td style="border: 1px solid #cccccc; padding: 8px;">پیکربندی سیستم</td>
+<td style="border: 1px solid #cccccc; padding: 8px;">جلوگیری از ساخت شیت‌های ناخواسته هنگام ورود جداول پایه برای<br />
+عملیات Append.</td>
+</tr>
+<tr>
+<td style="border: 1px solid #cccccc; padding: 8px;"><strong>Three or more tables</strong></td>
+<td style="border: 1px solid #cccccc; padding: 8px;">گزینه پنجره Append</td>
+<td style="border: 1px solid #cccccc; padding: 8px;">گزینه عملیاتی</td>
+<td style="border: 1px solid #cccccc; padding: 8px;">امکان انتخاب هم‌زمان نامحدود جدول جهت الحاق یکپارچه در یک<br />
+گام.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<p></p>
+<section id="sec-exam-points">
+<h2 id="exam-points-title-s2" style="color: #0d47a1; border-bottom: 1px solid #90caf9; padding-bottom: 5px;">۱۴.<br />
+کپسول نکات کلیدی امتحانی و استخدامی</h2>
+<ol dir="rtl" style="text-align: right; line-height: 2.2;">
+<li><a href="power-bi-2-1.html#sub-weekly-grouping-max"><strong>منطق انتخاب Max در داده‌های تجمعی:</strong></a> در عملیات گروه‌بندی<br />
+زمانی (مانند هفتگی یا ماهانه)، اگر داده‌ها ماهیت <em>Cumulative</em> داشته باشند، نباید از تابع <code>Sum</code><br />
+استفاده شود؛ زیرا ارقام ماقبل را تکراری جمع می‌زند. تابع انحصاری صحیح <code>Max</code> است.</li>
+<li><a href="power-bi-2-1.html#sub-formula-bar-edit"><strong>اصلاح تایپ در کد زبان M:</strong></a> برای تغییر تاریخ و ساعت به تاریخ<br />
+خالص، به جای ایجاد یک استپ جدید، کلمه <code>datetime</code> را در فرمول‌بار استپ <em>Changed Type</em> به<br />
+<code>date</code> ویرایش می‌کنیم.</li>
+<li><a href="power-bi-2-1.html#sub-pivot-ungroup-fix"><strong>دستور Ungroup در پیوت‌تیبل:</strong></a> پیوت‌چارت به طور خودکار<br />
+تاریخ‌ها را به ماه خوشه‌بندی می‌کند. برای دیدن تاریخ‌های هفتگی دقیق، کلیک راست روی تاریخ پیوت و زدن گزینهٔ<br />
+<em>Ungroup</em> الزامی است.</li>
+<li><a href="power-bi-2-1.html#sub-append-concept"><strong>تفاوت بنیادین Append و Merge:</strong></a> ابزار Append ردیف‌ها را به<br />
+صورت عمودی زیر هم اضافه می‌کند (سطر به سطر) و نیازمند یکسانی نام سرستون‌هاست؛ در حالی که Merge ستون‌ها را به<br />
+صورت افقی بر اساس یک ستون کلید مشترک کنار هم قرار می‌دهد.</li>
+<li><a href="power-bi-2-1.html#sec-unstructured-financial"><strong>استراتژی فیلتر پایدار برای Total:</strong></a> به جای جستجو و<br />
+حذف متن Total، فیلتر کردن ردیف‌های <code>null</code> در ستون شناسه تراکنش یا تاریخ، پایدارترین شیوه حذف سرجمع‌ها<br />
+و سطرهای خالی است.</li>
+<li><a href="power-bi-2-1.html#sub-refresh-sharing-violation"><strong>علت ارور Sharing Violation:</strong></a> باز بودن فایل اکسل<br />
+مبدا در نرم‌افزار اکسل هنگام اجرای دستور Refresh در فایل مقصد.</li>
+</ol>
+</section>
+<p></p>
+<section id="sec-side-notes">
+<h2 id="side-notes-title-s2" style="color: #0d47a1; border-bottom: 1px solid #90caf9; padding-bottom: 5px;">۱۵.<br />
+جزئیات تکمیلی، توصیه‌های نرم‌افزاری و حاشیه‌های استاد</h2>
+<div dir="rtl" style="background: #eef7ee; border-right: 5px solid #43a047; padding: 12px 16px; margin: 14px 0; border-radius: 6px;"><strong>💡 توصیه‌های مدیریتی در طراحی جداول پروژه‌ای:</strong>استاد متذکر شد که در گزارش‌های کنترل پروژه هرگز نباید داده‌های تجمیعی و دوره‌ای در یک شیت بدون برچسب مخلوط<br />
+شوند. همچنین استفاده از سلول‌های ادغام‌شده (Merge) در فایل‌های خامی که قرار است وارد سیستم‌های هوش تجاری شوند<br />
+اکیداً ممنوع است؛ زیرا هزینه‌های پاک‌سازی داده را به شدت افزایش می‌دهد [حدود ۵۳:۴۰].</div>
+</section>
+<p></p>
+<section id="sec-qa-class">
+<h2 id="qa-class-title-s2" style="color: #0d47a1; border-bottom: 1px solid #90caf9; padding-bottom: 5px;">۱۶. میز<br />
+پرسش و پاسخ‌های فنی دانشجویان</h2>
+<div style="margin-bottom: 15px; border-left: 3px solid #1e88e5; padding-left: 10px;">
+<p><strong>سؤال دانشجو:</strong> اگر در عملیات Append یکی از جداول ستونی اضافه داشته باشد چه اتفاقی می‌افتد؟ [حدود<br />
+۹۲:۱۵]</p>
+<p><strong>پاسخ استاد:</strong> کوئری با خطا متوقف نمی‌شود؛ بلکه آن ستون اضافه در جدول نهایی ایجاد شده و برای<br />
+ردیف‌های متعلق به جداولی که آن ستون را نداشتند، مقدار <code>null</code> ثبت می‌گردد.</p>
+</div>
+<div style="margin-bottom: 15px; border-left: 3px solid #1e88e5; padding-left: 10px;">
+<p><strong>سؤال دانشجو:</strong> آیا می‌توانیم وب‌اسکرپینگ را طوری تنظیم کنیم که بدون باز کردن فایل هر ۱۰ دقیقه<br />
+رفرش شود؟ [حدود ۸۰:۱۰]</p>
+<p><strong>پاسخ استاد:</strong> در اکسل دسکتاپ فقط زمانی که فایل باز باشد می‌توان در تنظیمات کانکشن (Connection<br />
+Properties) رفرش دوره‌ای مثلاً هر ۱۵ دقیقه تعریف کرد؛ اما رفرش مداوم پس‌زمینه بدون باز بودن سیستم متعلق به سرویس<br />
+ابری <em>Power BI Service</em> و Gateway است.</p>
+</div>
+</section>
+<p></p>
+<section id="sec-deep-analysis">
+<h2 id="deep-analysis-title-s2" style="color: #0d47a1; border-bottom: 1px solid #90caf9; padding-bottom: 5px;">۱۷.<br />
+تحلیل عمیق و منطق جریان داده (نمودار فلوچارت Mermaid)</h2>
+<p>فلوچارت زیر مسیر کامل پردازش ماتریس پریماورا به منحنی S و پایپ‌لاین چندمنبعی الحاق (Append Pipeline) تدریس‌شده در<br />
+این جلسه را به تصویر می‌کشد:</p>
+<pre class="mermaid">        flowchart RL
+            subgraph S1["فرآیند استخراج منحنی S از پریماورا P6"]
+                A["داده‌های روزانه افقی P6"] --&gt;|"Ctrl+T بدون هدر"| B["جدول TBL_P6"]
+                B --&gt;|"حذف ستون‌های اضافی و ترنسپوز"| C["دو ستون عمودی تاریخ و بودجه"]
+                C --&gt;|"اصلاح کد M به type date"| D["حذف ساعت از تاریخ"]
+                D --&gt;|"ابزار End of Week"| E["تاریخ‌های یکپارچه هفتگی"]
+                E --&gt;|"Group By با تابع MAX"| F["بودجه تجمعی پایان هفته"]
+                F --&gt;|"Divide بر ۱۰۰۰ و لود در PivotChart"| G["منحنی S درصدی پیشرفت پروژه"]
+            end
+        
+            subgraph S2["معماری الحاق فایل‌های دوره‌ای Append"]
+                H["فایل‌های Jan / Feb / Mar"] --&gt;|"تنظیم پیش‌فرض Connection Only"| I["اتصال‌های سه‌گانه در حافظه"]
+                I --&gt;|"دستور Append Queries as New"| J["کوئری واحد Final_Report"]
+                J --&gt;|"تطابق اسامی ستون‌ها و مدیریت null"| K["گزارش جامع پیوت‌تیبل و داشبورد"]
+            end
+</pre>
+</section>
+<p></p>
+<section id="sec-final-conclusion">
+<h2 id="final-conclusion-title-s2" style="color: #0d47a1; border-bottom: 1px solid #90caf9; padding-bottom: 5px;">۱۸. نتیجه‌گیری اصلی و پیام راهبردی جلسه دوم</h2>
+<p>فایل اول جلسه دوم اثبات کرد که تسلط بر پاور کوئری مرزهای اکسل را از یک صفحه گسترده ساده به یک ابزار جامع ادغام<br />
+داده (<span lang="en">ETL Platform</span>) ارتقا می‌دهد. مهندس داده با اتکا به تفکیک داده‌های تجمعی از دوره‌ای،<br />
+بهره‌گیری از توابع مدرن تقویم و سن، استخراج مستقیم از اسناد محبوس در وب و PDF و استقرار معماری سبک الحاق کوئری‌ها<br />
+(Append)، قادر است سیستم‌های گزارش‌گیری پروژه‌ای را به موتورهایی خودران، پیوسته و مصون از خطای انسانی تبدیل کند.</p>
+</section>
+<p></p>
+<section id="sec-self-test">
+<h2 id="self-test-title-s2" style="color: #0d47a1; border-bottom: 1px solid #90caf9; padding-bottom: 5px;">۱۹.<br />
+خودآزمون جامع سنجش یادگیری (تستی، کوتاه‌پاسخ و تشریحی)</h2>
+<p></p>
+<div style="background: #fdfdfd; border: 1px solid #e0e0e0; padding: 12px 16px; margin: 12px 0; border-radius: 6px;">
+<p><strong>۱. (تستی) چرا در تجمیع هفتگی بودجه خروجی نرم‌افزار پریماورا P6 در پاور کوئری باید از عملگر Max استفاده<br />
+کرد نه Sum؟</strong></p>
+<p>الف) چون عملگر Sum روی تاریخ‌ها کار نمی‌کند.<br />
+ب) چون داده‌های بودجه ماهیت تجمعی (Cumulative) دارند و Sum مبالغ روزهای قبل را مکرراً جمع می‌زند.<br />
+ج) چون تابع Max سرعت پردازش بالاتری در اکسل دارد.<br />
+د) فرقی ندارد و هر دو نتیجه یکسانی می‌دهند.</p>
+<details>
+<summary style="cursor: pointer; color: #1e88e5; font-weight: bold;">مشاهدهٔ پاسخ</summary>
+<p style="margin-top: 8px; color: #2e7d32;"><strong>پاسخ صحیح: گزینه (ب).</strong> در داده‌های تجمعی، عدد ثبت‌شده<br />
+در انتهای هفته بیشینه و در برگیرنده بودجه روزهای قبل همان هفته است؛ بنابراین تابع Max نشان‌دهنده بودجه واقعی<br />
+آن مقطع است.</p>
+</details>
+</div>
+<p></p>
+<div style="background: #fdfdfd; border: 1px solid #e0e0e0; padding: 12px 16px; margin: 12px 0; border-radius: 6px;">
+<p><strong>۲. (تستی) برای پاک‌سازی بدون خطر ردیف‌های Total در یک گزارش مالی، کدام رویکرد مهندسی و پایدار<br />
+است؟</strong></p>
+<p>الف) انتخاب سلول‌های Total و زدن کلید Delete روی کیبورد.<br />
+ب) برداشتن دستی تیک کلمه Total در فیلتر ستون دسته‌بندی.<br />
+ج) فیلتر کردن و حذف مقادیر null در ستون‌های تراکنشی مانند تاریخ یا شماره سند.<br />
+د) حذف دستی ۱۰ ردیف آخر فایل.</p>
+<details>
+<summary style="cursor: pointer; color: #1e88e5; font-weight: bold;">مشاهدهٔ پاسخ</summary>
+<p style="margin-top: 8px; color: #2e7d32;"><strong>پاسخ صحیح: گزینه (ج).</strong> زیرا سطرهای سرجمع معمولاً فاقد<br />
+کد یا تاریخ هستند و فیلتر null مانع از بازگشت خطا در ماه‌های بعد با تغییر احتمالی عناوین می‌شود.</p>
+</details>
+</div>
+<p></p>
+<div style="background: #fdfdfd; border: 1px solid #e0e0e0; padding: 12px 16px; margin: 12px 0; border-radius: 6px;">
+<p><strong>۳. (تستی) خروجی دستور Date -&gt; Age در پاور کوئری دارای چه نوع داده‌ای (Data Type) است؟</strong></p>
+<p>الف) Whole Number (عدد صحیح سال)<br />
+ب) Duration (مدت‌زمان شامل روز، ساعت، دقیقه و ثانیه)<br />
+ج) Text (متن توضیحی)<br />
+د) Date (تاریخ میلادی)</p>
+<details>
+<summary style="cursor: pointer; color: #1e88e5; font-weight: bold;">مشاهدهٔ پاسخ</summary>
+<p style="margin-top: 8px; color: #2e7d32;"><strong>پاسخ صحیح: گزینه (ب).</strong> دستور Age داده‌ای از جنس<br />
+Duration تولید می‌کند که فاصله زمانی را تا لحظه حاضر نشان می‌دهد.</p>
+</details>
+</div>
+<p></p>
+<div style="background: #fdfdfd; border: 1px solid #e0e0e0; padding: 12px 16px; margin: 12px 0; border-radius: 6px;">
+<p><strong>۴. (تستی) علت بروز خطای Sharing Violation حین Refresh کردن داده‌های فراخوانی‌شده از یک فایل اکسل<br />
+چیست؟</strong></p>
+<p>الف) پر شدن حافظه رم رایانه.<br />
+ب) باز بودن فایل اکسل مبدا در محیط سیستم‌عامل توسط کاربر.<br />
+ج) عدم تطابق فونت‌های دو فایل.<br />
+د) تغییر نام درایو ویندوز.</p>
+<details>
+<summary style="cursor: pointer; color: #1e88e5; font-weight: bold;">مشاهدهٔ پاسخ</summary>
+<p style="margin-top: 8px; color: #2e7d32;"><strong>پاسخ صحیح: گزینه (ب).</strong> باز بودن فایل سورس باعث قفل شدن<br />
+دسترسی انحصاری خواندن برای موتور پاور کوئری می‌گردد.</p>
+</details>
+</div>
+<p></p>
+<div style="background: #fdfdfd; border: 1px solid #e0e0e0; padding: 12px 16px; margin: 12px 0; border-radius: 6px;">
+<p><strong>۵. (تستی) اگر نام یک ستون در جدول اول &#8220;Cost&#8221; و در جدول دوم &#8220;cost&#8221; باشد، پس از Append چه رخ<br />
+می‌دهد؟</strong></p>
+<p>الف) نرم‌افزار خطا داده و عملیات متوقف می‌شود.<br />
+ب) پاور کوئری آن‌ها را ادغام کرده و حروف را یکدست می‌کند.<br />
+ج) به دلیل Case Sensitive بودن، دو ستون جداگانه در جدول نهایی با مقادیر null متناظر ساخته می‌شود.<br />
+د) ستون جدول دوم حذف می‌گردد.</p>
+<details>
+<summary style="cursor: pointer; color: #1e88e5; font-weight: bold;">مشاهدهٔ پاسخ</summary>
+<p style="margin-top: 8px; color: #2e7d32;"><strong>پاسخ صحیح: گزینه (ج).</strong> پاور کوئری کاملاً به حروف کوچک<br />
+و بزرگ حساس است و ستون‌ها را بر اساس نام دقیق مطابقت می‌دهد.</p>
+</details>
+</div>
+<p></p>
+<div style="background: #fdfdfd; border: 1px solid #e0e0e0; padding: 12px 16px; margin: 12px 0; border-radius: 6px;">
+<p><strong>۶. (کوتاه‌پاسخ) معادل پویا و داینامیک ابزار Flash Fill اکسل در ریبون پاور کوئری چیست؟</strong></p>
+<details>
+<summary style="cursor: pointer; color: #1e88e5; font-weight: bold;">مشاهدهٔ پاسخ</summary>
+<p style="margin-top: 8px; color: #2e7d32;"><strong>پاسخ:</strong> ابزار <code>Column From Examples</code> در تب<br />
+Add Column.</p>
+</details>
+</div>
+<p></p>
+<div style="background: #fdfdfd; border: 1px solid #e0e0e0; padding: 12px 16px; margin: 12px 0; border-radius: 6px;">
+<p><strong>۷. (کوتاه‌پاسخ) هنگام شکستن دسته‌بندی خودکار ماهانه در پیوت‌تیبل برای مشاهده تاریخ‌های هفتگی، چه<br />
+گزینه‌ای باید کلیک راست شود؟</strong></p>
+<details>
+<summary style="cursor: pointer; color: #1e88e5; font-weight: bold;">مشاهدهٔ پاسخ</summary>
+<p style="margin-top: 8px; color: #2e7d32;"><strong>پاسخ:</strong> گزینهٔ <code>Ungroup</code>.</p>
+</details>
+</div>
+<p></p>
+<div style="background: #fdfdfd; border: 1px solid #e0e0e0; padding: 12px 16px; margin: 12px 0; border-radius: 6px;">
+<p><strong>۸. (کوتاه‌پاسخ) پاور کوئری با سلول‌های ادغام‌شده (Merged Cells) در فایل‌های اکسل ورودی چگونه رفتار<br />
+می‌کند؟</strong></p>
+<details>
+<summary style="cursor: pointer; color: #1e88e5; font-weight: bold;">مشاهدهٔ پاسخ</summary>
+<p style="margin-top: 8px; color: #2e7d32;"><strong>پاسخ:</strong> ادغام را لغو کرده، داده را در خانه بالا-چپ نگه<br />
+می‌دارد و مابقی سلول‌ها را با مقدار <code>null</code> پر می‌کند.</p>
+</details>
+</div>
+<p></p>
+<div style="background: #fdfdfd; border: 1px solid #e0e0e0; padding: 12px 16px; margin: 12px 0; border-radius: 6px;">
+<p><strong>۹. (کوتاه‌پاسخ) کدام دستور در زبان SQL معادل عملکرد عملیات Append Queries در پاور کوئری است؟</strong></p>
+<details>
+<summary style="cursor: pointer; color: #1e88e5; font-weight: bold;">مشاهدهٔ پاسخ</summary>
+<p style="margin-top: 8px; color: #2e7d32;"><strong>پاسخ:</strong> دستور <code>UNION ALL</code>.</p>
+</details>
+</div>
+<p></p>
+<div style="background: #fdfdfd; border: 1px solid #e0e0e0; padding: 12px 16px; margin: 12px 0; border-radius: 6px;">
+<p><strong>۱۰. (تشریحی) چگونه می‌توان نوع داده یک ستون را از Date/Time به Date بدون افزودن یک استپ جدید در پنل<br />
+Applied Steps اصلاح کرد؟</strong></p>
+<details>
+<summary style="cursor: pointer; color: #1e88e5; font-weight: bold;">مشاهدهٔ پاسخ</summary>
+<p style="margin-top: 8px; color: #2e7d32;"><strong>پاسخ:</strong> بر روی استپ <code>Changed Type</code> در پنل<br />
+مراحل کلیک کرده، به نوار فرمول‌بار اِم در بالای صفحه مراجعه می‌کنیم. در متن کد، عبارت<br />
+<code>type datetime</code> مربوط به آن ستون را به صورت دستی به <code>type date</code> تغییر داده و تیک تأیید<br />
+سمت چپ نوار فرمول را می‌زنیم تا استپ موجود درجا اصلاح شود.</p>
+</details>
+</div>
+<p></p>
+<div style="background: #fdfdfd; border: 1px solid #e0e0e0; padding: 12px 16px; margin: 12px 0; border-radius: 6px;">
+<p><strong>۱۱. (تشریحی) تفاوت بنیادین میان استخراج اجزای تاریخ میلادی با تاریخ شمسی در پاور کوئری چیست؟</strong></p>
+<details>
+<summary style="cursor: pointer; color: #1e88e5; font-weight: bold;">مشاهدهٔ پاسخ</summary>
+<p style="margin-top: 8px; color: #2e7d32;"><strong>پاسخ:</strong> تاریخ میلادی توسط موتور نرم‌افزار به عنوان جنس<br />
+تقویمی (Date) شناخته می‌شود و با منوی آماده <code>Add Column -&gt; Date</code> می‌توان سال، ماه، نام ماه و روز را<br />
+استخراج کرد. اما تاریخ شمسی به عنوان متن ساده (Text) تلقی شده و توابع تقویمی روی آن کار نمی‌کنند؛ لذا برای<br />
+تفکیک آن باید از ابزار متنی <code>Split Column by Delimiter</code> با جداکننده اسلش (/) استفاده کرد.</p>
+</details>
+</div>
+<p></p>
+<div style="background: #fdfdfd; border: 1px solid #e0e0e0; padding: 12px 16px; margin: 12px 0; border-radius: 6px;">
+<p><strong>۱۲. (تشریحی) چرا تغییر تنظیمات پیش‌فرض بارگذاری به &#8220;Only Create Connection&#8221; هنگام وارد کردن چندین جدول<br />
+ماهانه برای عملیات الحاق ضروری است؟</strong></p>
+<details>
+<summary style="cursor: pointer; color: #1e88e5; font-weight: bold;">مشاهدهٔ پاسخ</summary>
+<p style="margin-top: 8px; color: #2e7d32;"><strong>پاسخ:</strong> زیرا در صورت باقی ماندن روی حالت پیش‌فرض، با<br />
+ورود هر جدول ماهانه (مثلاً ۱۲ ماه سال)، اکسل ۱۲ شیت مجزا باز کرده و جدول فیزیکی در آن رسم می‌کند که باعث<br />
+شلوغی، سنگینی بی‌مورد و اتلاف حافظه فایل می‌شود. با انتخاب Connection Only، جداول در حافظه موقت کوئری می‌مانند<br />
+و فقط جدول تجمیعی نهایی (Final Report) در قالب پیوت‌تیبل لود می‌گردد.</p>
+</details>
+</div>
+</section>
+</div>
+<div class="pbf">
+<div class="pbf-progress"><span>جلسه ۲-۱ از ۱۸ جلسه</span></p>
+<div class="pbf-bar" aria-hidden="true"><i class="pbf-p4"></i></div>
+</div>
+<nav class="pbf-nav" aria-label="پیمایش بین جلسه‌ها">
+    <a class="pbf-btn" href="power-bi-1-3.html" rel="prev"><span class="pbf-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></span><span class="pbf-txt"><small>جلسه قبلی</small><b>جلسه ۱-۳</b></span></a><br />
+    <a class="pbf-btn pbf-index" href="power-bi.html"><span class="pbf-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h14"/></svg></span>فهرست دوره</a><br />
+    <a class="pbf-btn pbf-next" href="power-bi-2-2.html" rel="next"><span class="pbf-txt"><small>جلسه بعدی</small><b>جلسه ۲-۲</b></span><span class="pbf-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></span></a><br />
+  </nav>
+</div>
+<p>&nbsp;</p>
+</div>
+	</div>
+</article>
+			</div>
+					</div>
+			</div>
+</div>
+	</main>
+	<footer id="colophon" class="site-footer" role="contentinfo">
+	<div class="site-footer-wrap">
+		<div class="site-bottom-footer-wrap site-footer-row-container site-footer-focus-item site-footer-row-layout-standard site-footer-row-tablet-layout-default site-footer-row-mobile-layout-default" data-section="kadence_customizer_footer_bottom">
+	<div class="site-footer-row-container-inner">
+				<div class="site-container">
+			<div class="site-bottom-footer-inner-wrap site-footer-row site-footer-row-columns-1 site-footer-row-column-layout-row site-footer-row-tablet-column-layout-default site-footer-row-mobile-column-layout-row ft-ro-dir-row ft-ro-collapse-normal ft-ro-t-dir-default ft-ro-m-dir-default ft-ro-lstyle-plain">
+									<div class="site-footer-bottom-section-1 site-footer-section footer-section-inner-items-1">
+						
+<div class="footer-widget-area site-info site-footer-focus-item content-align-default content-tablet-align-default content-mobile-align-default content-valign-default content-tablet-valign-default content-mobile-valign-default" data-section="kadence_customizer_footer_html">
+	<div class="footer-widget-area-inner site-info-inner">
+		<div class="footer-html inner-link-style-normal"><div class="footer-html-inner"><p>&copy; 2026 ثبات</p>
+</div></div>	</div>
+</div>
+					</div>
+								</div>
+		</div>
+	</div>
+</div>
+	</div>
+</footer>
+</div>
+			<script>document.documentElement.style.setProperty('--scrollbar-offset', window.innerWidth - document.documentElement.clientWidth + 'px' );</script>
+			<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/chipsylr/*","/eegnabys/*","/lystoowh/*","/xeglisti/*","/stetsoaf/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<a id="kt-scroll-up" tabindex="-1" aria-hidden="true" aria-label="اسکرول به بالا" href="power-bi-2-1.html#wrapper" class="kadence-scroll-to-top scroll-up-wrap scroll-ignore scroll-up-side-right scroll-up-style-outline vs-lg-true vs-md-true vs-sm-false"><span class="kadence-svg-iconset"><svg aria-hidden="true" class="kadence-svg-icon kadence-arrow-up-svg" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><title>اسکرول به بالا</title><path d="M5.707 12.707l5.293-5.293v11.586c0 0.552 0.448 1 1 1s1-0.448 1-1v-11.586l5.293 5.293c0.391 0.391 1.024 0.391 1.414 0s0.391-1.024 0-1.414l-7-7c-0.092-0.092-0.202-0.166-0.324-0.217s-0.253-0.076-0.383-0.076c-0.256 0-0.512 0.098-0.707 0.293l-7 7c-0.391 0.391-0.391 1.024 0 1.414s1.024 0.391 1.414 0z"></path>
+				</svg></span></a><button id="kt-scroll-up-reader" href="#wrapper" aria-label="اسکرول به بالا" class="kadence-scroll-to-top scroll-up-wrap scroll-ignore scroll-up-side-right scroll-up-style-outline vs-lg-true vs-md-true vs-sm-false"><span class="kadence-svg-iconset"><svg aria-hidden="true" class="kadence-svg-icon kadence-arrow-up-svg" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><title>اسکرول به بالا</title><path d="M5.707 12.707l5.293-5.293v11.586c0 0.552 0.448 1 1 1s1-0.448 1-1v-11.586l5.293 5.293c0.391 0.391 1.024 0.391 1.414 0s0.391-1.024 0-1.414l-7-7c-0.092-0.092-0.202-0.166-0.324-0.217s-0.253-0.076-0.383-0.076c-0.256 0-0.512 0.098-0.707 0.293l-7 7c-0.391 0.391-0.391 1.024 0 1.414s1.024 0.391 1.414 0z"></path>
+				</svg></span></button>	<div id="mobile-drawer" class="popup-drawer popup-drawer-layout-sidepanel popup-drawer-animation-fade popup-drawer-side-right" data-drawer-target-string="#mobile-drawer"
+			>
+		<div class="drawer-overlay" data-drawer-target-string="#mobile-drawer"></div>
+		<div class="drawer-inner">
+						<div class="drawer-header">
+				<button class="menu-toggle-close drawer-toggle" aria-label="بستن فهرست"  data-toggle-target="#mobile-drawer" data-toggle-body-class="showing-popup-drawer-from-right" aria-expanded="false" data-set-focus=".menu-toggle-open"
+							>
+					<span class="toggle-close-bar"></span>
+					<span class="toggle-close-bar"></span>
+				</button>
+			</div>
+			<div class="drawer-content mobile-drawer-content content-align-left content-valign-top">
+								<div class="site-header-item site-header-focus-item site-header-item-mobile-navigation mobile-navigation-layout-stretch-false" data-section="kadence_customizer_mobile_navigation">
+		<nav id="mobile-site-navigation" class="mobile-navigation drawer-navigation drawer-navigation-parent-toggle-false" role="navigation" aria-label="اصلی موبایل">
+				<div class="mobile-menu-container drawer-menu-container">
+			<ul id="mobile-menu" class="menu has-collapse-sub-nav"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-2257"><a href="sabaat_default_2.html">خانه</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-1984"><div class="drawer-nav-drop-wrap"><a href="ai.html" title="آخرین مقالات منتشر شده در این وبسایت">آخرین مقالات</a><button class="drawer-sub-toggle" data-toggle-duration="10" data-toggle-target="#mobile-menu .menu-item-1984 &gt; .sub-menu" aria-expanded="false"><span class="screen-reader-text">تغییر وضعیت فهرست فرزند</span><span class="kadence-svg-iconset"><svg aria-hidden="true" class="kadence-svg-icon kadence-arrow-down-svg" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><title>بازکردن</title><path d="M5.293 9.707l6 6c0.391 0.391 1.024 0.391 1.414 0l6-6c0.391-0.391 0.391-1.024 0-1.414s-1.024-0.391-1.414 0l-5.293 5.293-5.293-5.293c-0.391-0.391-1.024-0.391-1.414 0s-0.391 1.024 0 1.414z"></path>
+				</svg></span></button></div>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2743"><a href="closing-europes-dynamism-deficit-carl-benedikt-frey.html" title="پویایی اقتصادی اروپا">جبران کسری پویایی در اروپا؛ کالبدشکافی تصلب اقتصادی قاره سبز | کارل بندیکت فری</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1978"><a href="generative-ai-and-the-future-of-work.html">هوش مصنوعی تولیدکننده و آینده کار: یک بازنگری</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-post menu-item-2236"><a href="understanding-the-limitations-ofllms.html">محدودیت‌های مدل‌های بزرگ زبانی در استدلال ریاضی( یا چرا مدل های زبانی قادر به ایجاد استدلال نیستند؟)</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-has-children menu-item-2130"><div class="drawer-nav-drop-wrap"><a href="chatbot.html">رباتها</a><button class="drawer-sub-toggle" data-toggle-duration="10" data-toggle-target="#mobile-menu .menu-item-2130 &gt; .sub-menu" aria-expanded="false"><span class="screen-reader-text">تغییر وضعیت فهرست فرزند</span><span class="kadence-svg-iconset"><svg aria-hidden="true" class="kadence-svg-icon kadence-arrow-down-svg" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><title>بازکردن</title><path d="M5.293 9.707l6 6c0.391 0.391 1.024 0.391 1.414 0l6-6c0.391-0.391 0.391-1.024 0-1.414s-1.024-0.391-1.414 0l-5.293 5.293-5.293-5.293c-0.391-0.391-1.024-0.391-1.414 0s-0.391 1.024 0 1.414z"></path>
+				</svg></span></button></div>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-2254"><a href="chatbot.html" title="رباتی برای تحقیق درباره متون کانت، هگل، فروید و لکان">ربات دستیار تحقیق روی کتابهای هگل</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2114"><a href="nebula_ai.html" title="این ربات به شما امکان مکالمه به زبان انگلیسی و در هر موردی با مدل لاما 3 را می‌دهد.">Nebula AI</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2190"><a href="image-generator.html" title="تبدیل متن به عکس">Image generator</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2194"><a href="translate-ai.html" title="ترجمه متون از چند زبان به چند زبان با استفاده از هوش مصنوعی مترجم">Translate AI</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-1077"><div class="drawer-nav-drop-wrap"><a href="کانت.html">مقالات کانت</a><button class="drawer-sub-toggle" data-toggle-duration="10" data-toggle-target="#mobile-menu .menu-item-1077 &gt; .sub-menu" aria-expanded="false"><span class="screen-reader-text">تغییر وضعیت فهرست فرزند</span><span class="kadence-svg-iconset"><svg aria-hidden="true" class="kadence-svg-icon kadence-arrow-down-svg" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><title>بازکردن</title><path d="M5.293 9.707l6 6c0.391 0.391 1.024 0.391 1.414 0l6-6c0.391-0.391 0.391-1.024 0-1.414s-1.024-0.391-1.414 0l-5.293 5.293-5.293-5.293c-0.391-0.391-1.024-0.391-1.414 0s-0.391 1.024 0 1.414z"></path>
+				</svg></span></button></div>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-post menu-item-2240"><a href="نقدهای-اولیه-هگل-بر-کانت.html">نقدهای اولیه هگل بر کانت</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-2514"><div class="drawer-nav-drop-wrap"><a href="kant/kant.html">صفحه کانت</a><button class="drawer-sub-toggle" data-toggle-duration="10" data-toggle-target="#mobile-menu .menu-item-2514 &gt; .sub-menu" aria-expanded="false"><span class="screen-reader-text">تغییر وضعیت فهرست فرزند</span><span class="kadence-svg-iconset"><svg aria-hidden="true" class="kadence-svg-icon kadence-arrow-down-svg" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><title>بازکردن</title><path d="M5.293 9.707l6 6c0.391 0.391 1.024 0.391 1.414 0l6-6c0.391-0.391 0.391-1.024 0-1.414s-1.024-0.391-1.414 0l-5.293 5.293-5.293-5.293c-0.391-0.391-1.024-0.391-1.414 0s-0.391 1.024 0 1.414z"></path>
+				</svg></span></button></div>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2582"><a href="kant/kant-glossary.html">واژه نامه سنجش خرد ناب</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-1085"><div class="drawer-nav-drop-wrap"><a href="books.html">کتاب</a><button class="drawer-sub-toggle" data-toggle-duration="10" data-toggle-target="#mobile-menu .menu-item-1085 &gt; .sub-menu" aria-expanded="false"><span class="screen-reader-text">تغییر وضعیت فهرست فرزند</span><span class="kadence-svg-iconset"><svg aria-hidden="true" class="kadence-svg-icon kadence-arrow-down-svg" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><title>بازکردن</title><path d="M5.293 9.707l6 6c0.391 0.391 1.024 0.391 1.414 0l6-6c0.391-0.391 0.391-1.024 0-1.414s-1.024-0.391-1.414 0l-5.293 5.293-5.293-5.293c-0.391-0.391-1.024-0.391-1.414 0s-0.391 1.024 0 1.414z"></path>
+				</svg></span></button></div>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2695"><a href="the-development-of-modern-logic.html">تکوین و تحول منطق جدید</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2032"><a target="_blank" href="der-gedanke-eine-logische-untersuchung.html" title="Frege,  Eine logische Untersuchung">اندیشه: یک بررسی منطقی(Der Gedanke. Eine logische Untersuchung) گوتلوب فرگه(Gottlob Frege)</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1423"><a href="peirces-theory-of-abduction-fann.html">نظریه استنتاج بهترین تبیین پیرس (PEIRCE’S THEORY OF ABDUCTION) نوشته K. T. FANN</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1456"><a href="speculation-within-and-about-science.html">گمان‌ورزی در و درباره علم نوشته پیتر آچینستاین (Speculation: Within and About Science (۲۰۱۸), Peter Achinstein)</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1523"><a href="discourse-ethics-notes-on-a-program-of-philosophical-justification.html">اخلاق گفتمان: یادداشت‌هایی درباره برنامه‌ای برای توجیه فلسفی- یورگن هابرماس</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1783"><a href="a-theory-of-practicaldiscourse.html">نظریه کاربست گفتمان رابرت الکسی (A THEORY OF PRACTICALDISCOURSE-ROBERT ALEXY)</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1724"><a href="mctaggarts-paradox.html">پارادوکس مک‌تاگرت (McTaggart’s Paradox)</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-post menu-item-2239"><a href="1957.html">تن- هرمان اشمیتس</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-1117"><div class="drawer-nav-drop-wrap"><a href="تکنولوژی.html">تکنولوژی-مهندسی</a><button class="drawer-sub-toggle" data-toggle-duration="10" data-toggle-target="#mobile-menu .menu-item-1117 &gt; .sub-menu" aria-expanded="false"><span class="screen-reader-text">تغییر وضعیت فهرست فرزند</span><span class="kadence-svg-iconset"><svg aria-hidden="true" class="kadence-svg-icon kadence-arrow-down-svg" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><title>بازکردن</title><path d="M5.293 9.707l6 6c0.391 0.391 1.024 0.391 1.414 0l6-6c0.391-0.391 0.391-1.024 0-1.414s-1.024-0.391-1.414 0l-5.293 5.293-5.293-5.293c-0.391-0.391-1.024-0.391-1.414 0s-0.391 1.024 0 1.414z"></path>
+				</svg></span></button></div>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1510"><a href="https://list.aihoore.ir/">لیست گذر از بسته‌گی</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1118"><a href="برنامه-نویسی.html">برنامه نویسی</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1511"><a href="https://stahl.aihoore.ir/">جدول اشتال آنلاین</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1122"><a href="myip.html" title="نرم افزارهای دسکتاپی که برای کارهای مختلف نوشته‌ام">دانلود نرم افزار</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1116"><a href="ستاره-شناسی.html">ستاره شناسی</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1582"><a href="https://vg.aihoore.ir/" title="SSTP Servers + OPENVPN">سایت vpngate.net</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1583"><a href="https://evt.aihoore.ir/" title="لیست سرورهای SSTP برگرفته از سایت vpngate">لیست SSTP</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1585"><a href="https://github.com/mehdihoore/lengthstable">لیسپ برای اتوکد</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1667"><a href="یک-vpn-برای-همه-دیوایسها.html">یک VPN برای همه دیوایسها</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1711"><a target="_blank" href="https://im.sabaat.ir">IMDb Search</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2515"><a href="چت-بات.html">چت بات</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1954"><a href="https://we.aihoore.ir/">آب و هوا</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-1078"><div class="drawer-nav-drop-wrap"><a href="a-re-examination-of-hegels-science-of-logic.html">منطق هگل</a><button class="drawer-sub-toggle" data-toggle-duration="10" data-toggle-target="#mobile-menu .menu-item-1078 &gt; .sub-menu" aria-expanded="false"><span class="screen-reader-text">تغییر وضعیت فهرست فرزند</span><span class="kadence-svg-iconset"><svg aria-hidden="true" class="kadence-svg-icon kadence-arrow-down-svg" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><title>بازکردن</title><path d="M5.293 9.707l6 6c0.391 0.391 1.024 0.391 1.414 0l6-6c0.391-0.391 0.391-1.024 0-1.414s-1.024-0.391-1.414 0l-5.293 5.293-5.293-5.293c-0.391-0.391-1.024-0.391-1.414 0s-0.391 1.024 0 1.414z"></path>
+				</svg></span></button></div>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2309"><a href="زیباییشناسی-هگل.html">«زیبایی‌شناسی هگل»</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page current_page_parent menu-item-has-children menu-item-1026"><div class="drawer-nav-drop-wrap"><a href="blog.html">روانکاوی</a><button class="drawer-sub-toggle" data-toggle-duration="10" data-toggle-target="#mobile-menu .menu-item-1026 &gt; .sub-menu" aria-expanded="false"><span class="screen-reader-text">تغییر وضعیت فهرست فرزند</span><span class="kadence-svg-iconset"><svg aria-hidden="true" class="kadence-svg-icon kadence-arrow-down-svg" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><title>بازکردن</title><path d="M5.293 9.707l6 6c0.391 0.391 1.024 0.391 1.414 0l6-6c0.391-0.391 0.391-1.024 0-1.414s-1.024-0.391-1.414 0l-5.293 5.293-5.293-5.293c-0.391-0.391-1.024-0.391-1.414 0s-0.391 1.024 0 1.414z"></path>
+				</svg></span></button></div>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2161"><a href="جامعهٔ-شیدا-به-سوی-موقعیت-افسردگی-2.html">جامعهٔ شیدا: به سوی موقعیت افسردگی</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-1015"><div class="drawer-nav-drop-wrap"><a href="power-bi-2-1.html#">فرمت نوشته ها</a><button class="drawer-sub-toggle" data-toggle-duration="10" data-toggle-target="#mobile-menu .menu-item-1015 &gt; .sub-menu" aria-expanded="false"><span class="screen-reader-text">تغییر وضعیت فهرست فرزند</span><span class="kadence-svg-iconset"><svg aria-hidden="true" class="kadence-svg-icon kadence-arrow-down-svg" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><title>بازکردن</title><path d="M5.293 9.707l6 6c0.391 0.391 1.024 0.391 1.414 0l6-6c0.391-0.391 0.391-1.024 0-1.414s-1.024-0.391-1.414 0l-5.293 5.293-5.293-5.293c-0.391-0.391-1.024-0.391-1.414 0s-0.391 1.024 0 1.414z"></path>
+				</svg></span></button></div>
+	<ul class="sub-menu">
+		<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1023"><a href="power-bi-2-1.html#littleWritings">خرده نگارش‌ها</a></li>
+	</ul>
+</li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-1079"><div class="drawer-nav-drop-wrap"><a href="نقد-باورهای-عامیانه.html">معرفی</a><button class="drawer-sub-toggle" data-toggle-duration="10" data-toggle-target="#mobile-menu .menu-item-1079 &gt; .sub-menu" aria-expanded="false"><span class="screen-reader-text">تغییر وضعیت فهرست فرزند</span><span class="kadence-svg-iconset"><svg aria-hidden="true" class="kadence-svg-icon kadence-arrow-down-svg" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><title>بازکردن</title><path d="M5.293 9.707l6 6c0.391 0.391 1.024 0.391 1.414 0l6-6c0.391-0.391 0.391-1.024 0-1.414s-1.024-0.391-1.414 0l-5.293 5.293-5.293-5.293c-0.391-0.391-1.024-0.391-1.414 0s-0.391 1.024 0 1.414z"></path>
+				</svg></span></button></div>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1672"><a href="albrecht-wellmer.html">آلبرشت وِلمر (Albrecht Wellmer)</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1673"><a href="friedrich-kambartel.html">فردریش کامبارتل(Friedrich Kambartel)</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1674"><a href="carl-friedrich-gethmann.html">کارل فریدریش گتمان(Carl Friedrich Gethmann)</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1715"><a href="john-mctaggart.html">جان مک تگارت الیس مک تگارت (John McTaggart Ellis McTaggart FBA)</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1796"><a href="رابرت-الکسی-robert-alexy.html">رابرت الکسی Robert Alexy</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-post menu-item-2643"><a href="crisis-and-critiqueـthomas-hertog.html">آیا جهان بدون انسان وجود دارد یا مساله دستی که قطع شده</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-2642"><div class="drawer-nav-drop-wrap"><a href="category/سیاست/سیاست.html">سیاست</a><button class="drawer-sub-toggle" data-toggle-duration="10" data-toggle-target="#mobile-menu .menu-item-2642 &gt; .sub-menu" aria-expanded="false"><span class="screen-reader-text">تغییر وضعیت فهرست فرزند</span><span class="kadence-svg-iconset"><svg aria-hidden="true" class="kadence-svg-icon kadence-arrow-down-svg" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><title>بازکردن</title><path d="M5.293 9.707l6 6c0.391 0.391 1.024 0.391 1.414 0l6-6c0.391-0.391 0.391-1.024 0-1.414s-1.024-0.391-1.414 0l-5.293 5.293-5.293-5.293c-0.391-0.391-1.024-0.391-1.414 0s-0.391 1.024 0 1.414z"></path>
+				</svg></span></button></div>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-post menu-item-2641"><a href="powellmemo.html">یادداشت پاول ترجمه متن به فارسی</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1904"><a href="trading-on-terror.html">تجارت یا ترور</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2418"><a href="سفرنامه.html">سفرنامه</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-2609"><div class="drawer-nav-drop-wrap"><a href="کمک-آموزشی.html">کمک آموزشی</a><button class="drawer-sub-toggle" data-toggle-duration="10" data-toggle-target="#mobile-menu .menu-item-2609 &gt; .sub-menu" aria-expanded="false"><span class="screen-reader-text">تغییر وضعیت فهرست فرزند</span><span class="kadence-svg-iconset"><svg aria-hidden="true" class="kadence-svg-icon kadence-arrow-down-svg" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><title>بازکردن</title><path d="M5.293 9.707l6 6c0.391 0.391 1.024 0.391 1.414 0l6-6c0.391-0.391 0.391-1.024 0-1.414s-1.024-0.391-1.414 0l-5.293 5.293-5.293-5.293c-0.391-0.391-1.024-0.391-1.414 0s-0.391 1.024 0 1.414z"></path>
+				</svg></span></button></div>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2484"><a target="_blank" href="decart.html" title="شبیه‌سازی روش مماس دکارت">مماس دکارت</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2611"><a href="integral.html">انتگرال</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2506"><a href="aboutme.html">درباره من</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2527"><a href="historical-economic-databases.html">داده‌های تاریخ اقتصادی(Cliometrics)</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-2670"><div class="drawer-nav-drop-wrap"><a href="category/تغییرات-اقلیمی/تغییرات-اقلیمی.html">تغییرات اقلیمی</a><button class="drawer-sub-toggle" data-toggle-duration="10" data-toggle-target="#mobile-menu .menu-item-2670 &gt; .sub-menu" aria-expanded="false"><span class="screen-reader-text">تغییر وضعیت فهرست فرزند</span><span class="kadence-svg-iconset"><svg aria-hidden="true" class="kadence-svg-icon kadence-arrow-down-svg" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><title>بازکردن</title><path d="M5.293 9.707l6 6c0.391 0.391 1.024 0.391 1.414 0l6-6c0.391-0.391 0.391-1.024 0-1.414s-1.024-0.391-1.414 0l-5.293 5.293-5.293-5.293c-0.391-0.391-1.024-0.391-1.414 0s-0.391 1.024 0 1.414z"></path>
+				</svg></span></button></div>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-post menu-item-2671"><a href="climate-changes-pakistan.html">تغییرات آب و هوایی و راه حل‌ها</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-2740"><div class="drawer-nav-drop-wrap"><a href="https://sabaat.ir/courses/power-bi-2-1/category/project-control-unit/project-control-unit.html">کنترل پروژه</a><button class="drawer-sub-toggle" data-toggle-duration="10" data-toggle-target="#mobile-menu .menu-item-2740 &gt; .sub-menu" aria-expanded="false"><span class="screen-reader-text">تغییر وضعیت فهرست فرزند</span><span class="kadence-svg-iconset"><svg aria-hidden="true" class="kadence-svg-icon kadence-arrow-down-svg" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><title>بازکردن</title><path d="M5.293 9.707l6 6c0.391 0.391 1.024 0.391 1.414 0l6-6c0.391-0.391 0.391-1.024 0-1.414s-1.024-0.391-1.414 0l-5.293 5.293-5.293-5.293c-0.391-0.391-1.024-0.391-1.414 0s-0.391 1.024 0 1.414z"></path>
+				</svg></span></button></div>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2843"><a href="https://sabaat.ir/courses/power-bi-2-1/power-bi.html">دوره Power BI</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2542"><a href="https://sabaat.ir/courses/power-bi-2-1/project-control-wiki.html">دانشنامه برنامه‌ریزی، کنترل و پایش پروژه</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2732"><a href="https://sabaat.ir/courses/power-bi-2-1/mdl-mdr-engineering-document-list-epc.html">MDL در پروژه‌های EPC</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-2799"><div class="drawer-nav-drop-wrap"><a href="https://sabaat.ir/courses/power-bi-2-1/how-progress-ends-carl-benedikt-frey.html">ترجمه کتاب پایان پیشرفت از کارل بندیکت فری</a><button class="drawer-sub-toggle" data-toggle-duration="10" data-toggle-target="#mobile-menu .menu-item-2799 &gt; .sub-menu" aria-expanded="false"><span class="screen-reader-text">تغییر وضعیت فهرست فرزند</span><span class="kadence-svg-iconset"><svg aria-hidden="true" class="kadence-svg-icon kadence-arrow-down-svg" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><title>بازکردن</title><path d="M5.293 9.707l6 6c0.391 0.391 1.024 0.391 1.414 0l6-6c0.391-0.391 0.391-1.024 0-1.414s-1.024-0.391-1.414 0l-5.293 5.293-5.293-5.293c-0.391-0.391-1.024-0.391-1.414 0s-0.391 1.024 0 1.414z"></path>
+				</svg></span></button></div>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2771"><a href="https://sabaat.ir/courses/power-bi-2-1/how-progress-ends-preface-planning-and-progress.html">پیش‌گفتار</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-2779"><div class="drawer-nav-drop-wrap"><a href="https://sabaat.ir/courses/power-bi-2-1/how-progress-ends-chapter-1-mechanics-of-progress.html">فصل ۱</a><button class="drawer-sub-toggle" data-toggle-duration="10" data-toggle-target="#mobile-menu .menu-item-2779 &gt; .sub-menu" aria-expanded="false"><span class="screen-reader-text">تغییر وضعیت فهرست فرزند</span><span class="kadence-svg-iconset"><svg aria-hidden="true" class="kadence-svg-icon kadence-arrow-down-svg" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><title>بازکردن</title><path d="M5.293 9.707l6 6c0.391 0.391 1.024 0.391 1.414 0l6-6c0.391-0.391 0.391-1.024 0-1.414s-1.024-0.391-1.414 0l-5.293 5.293-5.293-5.293c-0.391-0.391-1.024-0.391-1.414 0s-0.391 1.024 0 1.414z"></path>
+				</svg></span></button></div>
+	<ul class="sub-menu">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2784"><a href="https://sabaat.ir/courses/power-bi-2-1/how-progress-ends-chapter-2-chinas-reversal-of-fortune.html">فصل ۲</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2791"><a href="https://sabaat.ir/courses/power-bi-2-1/how-progress-ends-chapter-3-the-rise-of-europe.html">فصل ۳</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2796"><a href="https://sabaat.ir/courses/power-bi-2-1/how-progress-ends-chapter-4-prussias-visible-hand.html">فصل ۴</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2802"><a href="https://sabaat.ir/courses/power-bi-2-1/how-progress-ends-chapter-5-tsars-and-zaibatsus.html">فصل ۵</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2846"><a href="https://sabaat.ir/courses/power-bi-2-1/how-progress-ends-chapter-6-innovation-in-america.html">فصل ۶</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-2851"><div class="drawer-nav-drop-wrap"><a href="https://sabaat.ir/courses/power-bi-2-1/how-progress-ends-chapter-7-war-peace-and-progress.html">فصل ۷</a><button class="drawer-sub-toggle" data-toggle-duration="10" data-toggle-target="#mobile-menu .menu-item-2851 &gt; .sub-menu" aria-expanded="false"><span class="screen-reader-text">تغییر وضعیت فهرست فرزند</span><span class="kadence-svg-iconset"><svg aria-hidden="true" class="kadence-svg-icon kadence-arrow-down-svg" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><title>بازکردن</title><path d="M5.293 9.707l6 6c0.391 0.391 1.024 0.391 1.414 0l6-6c0.391-0.391 0.391-1.024 0-1.414s-1.024-0.391-1.414 0l-5.293 5.293-5.293-5.293c-0.391-0.391-1.024-0.391-1.414 0s-0.391 1.024 0 1.414z"></path>
+				</svg></span></button></div>
+	<ul class="sub-menu">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2856"><a href="https://sabaat.ir/courses/power-bi-2-1/how-progress-ends-chapter-8-the-age-of-planning.html">فصل ۸</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2860"><a href="https://sabaat.ir/courses/power-bi-2-1/how-progress-ends-chapter-9-growth-with-gulags.html">فصل ۹</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2864"><a href="https://sabaat.ir/courses/power-bi-2-1/how-progress-ends-chapter-10-centralization-crumbles.html">فصل ۱۰</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2868"><a href="https://sabaat.ir/courses/power-bi-2-1/how-progress-ends-chapter-11-the-great-flattening.html">فصل ۱۱</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2872"><a href="https://sabaat.ir/courses/power-bi-2-1/how-progress-ends-chapter-12-the-great-leap-backward.html">فصل ۱۲</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2878"><a href="https://sabaat.ir/courses/power-bi-2-1/how-progress-ends-chapter-13-the-veneer-of-progress.html">فصل ۱۳</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2881"><a href="https://sabaat.ir/courses/power-bi-2-1/how-progress-ends-epilogue-moravecs-paradox.html">موخره</a></li>
+</ul>
+</li>
+</ul>		</div>
+	</nav>
+	</div>
+							</div>
+		</div>
+	</div>
+	<script id="mcp-scripts-js" src="https://sabaat.ir/lystoowh/curses/cript.js?ver=1.0"></script>
+<script id="searchbox-script-js-extra">
+var searchboxParams = {"ajax_url":"https://sabaat.ir/wp-admin/admin-ajax.php","api_endpoint":"https://api.sabaat.ir/searchapi.php"};
+//# sourceURL=searchbox-script-js-extra
+</script>
+<script id="searchbox-script-js" src="https://sabaat.ir/lystoowh/searchbox/searchbox.js?ver=1.3"></script>
+<script id="kadence-navigation-js-extra">
+var kadenceConfig = {"screenReader":{"expand":"\u0641\u0647\u0631\u0633\u062a \u0641\u0631\u0632\u0646\u062f","expandOf":"\u0641\u0647\u0631\u0633\u062a \u0641\u0631\u0632\u0646\u062f \u0627\u0632","collapse":"\u0641\u0647\u0631\u0633\u062a \u0641\u0631\u0632\u0646\u062f","collapseOf":"\u0641\u0647\u0631\u0633\u062a \u0641\u0631\u0632\u0646\u062f \u0627\u0632"},"breakPoints":{"desktop":"1024","tablet":768},"scrollOffset":"0"};
+//# sourceURL=kadence-navigation-js-extra
+</script>
+<script id="kadence-navigation-js" src="https://sabaat.ir/courses/power-bi-2-1/stetsoaf/assets/js/navigation.min.js" async></script>
+<script id="jetpack-stats-js-before">
+_stq = window._stq || [];
+_stq.push([ "view", {"v":"ext","blog":"188648768","post":"2828","tz":"3.5","srv":"sabaat.ir","j":"1:16.4"} ]);
+_stq.push([ "clickTrackerInit", "188648768", "2828" ]);
+//# sourceURL=jetpack-stats-js-before
+</script>
+<script data-wp-strategy="defer" defer fetchpriority="low" id="jetpack-stats-js" src="https://stats.wp.com/e-202649.js"></script>
+</body>
+</html>

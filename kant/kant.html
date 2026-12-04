@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="fa">
+
+<head>
+  <meta charset="utf-8" />
+  <link rel="icon" href="favicon.ico" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#212121" />
+  <meta name="description" content="Web site created using create-react-app" />
+  <link rel="apple-touch-icon" href="https://sabaat.ir/kant/logo192.png" />
+  <link rel="manifest" href="manifest.json" />
+  <title>مقولات محض کانت - نمای تعاملی</title>
+  <style type="text/css">
+    @font-face {
+      font-family: "IRANSans";
+      src: url("/kant/assets/fonts/IRANSans.woff2") format("woff2");
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "IRANSans", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      color: #333;
+      overflow-x: auto;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: white;
+      font-size: 2.5em;
+      margin-bottom: 30px;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    }
+
+    .main-chart,
+    .detailed-kant-section,
+    .kant-image-section,
+    .mind-map,
+    .comparison-section {
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+      -webkit-backdrop-filter: blur(10px);
+      backdrop-filter: blur(10px);
+      margin-bottom: 30px;
+    }
+
+    .categories-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 25px;
+      margin-bottom: 40px;
+    }
+
+    .category-card {
+      background: linear-gradient(145deg, #f8f9ff, #e8ecff);
+      border-radius: 15px;
+      padding: 25px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      border: 3px solid transparent;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .category-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: var(--category-color);
+    }
+
+    .category-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+      border-color: var(--category-color);
+    }
+
+    .category-card.active {
+      transform: scale(1.02);
+      border-color: var(--category-color);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    }
+
+    .category-title {
+      font-size: 1.4em;
+      font-weight: bold;
+      margin-bottom: 15px;
+      color: var(--category-color);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .category-icon {
+      font-size: 1.5em;
+    }
+
+    .subcategory {
+      background: white;
+      margin: 10px 0;
+      padding: 15px;
+      border-radius: 10px;
+      border-left: 4px solid var(--category-color);
+      transition: all 0.2s ease;
+      cursor: pointer;
+    }
+
+    .subcategory:hover {
+      background: #f0f5ff;
+      transform: translateX(3px);
+    }
+
+    .subcategory-name {
+      font-weight: bold;
+      margin-bottom: 5px;
+      color: #2c3e50;
+    }
+
+    .subcategory-desc {
+      font-size: 0.9em;
+      color: #666;
+      line-height: 1.4;
+    }
+
+    .quantity {
+      --category-color: #e74c3c;
+    }
+
+    .quality {
+      --category-color: #3498db;
+    }
+
+    .relation {
+      --category-color: #2ecc71;
+    }
+
+    .modality {
+      --category-color: #f39c12;
+    }
+
+    .central-node {
+      text-align: center;
+      background: linear-gradient(145deg, #667eea, #764ba2);
+      color: white;
+      padding: 20px;
+      border-radius: 50px;
+      font-size: 1.3em;
+      font-weight: bold;
+      margin: 40px auto;
+      max-width: 300px;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .comparison-title {
+      text-align: center;
+      font-size: 1.8em;
+      color: #2c3e50;
+      margin-bottom: 25px;
+    }
+
+    .comparison-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+    }
+
+    .philosopher-section {
+      padding: 20px;
+      border-radius: 15px;
+      background: linear-gradient(145deg, #f8f9ff, #e8ecff);
+    }
+
+    .philosopher-name {
+      font-size: 1.4em;
+      font-weight: bold;
+      margin-bottom: 15px;
+      text-align: center;
+    }
+
+    .kant-section {
+      border-left: 4px solid #3498db;
+    }
+
+    .aristotle-section {
+      border-left: 4px solid #e74c3c;
+    }
+
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 1000;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.5);
+      -webkit-backdrop-filter: blur(5px);
+      backdrop-filter: blur(5px);
+    }
+
+    .modal-content {
+      background: white;
+      margin: 5% auto;
+      padding: 30px;
+      border-radius: 20px;
+      width: 90%;
+      max-width: 800px;
+      max-height: 85vh;
+      overflow-y: auto;
+      position: relative;
+      animation: modalSlideIn 0.3s ease;
+    }
+
+    @keyframes modalSlideIn {
+      from {
+        transform: translateY(-50px);
+        opacity: 0;
+      }
+
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    .close {
+      color: #aaa;
+      float: right;
+      font-size: 28px;
+      font-weight: bold;
+      cursor: pointer;
+      position: absolute;
+      top: 15px;
+      right: 20px;
+    }
+
+    .close:hover {
+      color: #000;
+    }
+
+    .example-text {
+      background: #f8f9fa;
+      padding: 15px;
+      border-radius: 10px;
+      margin: 15px 0;
+      border-left: 4px solid var(--category-color);
+      line-height: 1.6;
+    }
+
+    .toggle-btn {
+      background: linear-gradient(145deg, #667eea, #764ba2);
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 25px;
+      cursor: pointer;
+      font-size: 1em;
+      margin: 10px;
+      transition: all 0.3s ease;
+    }
+
+    .toggle-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .controls {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .detailed-kant-section h2 {
+      color: #764ba2;
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    .detailed-kant-section h3 {
+      color: #667eea;
+      margin-top: 20px;
+      margin-bottom: 10px;
+    }
+
+    .detailed-kant-section h4 {
+      color: #2c3e50;
+      margin-top: 15px;
+      margin-bottom: 8px;
+    }
+
+    .detailed-kant-section p,
+    .detailed-kant-section li {
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    .detailed-kant-section ul {
+      list-style-position: inside;
+      padding-left: 20px;
+    }
+
+    .detailed-kant-section table {
+      width: 100%;
+      margin-top: 20px;
+      border-collapse: collapse;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    }
+
+    .detailed-kant-section th,
+    .detailed-kant-section td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: right;
+    }
+
+    .detailed-kant-section th {
+      background-color: #f2f2f2;
+      color: #333;
+      font-weight: bold;
+    }
+
+    .detailed-kant-section tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+
+    .kant-image-section h2 {
+      color: #764ba2;
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    .kant-image-section img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+      margin: 20px auto;
+      border-radius: 10px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    }
+
+    .iframe-container {
+      position: relative;
+      width: 100%;
+      height: 700px;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+      margin: 20px 0;
+    }
+
+    .iframe-container iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    .fullscreen-link {
+      display: inline-block;
+      background: linear-gradient(145deg, #667eea, #764ba2);
+      color: white;
+      text-decoration: none;
+      padding: 12px 25px;
+      border-radius: 25px;
+      margin-top: 15px;
+      transition: all 0.3s ease;
+    }
+
+    .fullscreen-link:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+      text-decoration: none;
+      color: white;
+    }
+
+    @media (max-width: 768px) {
+
+      .categories-grid,
+      .comparison-grid {
+        grid-template-columns: 1fr;
+      }
+
+      h1 {
+        font-size: 2em;
+      }
+
+      .container {
+        padding: 10px;
+      }
+
+      .modal-content {
+        width: 95%;
+        margin: 10% auto;
+      }
+
+      .iframe-container {
+        height: 500px;
+      }
+    }
+  </style>
+</head>
+
+<body dir="rtl">
+  <div class="container">
+    <h1>📚 جدول استعلایی مقولات محض کانت</h1>
+
+    <div class="controls">
+      <button class="toggle-btn" onclick="showSection('chart')">
+        نمای چارت</button>
+           
+        <button class="toggle-btn" onclick="showSection('mindmap')">
+        مایند مپ</button>
+        
+        <button class="toggle-btn" onclick="showSection('comparison')">
+        مقایسه</button><button class="toggle-btn" onclick="showSection('kant-detailed-chart')">
+        شرح تفصیلی مقولات</button><button class="toggle-btn" onclick="showSection('kant-mindmap-image')">
+        نمودار درختی کانت
+      </button>
+    </div>
+<div class="controls">
+      <a href="kant-glossary.html" class="toggle-btn">واژه نامه چهار زبانه سنجش خرد ناب</a>
+    </div>
+    <div class="controls">
+      <a href="Catagory.html" class="toggle-btn">شرح تفصیلی شناخت کانتی</a>
+    </div>
+
+    <div class="main-chart" id="chart-section">
+      <div class="central-node">دوازده مقوله محض فاهمه کانت</div>
+
+      <div class="categories-grid">
+        <div class="category-card quantity" onclick="showDetails('quantity')">
+          <div class="category-title">
+            <span class="category-icon">📏</span> کمیت (Quantity)
+          </div>
+
+          <div class="subcategory">
+            <div class="subcategory-name">۱. وحدت (Unity)</div>
+
+            <div class="subcategory-desc">یکپارچه‌سازی کثرت حسی</div>
+          </div>
+
+          <div class="subcategory">
+            <div class="subcategory-name">۲. کثرت (Plurality)</div>
+
+            <div class="subcategory-desc">دیدن واحد در مجموعه</div>
+          </div>
+
+          <div class="subcategory">
+            <div class="subcategory-name">۳. تمامیت (Totality)</div>
+
+            <div class="subcategory-desc">در نظر گرفتن کل</div>
+          </div>
+        </div>
+
+        <div class="category-card quality" onclick="showDetails('quality')">
+          <div class="category-title">
+            <span class="category-icon">🎨</span> کیفیت (Quality)
+          </div>
+
+          <div class="subcategory">
+            <div class="subcategory-name">۱. ایجاب (Reality)</div>
+
+            <div class="subcategory-desc">تأیید وجود پدیده</div>
+          </div>
+
+          <div class="subcategory">
+            <div class="subcategory-name">۲. سلب (Negation)</div>
+
+            <div class="subcategory-desc">شناخت از طریق نبودن</div>
+          </div>
+
+          <div class="subcategory">
+            <div class="subcategory-name">۳. عدول (Limitation)</div>
+
+            <div class="subcategory-desc">تعیین محدودیت‌ها</div>
+          </div>
+        </div>
+
+        <div class="category-card relation" onclick="showDetails('relation')">
+          <div class="category-title">
+            <span class="category-icon">🔗</span> نسبت (Relation)
+          </div>
+
+          <div class="subcategory">
+            <div class="subcategory-name">۱. جوهر و عرض</div>
+
+            <div class="subcategory-desc">ارتباط موضوع و محمول</div>
+          </div>
+
+          <div class="subcategory">
+            <div class="subcategory-name">۲. علت و معلول</div>
+
+            <div class="subcategory-desc">رابطه علیت</div>
+          </div>
+
+          <div class="subcategory">
+            <div class="subcategory-name">۳. مشارکت و تبادل</div>
+
+            <div class="subcategory-desc">پیوند بین پدیده‌ها</div>
+          </div>
+        </div>
+
+        <div class="category-card modality" onclick="showDetails('modality')">
+          <div class="category-title">
+            <span class="category-icon">⚡</span> جهت (Modality)
+          </div>
+
+          <div class="subcategory">
+            <div class="subcategory-name">۱. امکان و عدم امکان</div>
+
+            <div class="subcategory-desc">ممکن بودن وقوع</div>
+          </div>
+
+          <div class="subcategory">
+            <div class="subcategory-name">۲. وجود و عدم</div>
+
+            <div class="subcategory-desc">تحقق در واقعیت</div>
+          </div>
+
+          <div class="subcategory">
+            <div class="subcategory-name">۳. ضرورت و امکان</div>
+
+            <div class="subcategory-desc">شرایط لازم</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mind-map" id="mindmap-section" style="display: none">
+      <div class="central-node">مقولات کانت: صورت‌های محض تفکر</div>
+
+      <div style="
+            text-align: center;
+            margin: 30px 0;
+            font-size: 1.2em;
+            color: #666;
+          ">
+        ساختارهایی که ذهن انسان محسوسات را به یکدیگر ارتباط می‌دهد
+      </div>
+
+      <div class="categories-grid">
+        <div style="
+              background: linear-gradient(145deg, #ffe6e6, #ffcccc);
+              border-radius: 15px;
+              padding: 20px;
+            ">
+          <h3 style="color: #e74c3c; margin-bottom: 15px">
+            📏 کمیت - اندازه‌گیری
+          </h3>
+
+          <p><strong>وحدت:</strong> تشخیص یک سگ از داده‌های حسی</p>
+
+          <p><strong>کثرت:</strong> سگ در میان نژادهای مختلف</p>
+
+          <p><strong>تمامیت:</strong> روباه خاص شازده کوچولو</p>
+        </div>
+
+        <div style="
+              background: linear-gradient(145deg, #e6f3ff, #cce7ff);
+              border-radius: 15px;
+              padding: 20px;
+            ">
+          <h3 style="color: #3498db; margin-bottom: 15px">
+            🎨 کیفیت - چگونگی
+          </h3>
+
+          <p><strong>ایجاب:</strong> تأیید حضور گل در تصویر</p>
+
+          <p><strong>سلب:</strong> گل زرد است، قرمز نیست</p>
+
+          <p><strong>عدول:</strong> بامیه با سرما مشکل دارد</p>
+        </div>
+
+        <div style="
+              background: linear-gradient(145deg, #e6ffe6, #ccffcc);
+              border-radius: 15px;
+              padding: 20px;
+            ">
+          <h3 style="color: #2ecc71; margin-bottom: 15px">🔗 نسبت - پیوند</h3>
+
+          <p><strong>جوهر/عرض:</strong> درخت (جوهر) سبز (عرض) است</p>
+
+          <p><strong>علت/معلول:</strong> چرا طوطی تقلید صدا می‌کند؟</p>
+
+          <p><strong>مشارکت:</strong> نسبت طوطی با غذایش</p>
+        </div>
+
+        <div style="
+              background: linear-gradient(145deg, #fff3e6, #ffe6cc);
+              border-radius: 15px;
+              padding: 20px;
+            ">
+          <h3 style="color: #f39c12; margin-bottom: 15px">
+            ⚡ جهت - حالت وجود
+          </h3>
+
+          <p><strong>امکان:</strong> می‌توانم کتاب بنویسم؟</p>
+
+          <p><strong>وجود:</strong> کتاب نوشته و منتشر شد</p>
+
+          <p>
+            <strong>ضرورت:</strong> برای نوشتن به ژاپنی، یادگیری زبان لازم است
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="comparison-section" id="comparison-section" style="display: none">
+      <div class="comparison-title">🤔 مقایسه مقولات کانت با ارسطو</div>
+
+      <div class="comparison-grid">
+        <div class="philosopher-section kant-section">
+          <div class="philosopher-name" style="color: #3498db">🧠 کانت</div>
+
+          <h4>ماهیت:</h4>
+
+          <p>• ذهنی و پیشینی</p>
+
+          <p>• صورت‌های محض تفکر</p>
+
+          <p>• شرط شناخت، نه خود شناخت</p>
+
+          <h4>هدف:</h4>
+
+          <p>• ممکن ساختن تجربه</p>
+
+          <p>• کلی و ضروری کردن احکام</p>
+
+          <h4>تعداد:</h4>
+
+          <p>• دوازده مقوله در چهار گروه</p>
+
+          <p>• مکان و زمان جداگانه</p>
+        </div>
+
+        <div class="philosopher-section aristotle-section">
+          <div class="philosopher-name" style="color: #e74c3c">🏺 ارسطو</div>
+
+          <h4>ماهیت:</h4>
+
+          <p>• موضوعی و مبتنی بر اشیاء</p>
+
+          <p>• برای تفسیر وجود</p>
+
+          <p>• کشف ماهیت اشیاء</p>
+
+          <h4>هدف:</h4>
+
+          <p>• تصنیف انواع حمل</p>
+
+          <p>• تفسیر وجود</p>
+
+          <h4>تعداد:</h4>
+
+          <p>• تعداد ثابت نداشت</p>
+
+          <p>• مکان و زمان جزء مقولات</p>
+        </div>
+      </div>
+
+      <div style="
+            margin-top: 30px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 15px;
+            border-left: 4px solid #9b59b6;
+          ">
+        <h4 style="color: #9b59b6; margin-bottom: 15px">💡 انقلاب کانتی</h4>
+
+        <p style="line-height: 1.6">
+          کانت انقلابی ایجاد کرد: به جای اینکه فکر تابع نظام اشیاء باشد، اشیاء
+          حول فکر دور می‌زنند. راز موفقیت علم در این است که عقل توانسته موضوع
+          معرفت را کنترل کند و بر تجربه اثر بگذارد.
+        </p>
+      </div>
+    </div>
+
+    <div class="detailed-kant-section" id="kant-detailed-chart-section" style="display: none">
+      <h2>کاتگوری‌ها در فلسفه کانت: مفهوم‌های ناب فهم</h2>
+
+      <p>
+        امانوئل کانت در اثر اصلی خود، سنجش خرد ناب، جدول کاتگوری‌ها یا
+        مفهوم‌های ناب فهم (pure concepts of the understanding) را معرفی
+        می‌کند...
+      </p>
+
+      <p>
+        امانوئل کانت در اثر اصلی خود، سنجش خرد ناب، جدول کاتگوری‌ها یا
+        مفهوم‌های ناب فهم (pure concepts of the understanding) را معرفی
+        می‌کند. این مفهوم‌ها بر خلاف مفهوم‌های آروینی (empirical concepts) (که
+        از تجربه به دست می‌آیند) ناب و پیشین (a priori) هستند. کانت معتقد است
+        این مفهوم‌ها برای امکان‌پذیری تجربه (experience) و شناخت (cognition)
+        عینی ضروری هستند.
+      </p>
+
+      <p>
+        کاتگوری‌ها در واقع صورت‌ها یا قالب‌هایی هستند که فهم (understanding)
+        ما به واسطه آن‌ها کثرت (plurality) سهش حسی (sensible intuition)
+        (داده‌های خام حس) را همنهادی (synthesis) کرده و به شناخت از برون
+        آخته‌ها (objects) تبدیل می‌کند. این کاتگوری‌ها مستقیماً به پدیده‌ها
+        (phenomena) (اشیاء آنگونه که بر ما ظاهر می‌شوند) اطلاق می‌شوند، نه به
+        چیز فی نفسه (thing in itself) یا ذات‌های معقول (noumena).
+      </p>
+
+      <p>
+        کانت جدول کاتگوری‌ها را از جدول صورت‌های منطقی داوری‌ها (judgments)
+        استخراج می‌کند، زیرا معتقد است همان کارکرد فهم که در داوری‌ها واحدها
+        را به هم ربط می‌دهد (کارکرد منطقی)، در کاتگوری‌ها کثرت سهش را به یک
+        برون آخته مرتبط می‌کند (کارکرد واقعی یا ترافرازنده).
+      </p>
+
+      <h3>جدول کاتگوری‌های فهم ناب:</h3>
+
+      <p>
+        کانت کاتگوری‌ها را ذیل چهار عنوان اصلی و هر عنوان شامل سه کاتگوری فرعی
+        (در مجموع دوازده کاتگوری) سازماندهی می‌کند:
+      </p>
+
+      <h4>۱. کمیت (Quantity): مربوط به اندازه و تعداد</h4>
+
+      <ul>
+        <li>یگانگی (Unity)</li>
+        <li>کثرت (Plurality)</li>
+        <li>تمامی (Totality / Completeness)</li>
+      </ul>
+
+      <p>
+        این کاتگوری‌ها امکان شمارش و اندازه‌گیری برون آخته‌ها را فراهم
+        می‌کنند.
+      </p>
+
+      <h4>۲. کیفیت (Quality): مربوط به خصوصیات وجودی یا عدمی</h4>
+
+      <ul>
+        <li>واقعیت (Reality / Actuality): وجود یک ویژگی مثبت.</li>
+        <li>نایش / سلب (Negation): عدم وجود یک ویژگی.</li>
+        <li>
+          کرانمند ساختن (Limitation): ترکیب واقعیت و سلب (چیزی هست تا حدی
+          خاص).
+        </li>
+      </ul>
+
+      <p>
+        این کاتگوری‌ها امکان اندیشیدن درباره وجود یا عدم وجود خصوصیات در برون
+        آخته‌ها را فراهم می‌کنند.
+      </p>
+
+      <h4>۳. نسبت (Relation): مربوط به ارتباطات بین برون آخته‌ها</h4>
+
+      <ul>
+        <li>
+          گوهر و عَرَض / پایندگی و عَرَضها (Substance and Accident /
+          Substantiality and Accident): تصور برون آخته به عنوان چیزی پاینده
+          (persistent) که خصوصیات آن تغییر می‌کنند.
+        </li>
+        <li>
+          علیت و وابستگی (Causality and Dependence): تصور ارتباط علت و معلولی
+          بین برون آخته‌ها.
+        </li>
+        <li>
+          همنشینی (Community / Reciprocity): تصور کنش متقابل بین برون آخته‌ها.
+        </li>
+      </ul>
+
+      <p>
+        این کاتگوری‌ها امکان اندیشیدن درباره روابط ساختاری بین برون آخته‌ها را
+        فراهم می‌کنند، مانند این که چیزی گوهر یک ویژگی است یا معلول چیزی دیگر.
+      </p>
+
+      <h4>۴. جهت (Modality): مربوط به نحوه وجود برون آخته‌ها از نظر فهم</h4>
+
+      <ul>
+        <li>
+          امکان / امکان ناپذیری (Possibility / Impossibility): چیزی ممکن است
+          یا نه.
+        </li>
+        <li>
+          واقعیت / واقعیت ناپذیری (Actuality / Non-actuality): چیزی در واقع
+          وجود دارد یا نه.
+        </li>
+        <li>
+          ضرورت / اتفاقی (Necessity / Contingency) (اصطلاح "ضرورت" مستقیماً در
+          واژه‌نامه برای این کاتگوری نیامده، اما مفهوم آن با "یقینی" و
+          "هستومند مطلقاً ضروری" مرتبط است): چیزی باید وجود داشته باشد یا
+          وجودش اتفاقی است.
+        </li>
+      </ul>
+
+      <p>
+        این کاتگوری‌ها نحوه ارتباط برون آخته با شناخت و تجربه را بیان می‌کنند،
+        نه خصوصیتی در خود برون آخته.
+      </p>
+
+      <h3>کارکرد و مثال‌ها:</h3>
+
+      <p>
+        کاتگوری‌ها ابزارهایی هستند که به فهم اجازه می‌دهند داده‌های حسی را به
+        روشی ساختارمند همنهادی کند تا داوری‌های عینی درباره برون آخته‌ها شکل
+        گیرد.
+      </p>
+
+      <ul>
+        <li>
+          <strong>کمیت:</strong> برای مثال، وقتی تعداد مشخصی نقطه را می‌بینیم
+          (کثرت در سهش)، با استفاده از کاتگوری‌های کمیت، می‌توانیم آن‌ها را
+          بشماریم و به عنوان یک یگانگی (مجموع پنج نقطه) درک کنیم. شماره
+          (schema) یک روش برای نمایش این کمیت تحت یک مفهوم است، مانند تصویر
+          پنج نقطه یا مفهوم کلی عدد پنج. مثال هندسه نیز به این دسته مرتبط است.
+        </li>
+        <li>
+          <strong>کیفیت:</strong> وقتی یک سیب را می‌بینیم، می‌توانیم بر اساس
+          کاتگوری‌های کیفیت، آن را قرمز بدانیم (واقعیت رنگ قرمز)، نپخته بدانیم
+          (نایش/سلب پختگی)، یا وزن مشخصی برای آن در نظر بگیریم (کرانمند ساختن
+          از نظر وزن).
+        </li>
+        <li>
+          <strong>نسبت:</strong> وقتی یک توپ در حال افتادن را می‌بینیم، از
+          کاتگوری علیت و وابستگی استفاده می‌کنیم تا سقوط آن را معلول نیروی
+          گرانش بدانیم. وقتی درباره خواص آب صحبت می‌کنیم، آب را به عنوان گوهر
+          و خصوصیاتش (مانند مایع بودن در دمای اتاق) را به عنوان عَرَض آن تصور
+          می‌کنیم.
+        </li>
+        <li>
+          <strong>جهت:</strong> کاتگوری‌های جهت بیشتر در زمینه اصول عملی
+          (practical principles) و اخلاق (moral) در سنجش خرد عملی کانت روشن
+          می‌شوند.
+        </li>
+      </ul>
+
+      <h3>مقایسه با کاتگوری‌های ارسطو:</h3>
+
+      <p>
+        کانت اذعان داشت که جدول کاتگوری‌های او تا حدی از فهرست کاتگوری‌های
+        ارسطو الهام گرفته است، اما تفاوت‌های اساسی وجود دارد:
+      </p>
+
+      <ul>
+        <li>
+          <strong>مبنای استخراج:</strong> کانت کاتگوری‌های خود را به طور
+          نظام‌مند از صورت‌های منطقی داوری استخراج می‌کند، در حالی که فهرست
+          ارسطو بیشتر به نظر می‌رسد فهرستی از انواع مختلف موجودیت باشد که از
+          تحلیل زبان طبیعی به دست آمده است.
+        </li>
+        <li>
+          <strong>کارکرد:</strong> کاتگوری‌های کانت ترافرازنده
+          (transcendental) هستند؛ یعنی شرایط پیشین امکان تجربه عینی و شناخت از
+          پدیده‌ها را فراهم می‌کنند.
+        </li>
+        <li>
+          <strong>قلمرو اطلاق:</strong> کاتگوری‌های کانت فقط به پدیده‌ها اطلاق
+          می‌شوند، نه چیز فی نفسه. کاتگوری‌های ارسطو به موجودیت‌ها به طور کلی
+          اطلاق می‌شوند.
+        </li>
+      </ul>
+
+      <h3>چارت کامل کاتگوری‌های فهم ناب:</h3>
+
+      <table>
+        <thead>
+          <tr>
+            <th>عنوان اصلی</th>
+            <th>کاتگوری‌های فرعی</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td rowspan="3">کمیت</td>
+            <td>یگانگی</td>
+          </tr>
+          <tr>
+            <td>کثرت</td>
+          </tr>
+          <tr>
+            <td>تمامی</td>
+          </tr>
+          <tr>
+            <td rowspan="3">کیفیت</td>
+            <td>واقعیت</td>
+          </tr>
+          <tr>
+            <td>نایش / سلب</td>
+          </tr>
+          <tr>
+            <td>کرانمند ساختن</td>
+          </tr>
+          <tr>
+            <td rowspan="3">نسبت</td>
+            <td>گوهر و عَرَض / پایندگی و عَرَضها</td>
+          </tr>
+          <tr>
+            <td>علیت و وابستگی</td>
+          </tr>
+          <tr>
+            <td>همنشینی</td>
+          </tr>
+          <tr>
+            <td rowspan="3">جهت</td>
+            <td>امکان / امکان ناپذیری</td>
+          </tr>
+          <tr>
+            <td>واقعیت / واقعیت ناپذیری</td>
+          </tr>
+          <tr>
+            <td>ضرورت / اتفاقی</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="kant-image-section" id="kant-mindmap-image-section" style="display: none">
+      <h2>نمودار درختی تعاملی فلسفه کانت</h2>
+      <div style="text-align: center; margin-top: 20px">
+        <a href="tree/tree.html" target="_blank" rel="noopener noreferrer" class="fullscreen-link">
+          مشاهده نمودار کامل در صفحه
+        </a>
+      </div>
+      <div class="iframe-container">
+        <iframe src="https://sabaat.ir/kant/tree/tree.html" title="نمودار تعاملی فلسفه کانت" allowfullscreen allow="scripts">
+        </iframe>
+      </div>
+
+
+
+      <p style="
+            text-align: center;
+            font-style: italic;
+            margin-top: 15px;
+            color: #666;
+          ">
+        می‌توانید با استفاده از ماوس در نمودار بالا جابجا شوید، زوم کنید و
+        شاخه‌ها را باز و بسته نمایید.
+      </p>
+    </div>
+  </div>
+
+  <div class="modal" id="detailModal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script>
+    // JavaScript functions to handle interactions
+    function showSection(sectionName) {
+      // Hide all sections
+      const sections = [
+        "chart-section",
+        "mindmap-section",
+        "comparison-section",
+        "kant-detailed-chart-section",
+        "kant-mindmap-image-section",
+      ];
+
+      sections.forEach((section) => {
+        const element = document.getElementById(section);
+        if (element) {
+          element.style.display = "none";
+        }
+      });
+
+      // Show the selected section
+      let targetId;
+      switch (sectionName) {
+        case "chart":
+          targetId = "chart-section";
+          break;
+        case "mindmap":
+          targetId = "mindmap-section";
+          break;
+        case "comparison":
+          targetId = "comparison-section";
+          break;
+        case "kant-detailed-chart":
+          targetId = "kant-detailed-chart-section";
+          break;
+        case "kant-mindmap-image":
+          targetId = "kant-mindmap-image-section";
+          break;
+        default:
+          targetId = "chart-section";
+      }
+
+      const targetElement = document.getElementById(targetId);
+      if (targetElement) {
+        targetElement.style.display = "block";
+      }
+    }
+
+    function showDetails(category) {
+      const modal = document.getElementById("detailModal");
+      const modalContent = document.getElementById("modalContent");
+
+      let content = "";
+
+      switch (category) {
+        case "quantity":
+          content = `
+        <h2 style="color: #e74c3c;">📏 کمیت (Quantity)</h2>
+        <div class="example-text" style="--category-color: #e74c3c;">
+          <h3>وحدت (Unity)</h3>
+          <p>یکپارچه‌سازی کثرت حسی به یک واحد قابل شناخت. مثال: تشخیص یک سگ از میان داده‌های متنوع حسی.</p>
+          
+          <h3>کثرت (Plurality)</h3>
+          <p>شناخت واحد در مجموعه‌ای از موجودیت‌های مشابه. مثال: سگ در میان نژادهای مختلف سگ.</p>
+          
+          <h3>تمامیت (Totality)</h3>
+          <p>در نظر گیری کل یا مجموع کامل. مثال: تصور کل دسته حیوانات خانگی.</p>
+        </div>
+      `;
+          break;
+        case "quality":
+          content = `
+        <h2 style="color: #3498db;">🎨 کیفیت (Quality)</h2>
+        <div class="example-text" style="--category-color: #3498db;">
+          <h3>ایجاب (Reality)</h3>
+          <p>تأیید وجود یک پدیده یا خصوصیت. مثال: تأیید حضور گل در تصویر.</p>
+          
+          <h3>سلب (Negation)</h3>
+          <p>شناخت از طریق نبودن یا عدم وجود. مثال: این گل زرد است، قرمز نیست.</p>
+          
+          <h3>عدول (Limitation)</h3>
+          <p>تعیین محدودیت‌ها و مرزها. مثال: این گیاه تا دمای منفی 5 درجه مقاوم است.</p>
+        </div>
+      `;
+          break;
+        case "relation":
+          content = `
+        <h2 style="color: #2ecc71;">🔗 نسبت (Relation)</h2>
+        <div class="example-text" style="--category-color: #2ecc71;">
+          <h3>جوهر و عرض</h3>
+          <p>ارتباط بین موضوع اصلی و ویژگی‌هایش. مثال: درخت (جوهر) سبز (عرض) است.</p>
+          
+          <h3>علت و معلول</h3>
+          <p>رابطه علیت بین پدیده‌ها. مثال: باران (علت) باعث خیس شدن زمین (معلول) می‌شود.</p>
+          
+          <h3>مشارکت و تبادل</h3>
+          <p>پیوند متقابل بین پدیده‌ها. مثال: رابطه بین گل و زنبور در طبیعت.</p>
+        </div>
+      `;
+          break;
+        case "modality":
+          content = `
+        <h2 style="color: #f39c12;">⚡ جهت (Modality)</h2>
+        <div class="example-text" style="--category-color: #f39c12;">
+          <h3>امکان و عدم امکان</h3>
+          <p>ممکن بودن یا نبودن وقوع یک چیز. مثال: امکان باران در آسمان ابری.</p>
+          
+          <h3>وجود و عدم</h3>
+          <p>تحقق واقعی در جهان. مثال: باران در حال بارید، نه فقط امکان آن.</p>
+          
+          <h3>ضرورت و امکان</h3>
+          <p>شرایط لازم و اجتناب‌ناپذیر. مثال: برای رشد گیاه، نور آفتاب ضروری است.</p>
+        </div>
+      `;
+          break;
+      }
+
+      modalContent.innerHTML = content;
+      modal.style.display = "block";
+    }
+
+    function closeModal() {
+      const modal = document.getElementById("detailModal");
+      modal.style.display = "none";
+    }
+
+    // Close modal when clicking outside of it
+    window.onclick = function (event) {
+      const modal = document.getElementById("detailModal");
+      if (event.target == modal) {
+        modal.style.display = "none";
+      }
+    };
+
+    // Initialize with chart section visible
+    document.addEventListener("DOMContentLoaded", function () {
+      showSection("chart");
+    });
+  </script>
+</body>
+
+</html>

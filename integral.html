@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تحلیل اقتصادی نانوایی با دیفرانسیل و انتگرال</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 20px;
+            background-color: #f4f7f6;
+            color: #333;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .controls,
+        .results {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .charts {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            flex: 2;
+            min-width: 400px;
+        }
+
+        .chart-container {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h2,
+        h3 {
+            color: #00796b;
+            /* Teal color */
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        input[type="number"] {
+            width: calc(100% - 22px);
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+
+        button {
+            background-color: #00796b;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #004d40;
+        }
+
+        .results p {
+            font-size: 1.1em;
+            line-height: 1.6;
+        }
+
+        .results span {
+            font-weight: bold;
+            color: #004d40;
+        }
+    </style>
+</head>
+
+<body>
+    <p class="ng-star-inserted" style="text-align: right;"><strong class="ng-star-inserted"><span
+                class="ng-star-inserted">سناریو: نانوایی "گندم طلایی"</span></strong></p>
+    <p class="ng-star-inserted" style="text-align: right;"><span class="ng-star-inserted">نانوایی گندم طلایی
+            می&zwnj;خواهد
+            بداند تولید چه تعداد نان در روز برایش بیشترین سود را دارد و هزینه&zwnj;هایش چگونه تغییر می&zwnj;کنند.</span>
+    </p>
+    <p class="ng-star-inserted" style="text-align: right;"><strong class="ng-star-inserted"><span
+                class="ng-star-inserted">1. کاربرد دیفرانسیل (مشتق): هزینه نهایی و درآمد نهایی</span></strong></p>
+    <p class="ng-star-inserted" style="text-align: right;"><span class="ng-star-inserted">فرض کنیم تابع هزینه کل (TC)
+            برای
+            تولید&nbsp;</span><span class="inline-code ng-star-inserted">x</span><span
+            class="ng-star-inserted">&nbsp;عدد
+            نان در روز به صورت زیر باشد:</span><br class="ng-star-inserted" /><span
+            class="inline-code ng-star-inserted">TC(x) = 0.1x&sup2; + 2x + 50</span></p>
+    <ul class="ng-star-inserted" style="text-align: right;">
+        <li class="ng-star-inserted">
+            <p class="ng-star-inserted"><span class="inline-code ng-star-inserted">0.1x&sup2;</span><span
+                    class="ng-star-inserted">: هزینه&zwnj;هایی که با افزایش تولید، بیشتر از نسبت مستقیم بالا
+                    می&zwnj;روند
+                    (مثلاً نیاز به کارگر بیشتر در ساعات اضافه کاری).</span></p>
+        </li>
+        <li class="ng-star-inserted">
+            <p class="ng-star-inserted"><span class="inline-code ng-star-inserted">2x</span><span
+                    class="ng-star-inserted">:
+                    هزینه&zwnj;های متغیر مستقیم به ازای هر نان (مثل آرد، خمیر مایه).</span></p>
+        </li>
+        <li class="ng-star-inserted">
+            <p class="ng-star-inserted"><span class="inline-code ng-star-inserted">50</span><span
+                    class="ng-star-inserted">:
+                    هزینه&zwnj;های ثابت روزانه (مثل اجاره مغازه، هزینه اولیه روشن کردن تنور).</span></p>
+        </li>
+    </ul>
+    <p class="ng-star-inserted" style="text-align: right;"><strong class="ng-star-inserted"><span
+                class="ng-star-inserted">الف) هزینه نهایی (Marginal Cost - MC):</span></strong><br
+            class="ng-star-inserted" /><span class="ng-star-inserted">هزینه نهایی یعنی "هزینه تولید یک واحد اضافی". این
+            دقیقاً همان مفهوم مشتق تابع هزینه کل نسبت به تعداد تولید (</span><span
+            class="inline-code ng-star-inserted">x</span><span class="ng-star-inserted">) است.</span><br
+            class="ng-star-inserted" /><span class="inline-code ng-star-inserted">MC(x) = d(TC)/dx = TC'(x)</span><br
+            class="ng-star-inserted" /><span class="inline-code ng-star-inserted">MC(x) = 0.2x + 2</span></p>
+    <ul class="ng-star-inserted" style="text-align: right;">
+        <li class="ng-star-inserted">
+            <p class="ng-star-inserted"><strong class="ng-star-inserted"><span
+                        class="ng-star-inserted">تفسیر:</span></strong></p>
+            <ul class="ng-star-inserted">
+                <li class="ng-star-inserted">
+                    <p class="ng-star-inserted"><span class="ng-star-inserted">اگر نانوایی همین الان 10 عدد نان تولید
+                            کرده
+                            باشد، هزینه تولید نان یازدهم چقدر خواهد بود؟</span><br class="ng-star-inserted" /><span
+                            class="inline-code ng-star-inserted">MC(10) = 0.2(10) + 2 = 2 + 2 = 4</span><span
+                            class="ng-star-inserted">&nbsp;واحد پولی.</span></p>
+                </li>
+                <li class="ng-star-inserted">
+                    <p class="ng-star-inserted"><span class="ng-star-inserted">اگر 50 عدد نان تولید کرده باشد، هزینه
+                            تولید
+                            نان پنجاه و یکم چقدر است؟</span><br class="ng-star-inserted" /><span
+                            class="inline-code ng-star-inserted">MC(50) = 0.2(50) + 2 = 10 + 2 = 12</span><span
+                            class="ng-star-inserted">&nbsp;واحد پولی.</span></p>
+                </li>
+                <li class="ng-star-inserted">
+                    <p class="ng-star-inserted"><strong class="ng-star-inserted"><span
+                                class="ng-star-inserted">نکته:</span></strong><span
+                            class="ng-star-inserted">&nbsp;می&zwnj;بینیم که با افزایش تولید، هزینه تولید هر نان اضافی
+                            بیشتر
+                            می&zwnj;شود (به دلیل جمله&nbsp;</span><span
+                            class="inline-code ng-star-inserted">0.2x</span><span class="ng-star-inserted">). این منطقی
+                            است
+                            چون شاید مجبور شویم مواد اولیه را گران&zwnj;تر بخریم یا کارگر خسته شود و کارایی&zwnj;اش
+                            پایین
+                            بیاید.</span></p>
+                </li>
+            </ul>
+        </li>
+    </ul>
+    <p class="ng-star-inserted" style="text-align: right;"><strong class="ng-star-inserted"><span
+                class="ng-star-inserted">ب) درآمد نهایی (Marginal Revenue - MR) و سود بیشینه:</span></strong><br
+            class="ng-star-inserted" /><span class="ng-star-inserted">فرض کنیم نانوایی هر نان را به قیمت ثابت 10 واحد
+            پولی
+            می&zwnj;فروشد. پس تابع درآمد کل (TR) به صورت زیر است:</span><br class="ng-star-inserted" /><span
+            class="inline-code ng-star-inserted">TR(x) = 10x</span></p>
+    <p class="ng-star-inserted" style="text-align: right;"><span class="ng-star-inserted">درآمد نهایی (MR) یعنی "درآمد
+            حاصل
+            از فروش یک واحد اضافی":</span><br class="ng-star-inserted" /><span
+            class="inline-code ng-star-inserted">MR(x) =
+            d(TR)/dx = TR'(x) = 10</span></p>
+    <p class="ng-star-inserted" style="text-align: right;"><span class="ng-star-inserted">برای بیشینه کردن سود، نانوایی
+            باید
+            تا جایی تولید کند که هزینه تولید یک نان اضافی (MC) برابر با درآمد حاصل از فروش همان نان اضافی (MR) شود.
+            یعنی&nbsp;</span><span class="inline-code ng-star-inserted">MC(x) = MR(x)</span><span
+            class="ng-star-inserted">.</span><br class="ng-star-inserted" /><span
+            class="inline-code ng-star-inserted">0.2x
+            + 2 = 10</span><br class="ng-star-inserted" /><span class="inline-code ng-star-inserted">0.2x = 8</span><br
+            class="ng-star-inserted" /><span class="inline-code ng-star-inserted">x = 8 / 0.2 = 40</span></p>
+    <p class="ng-star-inserted" style="text-align: right;"><span class="ng-star-inserted">پس تولید 40 عدد نان در روز،
+            سود
+            نانوایی را بیشینه می&zwnj;کند.</span></p>
+    <ul class="ng-star-inserted" style="text-align: right;">
+        <li class="ng-star-inserted">
+            <p class="ng-star-inserted"><strong class="ng-star-inserted"><span class="ng-star-inserted">برای دانش
+                        آموز:</span></strong><span class="ng-star-inserted">&nbsp;اگر هزینه تولید نان بعدی کمتر از پولی
+                    باشد
+                    که از فروشش بدست می&zwnj;آورید (</span><span class="inline-code ng-star-inserted">MC &lt;
+                    MR</span><span class="ng-star-inserted">)، خب تولیدش به صرفه است! اگر هزینه تولید نان بعدی بیشتر از
+                    درآمدش باشد
+                    (</span><span class="inline-code ng-star-inserted">MC &gt; MR</span><span
+                    class="ng-star-inserted">)،
+                    دیگر تولید نکنید. نقطه بهینه جایی است که این دو برابر شوند.</span></p>
+        </li>
+    </ul>
+    <p class="ng-star-inserted" style="text-align: right;"><strong class="ng-star-inserted"><span
+                class="ng-star-inserted">2. کاربرد انتگرال: هزینه کل از روی هزینه نهایی</span></strong></p>
+    <p class="ng-star-inserted" style="text-align: right;"><span class="ng-star-inserted">حالا فرض کنیم ما فقط تابع
+            هزینه
+            نهایی&nbsp;</span><span class="inline-code ng-star-inserted">MC(x) = 0.2x + 2</span><span
+            class="ng-star-inserted">&nbsp;را می&zwnj;دانیم و می&zwnj;خواهیم تابع هزینه کل (TC) را پیدا کنیم. همچنین
+            می&zwnj;دانیم که هزینه&zwnj;های ثابت (وقتی هیچ نانی تولید نمی&zwnj;شود،&nbsp;</span><span
+            class="inline-code ng-star-inserted">x=0</span><span class="ng-star-inserted">) برابر 50 واحد پولی
+            است.</span>
+    </p>
+    <p class="ng-star-inserted" style="text-align: right;"><span class="ng-star-inserted">انتگرال، عمل عکس مشتق است. پس
+            با
+            انتگرال&zwnj;گیری از تابع هزینه نهایی، می&zwnj;توانیم تابع هزینه کل را بدست آوریم:</span><br
+            class="ng-star-inserted" /><span class="inline-code ng-star-inserted">TC(x) = &int; MC(x) dx = &int; (0.2x +
+            2)
+            dx</span><br class="ng-star-inserted" /><span class="inline-code ng-star-inserted">TC(x) = 0.2 * (x&sup2;/2)
+            +
+            2x + C</span><br class="ng-star-inserted" /><span class="inline-code ng-star-inserted">TC(x) = 0.1x&sup2; +
+            2x +
+            C</span></p>
+    <p class="ng-star-inserted" style="text-align: right;"><span class="ng-star-inserted">در اینجا&nbsp;</span><span
+            class="inline-code ng-star-inserted">C</span><span class="ng-star-inserted">&nbsp;ثابت انتگرال&zwnj;گیری
+            است. ما
+            می&zwnj;دانیم که وقتی&nbsp;</span><span class="inline-code ng-star-inserted">x=0</span><span
+            class="ng-star-inserted">&nbsp;(هیچ نانی تولید نمی&zwnj;شود)، هزینه کل برابر هزینه ثابت یعنی 50
+            است.</span><br class="ng-star-inserted" /><span class="inline-code ng-star-inserted">TC(0) = 0.1(0)&sup2; +
+            2(0) + C =
+            50</span><br class="ng-star-inserted" /><span class="inline-code ng-star-inserted">C = 50</span></p>
+    <p class="ng-star-inserted" style="text-align: right;"><span class="ng-star-inserted">پس تابع هزینه کل همان تابع
+            اولیه
+            شد:</span><br class="ng-star-inserted" /><span class="inline-code ng-star-inserted">TC(x) = 0.1x&sup2; + 2x
+            +
+            50</span></p>
+    <p class="ng-star-inserted" style="text-align: right;"><strong class="ng-star-inserted"><span
+                class="ng-star-inserted">الف) محاسبه تغییر در هزینه کل:</span></strong><br
+            class="ng-star-inserted" /><span class="ng-star-inserted">اگر نانوایی بخواهد تولید خود را از 10 نان به 20
+            نان افزایش دهد، چقدر به هزینه&zwnj;هایش
+            اضافه می&zwnj;شود؟</span><br class="ng-star-inserted" /><span class="ng-star-inserted">می&zwnj;توانیم از
+            انتگرال
+            معین استفاده کنیم:</span><br class="ng-star-inserted" /><span class="ng-star-inserted">هزینه اضافی
+            =&nbsp;</span><span class="inline-code ng-star-inserted">&int; (از 10 تا 20) MC(x) dx = &int; (از 10 تا 20)
+            (0.2x + 2) dx</span><br class="ng-star-inserted" /><span class="inline-code ng-star-inserted">= [0.1x&sup2;
+            +
+            2x] (از 10 تا 20)</span><br class="ng-star-inserted" /><span class="inline-code ng-star-inserted">=
+            (0.1(20)&sup2; + 2(20)) - (0.1(10)&sup2; + 2(10))</span><br class="ng-star-inserted" /><span
+            class="inline-code ng-star-inserted">= (0.1 * 400 + 40) - (0.1 * 100 + 20)</span><br
+            class="ng-star-inserted" /><span class="inline-code ng-star-inserted">= (40 + 40) - (10 + 20)</span><br
+            class="ng-star-inserted" /><span class="inline-code ng-star-inserted">= 80 - 30 = 50</span><span
+            class="ng-star-inserted">&nbsp;واحد پولی.</span></p>
+    <ul class="ng-star-inserted" style="text-align: right;">
+        <li class="ng-star-inserted">
+            <p class="ng-star-inserted"><strong class="ng-star-inserted"><span class="ng-star-inserted">تفسیر برای دانش
+                        آموز:</span></strong><span class="ng-star-inserted">&nbsp;انتگرال هزینه نهایی، جمع تمام
+                    هزینه&zwnj;های کوچک تولید هر نان اضافی در یک بازه مشخص است. این به ما می&zwnj;گوید که اگر بخواهیم
+                    تولیدمان را از یک مقدار به مقدار دیگر برسانیم، چقدر باید بیشتر هزینه کنیم.</span></p>
+        </li>
+    </ul>
+    <p class="ng-star-inserted" style="text-align: right;">&nbsp;</p>
+    <ul class="ng-star-inserted" style="text-align: right;">
+        <li class="ng-star-inserted">
+            <p class="ng-star-inserted"><strong class="ng-star-inserted"><span class="ng-star-inserted">دیفرانسیل
+                        (مشتق):</span></strong><span class="ng-star-inserted">&nbsp;به ما کمک می&zwnj;کند "نرخ تغییرات
+                    لحظه&zwnj;ای" را بفهمیم. در اقتصاد، مفاهیمی مثل "هزینه نهایی" (هزینه تولید یک کالای بیشتر) یا "درآمد
+                    نهایی" (درآمد از فروش یک کالای بیشتر) با مشتق محاسبه می&zwnj;شوند. این به تصمیم&zwnj;گیری برای "آیا
+                    تولید واحد بعدی به صرفه است یا نه؟" کمک می&zwnj;کند و برای پیدا کردن نقطه سود بیشینه حیاتی
+                    است.</span>
+            </p>
+        </li>
+        <li class="ng-star-inserted">
+            <p class="ng-star-inserted"><strong class="ng-star-inserted"><span
+                        class="ng-star-inserted">انتگرال:</span></strong><span class="ng-star-inserted">&nbsp;به ما کمک
+                    می&zwnj;کند "اثر تجمعی" تغییرات را محاسبه کنیم. اگر ما نرخ تغییرات (مثل هزینه نهایی) را داشته باشیم،
+                    با
+                    انتگرال می&zwnj;توانیم به مقدار کلی (مثل هزینه کل) برسیم. همچنین برای محاسبه مجموع تغییرات در یک
+                    بازه
+                    (مثلاً چقدر هزینه اضافه می&zwnj;شود اگر تولید را از 10 به 20 واحد برسانیم) کاربرد دارد.</span></p>
+        </li>
+    </ul>
+    <p class="ng-star-inserted" style="text-align: right;"><span class="ng-star-inserted">این مثال نانوایی نشان
+            می&zwnj;دهد
+            که چگونه مفاهیم به ظاهر انتزاعی حساب دیفرانسیل و انتگرال، ابزارهای قدرتمندی برای تحلیل مسائل واقعی اقتصادی و
+            تصمیم&zwnj;گیری&zwnj;های هوشمندانه در کسب و کار هستند.</span></p>
+    <h1>تحلیل اقتصادی تعاملی نانوایی "گندم طلایی"</h1>
+    <p>در این شبیه‌سازی، تابع هزینه کل (TC) به صورت <strong>TC(x) = ax² + bx + c</strong> است و هر نان به قیمت ثابت
+        <strong>p</strong> فروخته می‌شود. x تعداد نان تولیدی است.
+    </p>
+
+    <div class="container">
+        <div class="controls">
+            <h3>پارامترهای هزینه و قیمت:</h3>
+            <label for="paramA">ضریب a (در ax²):</label>
+            <input type="number" id="paramA" value="0.1" step="0.01">
+
+            <label for="paramB">ضریب b (در bx):</label>
+            <input type="number" id="paramB" value="2" step="0.1">
+
+            <label for="paramC">هزینه ثابت c:</label>
+            <input type="number" id="paramC" value="50" step="1">
+
+            <label for="price">قیمت فروش هر نان (p):</label>
+            <input type="number" id="price" value="10" step="0.5">
+
+            <button onclick="updateSimulation()">به روز رسانی نمودار و محاسبات</button>
+        </div>
+
+        <div class="results">
+            <h3>نتایج کلیدی:</h3>
+            <p>تعداد تولید بهینه (جایی که MC = MR): <span id="optimalX"></span> نان</p>
+            <p>هزینه نهایی در نقطه بهینه (MC): <span id="mcAtOptimalX"></span> هزار تومان</p>
+            <p>درآمد نهایی در نقطه بهینه (MR): <span id="mrAtOptimalX"></span> هزار تومان</p>
+            <p>سود بیشینه: <span id="maxProfit"></span> هزار تومان</p>
+            <p>هزینه کل در نقطه بهینه: <span id="tcAtOptimalX"></span> هزار تومان</p>
+            <p>درآمد کل در نقطه بهینه: <span id="trAtOptimalX"></span> هزار تومان</p>
+            <div id="message" style="color: red; margin-top:10px;"></div>
+        </div>
+    </div>
+
+    <div class="charts">
+        <div class="chart-container">
+            <h3>نمودار هزینه کل (TC) و درآمد کل (TR)</h3>
+            <canvas id="tcTrChart"></canvas>
+        </div>
+        <div class="chart-container">
+            <h3>نمودار هزینه نهایی (MC) و درآمد نهایی (MR)</h3>
+            <canvas id="mcMrChart"></canvas>
+        </div>
+        <div class="chart-container">
+            <h3>نمودار سود (Profit)</h3>
+            <canvas id="profitChart"></canvas>
+        </div>
+    </div>
+
+    <script>
+        let tcTrChartInstance, mcMrChartInstance, profitChartInstance;
+        const MAX_X_RANGE = 150; // حداکثر تعداد تولید برای نمایش در نمودار
+
+        function TC(x, a, b, c) {
+            return a * x * x + b * x + c;
+        }
+
+        function MC(x, a, b) {
+            return 2 * a * x + b; // مشتق TC
+        }
+
+        function TR(x, p) {
+            return p * x;
+        }
+
+        function MR(p) {
+            return p; // مشتق TR (اگر قیمت ثابت باشد)
+        }
+
+        function Profit(x, a, b, c, p) {
+            return TR(x, p) - TC(x, a, b, c);
+        }
+
+        function updateSimulation() {
+            const a = parseFloat(document.getElementById('paramA').value);
+            const b = parseFloat(document.getElementById('paramB').value);
+            const c = parseFloat(document.getElementById('paramC').value);
+            const p = parseFloat(document.getElementById('price').value);
+            const messageDiv = document.getElementById('message');
+            messageDiv.textContent = '';
+
+
+            if (a <= 0) {
+                messageDiv.textContent = "ضریب 'a' باید بزرگتر از صفر باشد تا نقطه بیشینه سود معنی‌دار باشد (برای داشتن منحنی هزینه نهایی صعودی).";
+                // Clear results if 'a' is not valid for this specific optimization
+                document.getElementById('optimalX').textContent = 'نامشخص';
+                document.getElementById('mcAtOptimalX').textContent = 'نامشخص';
+                document.getElementById('mrAtOptimalX').textContent = 'نامشخص';
+                document.getElementById('maxProfit').textContent = 'نامشخص';
+                document.getElementById('tcAtOptimalX').textContent = 'نامشخص';
+                document.getElementById('trAtOptimalX').textContent = 'نامشخص';
+            }
+
+
+            // محاسبه نقطه بهینه تولید (جایی که MC = MR)
+            // MR = p
+            // MC = 2ax + b
+            // p = 2ax + b  => 2ax = p - b => x = (p - b) / (2a)
+            let optimalX = 0;
+            if (a > 0) { // برای اینکه مخرج صفر نشود و منحنی MC صعودی باشد
+                optimalX = (p - b) / (2 * a);
+                if (optimalX < 0) optimalX = 0; // تولید نمی‌تواند منفی باشد
+            } else if (a === 0) { // اگر تابع هزینه خطی باشد TC = bx + c => MC = b
+                if (p > b) {
+                    optimalX = MAX_X_RANGE; // تمایل به تولید بی‌نهایت (در عمل محدودیت وجود دارد)
+                    messageDiv.textContent = "با هزینه نهایی ثابت و کمتر از قیمت، سود با افزایش تولید، بیشتر می‌شود. نقطه بهینه خاصی روی نمودار MC=MR وجود ندارد.";
+                } else if (p <= b) {
+                    optimalX = 0; // اگر قیمت کمتر یا مساوی هزینه نهایی ثابت باشد، تولید به صرفه نیست.
+                    messageDiv.textContent = "قیمت فروش کمتر یا مساوی هزینه نهایی ثابت است. تولید سودآور نیست.";
+                }
+            } else { // a < 0
+                optimalX = 0; // حالت غیر معمول برای تابع هزینه در این زمینه
+            }
+
+
+            optimalX = Math.max(0, optimalX); // تولید نمی‌تواند منفی باشد
+            optimalX = Math.min(optimalX, MAX_X_RANGE); // محدود کردن به رنج نمودار
+
+            const mcAtOptimal = MC(optimalX, a, b);
+            const mrAtOptimal = MR(p); // که همان p است
+            const maxProfitVal = Profit(optimalX, a, b, c, p);
+            const tcAtOptimal = TC(optimalX, a, b, c);
+            const trAtOptimal = TR(optimalX, p);
+
+            if (a > 0) {
+                document.getElementById('optimalX').textContent = optimalX.toFixed(2);
+                document.getElementById('mcAtOptimalX').textContent = mcAtOptimal.toFixed(2);
+                document.getElementById('mrAtOptimalX').textContent = mrAtOptimal.toFixed(2);
+                document.getElementById('maxProfit').textContent = maxProfitVal.toFixed(2);
+                document.getElementById('tcAtOptimalX').textContent = tcAtOptimal.toFixed(2);
+                document.getElementById('trAtOptimalX').textContent = trAtOptimal.toFixed(2);
+            } else if (a === 0) {
+                document.getElementById('optimalX').textContent = (p > b) ? `بیشتر از ${MAX_X_RANGE} (تئوری)` : '0';
+                document.getElementById('mcAtOptimalX').textContent = b.toFixed(2); // MC is constant
+                document.getElementById('mrAtOptimalX').textContent = p.toFixed(2);
+                document.getElementById('maxProfit').textContent = (p > b) ? 'در حال افزایش' : Profit(0, a, b, c, p).toFixed(2); // Profit at 0 if not profitable
+                document.getElementById('tcAtOptimalX').textContent = (p > b) ? TC(MAX_X_RANGE, a, b, c).toFixed(2) + ' (در سقف نمودار)' : TC(0, a, b, c).toFixed(2);
+                document.getElementById('trAtOptimalX').textContent = (p > b) ? TR(MAX_X_RANGE, p).toFixed(2) + ' (در سقف نمودار)' : TR(0, p).toFixed(2);
+            }
+
+
+            const labels = [];
+            const tcData = [];
+            const trData = [];
+            const mcData = [];
+            const mrData = [];
+            const profitData = [];
+
+            let dynamicMaxX = Math.max(10, Math.min(MAX_X_RANGE, optimalX > 0 ? optimalX * 2 : 50));
+            if (a === 0 && p > b) dynamicMaxX = MAX_X_RANGE;
+
+
+            for (let x = 0; x <= dynamicMaxX; x += dynamicMaxX / 50) { // تعداد نقاط نمودار
+                labels.push(x.toFixed(1));
+                tcData.push(TC(x, a, b, c));
+                trData.push(TR(x, p));
+                mcData.push(MC(x, a, b));
+                mrData.push(MR(p));
+                profitData.push(Profit(x, a, b, c, p));
+            }
+
+            // نمودار TC و TR
+            if (tcTrChartInstance) tcTrChartInstance.destroy();
+            const tcTrCtx = document.getElementById('tcTrChart').getContext('2d');
+            tcTrChartInstance = new Chart(tcTrCtx, {
+                type: 'line',
+                data: {
+                    labels: labels,
+                    datasets: [
+                        {
+                            label: 'هزینه کل (TC)',
+                            data: tcData,
+                            borderColor: 'red',
+                            tension: 0.1,
+                            fill: false
+                        },
+                        {
+                            label: 'درآمد کل (TR)',
+                            data: trData,
+                            borderColor: 'green',
+                            tension: 0.1,
+                            fill: false
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    scales: {
+                        x: { title: { display: true, text: 'تعداد نان (x)' } },
+                        y: { title: { display: true, text: 'مقدار (هزار تومان)' } }
+                    },
+                    plugins: {
+                        tooltip: {
+                            callbacks: {
+                                label: function (context) {
+                                    let label = context.dataset.label || '';
+                                    if (label) {
+                                        label += ': ';
+                                    }
+                                    if (context.parsed.y !== null) {
+                                        label += context.parsed.y.toFixed(2) + ' هزار تومان';
+                                    }
+                                    return label;
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+
+            // نمودار MC و MR
+            if (mcMrChartInstance) mcMrChartInstance.destroy();
+            const mcMrCtx = document.getElementById('mcMrChart').getContext('2d');
+            mcMrChartInstance = new Chart(mcMrCtx, {
+                type: 'line',
+                data: {
+                    labels: labels,
+                    datasets: [
+                        {
+                            label: 'هزینه نهایی (MC)',
+                            data: mcData,
+                            borderColor: 'orange',
+                            tension: 0.1,
+                            fill: false
+                        },
+                        {
+                            label: 'درآمد نهایی (MR)',
+                            data: mrData,
+                            borderColor: 'blue',
+                            tension: 0.1,
+                            fill: false,
+                            borderDash: [5, 5] // خط چین برای MR
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    scales: {
+                        x: { title: { display: true, text: 'تعداد نان (x)' } },
+                        y: { title: { display: true, text: 'مقدار (هزار تومان)' } }
+                    },
+                    plugins: {
+                        tooltip: {
+                            callbacks: {
+                                label: function (context) {
+                                    let label = context.dataset.label || '';
+                                    if (label) {
+                                        label += ': ';
+                                    }
+                                    if (context.parsed.y !== null) {
+                                        label += context.parsed.y.toFixed(2) + ' هزار تومان';
+                                    }
+                                    return label;
+                                }
+                            }
+                        },
+                        annotation: (a > 0 && optimalX > 0 && optimalX <= dynamicMaxX) ? { // فقط اگر نقطه بهینه معتبر و در محدوده باشد
+                            annotations: {
+                                point1: {
+                                    type: 'point',
+                                    xValue: optimalX.toFixed(1),
+                                    yValue: mcAtOptimal,
+                                    backgroundColor: 'rgba(0, 0, 0, 0.8)',
+                                    radius: 6,
+                                    label: {
+                                        content: `نقطه بهینه (${optimalX.toFixed(1)}, ${mcAtOptimal.toFixed(1)})`,
+                                        enabled: true,
+                                        position: 'top'
+                                    }
+                                }
+                            }
+                        } : {}
+                    }
+                }
+            });
+
+            // نمودار سود
+            if (profitChartInstance) profitChartInstance.destroy();
+            const profitCtx = document.getElementById('profitChart').getContext('2d');
+            profitChartInstance = new Chart(profitCtx, {
+                type: 'line',
+                data: {
+                    labels: labels,
+                    datasets: [
+                        {
+                            label: 'سود (Profit)',
+                            data: profitData,
+                            borderColor: 'purple',
+                            tension: 0.1,
+                            fill: true,
+                            backgroundColor: 'rgba(128,0,128,0.1)'
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    scales: {
+                        x: { title: { display: true, text: 'تعداد نان (x)' } },
+                        y: { title: { display: true, text: 'مقدار سود (هزار تومان)' } }
+                    },
+                    plugins: {
+                        tooltip: {
+                            callbacks: {
+                                label: function (context) {
+                                    let label = context.dataset.label || '';
+                                    if (label) {
+                                        label += ': ';
+                                    }
+                                    if (context.parsed.y !== null) {
+                                        label += context.parsed.y.toFixed(2) + ' هزار تومان';
+                                    }
+                                    return label;
+                                }
+                            }
+                        },
+                        annotation: (a > 0 && optimalX > 0 && optimalX <= dynamicMaxX) ? {
+                            annotations: {
+                                maxProfitPoint: {
+                                    type: 'point',
+                                    xValue: optimalX.toFixed(1),
+                                    yValue: maxProfitVal,
+                                    backgroundColor: 'rgba(0,0,0,0.8)',
+                                    radius: 6,
+                                    label: {
+                                        content: `سود بیشینه: ${maxProfitVal.toFixed(1)} در x=${optimalX.toFixed(1)}`,
+                                        enabled: true,
+                                        position: 'top'
+                                    }
+                                }
+                            }
+                        } : {}
+                    }
+                }
+            });
+        }
+
+        // اجرای اولیه با مقادیر پیش فرض
+        document.addEventListener('DOMContentLoaded', function () {
+            // برای Chart.js 3.x به بالا، پلاگین annotation باید جداگانه رجیستر شود
+            // اما در این مثال ساده و با استفاده از CDN ممکن است به طور خودکار بخشی از آن فعال باشد
+            // یا برای annotation پیشرفته نیاز به کتابخانه 'chartjs-plugin-annotation' باشد.
+            // برای سادگی، از قابلیت‌های داخلی‌تر (مثل point) استفاده می‌کنیم.
+            // اگر annotation کار نکرد، ممکن است نیاز به افزودن کتابخانه کامل آن و رجیستر کردنش باشد.
+            // Chart.register(ChartGeo.ChoroplethController, ChartGeo.ProjectionScale, ChartGeo.ColorScale, ChartGeo.GeoFeature);
+            // در اینجا، ما از پلاگین annotation خاصی استفاده نمی‌کنیم، بلکه تلاش می‌کنیم با گزینه‌های موجود نقطه را نشان دهیم.
+            // برای نمایش دقیق نقطه تقاطع MC و MR با برچسب، ممکن است نیاز به سفارشی‌سازی بیشتر یا استفاده از پلاگین annotation باشد.
+            // در نسخه فعلی Chart.js (مثلا 4.x)، annotation یک پلاگین جداگانه است.
+            // به دلیل سادگی، من نقطه را روی نمودار سود برجسته می‌کنم و مقادیر را در متن نمایش می‌دهم.
+
+            updateSimulation();
+        });
+    </script>
+</body>
+
+</html>

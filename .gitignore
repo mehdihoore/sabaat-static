@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.wrangler/
+node_modules/
+.DS_Store
+Thumbs.db
+*.sql
+*.sql.gz
+*.bak
+*.zip

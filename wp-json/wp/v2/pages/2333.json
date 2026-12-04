@@ -1,0 +1,126 @@
+<div id="gemini-chat-history-exp" style="background-color: #f1f1f1; padding: 10px; border-radius: 10px; margin-bottom: 20px;"></div><form id="gemini-ai-form-exp" method="post" style="display: flex; flex-direction: column; gap: 10px;"><textarea id="gemini_user_prompt_exp" name="gemini_user_prompt_exp" rows="4" cols="50" placeholder="پرسش خلاقانه خود را اینجا بنویسید ..." style="padding: 10px; border-radius: 5px; border: 1px solid #ccc;"></textarea><input type="submit" value="ثبت" style="background-color: #FF6B6B; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer;"></form>
+  
+   <script>
+    document.addEventListener("DOMContentLoaded", function () {
+    const form = document.getElementById("gemini-ai-form-exp");
+    const submitButton = form.querySelector("input[type=submit]");
+    const originalButtonText = submitButton.value;
+    const loadingButtonText = "در حال پردازش...";
+    const loadingIcon = "↑";
+
+    // Function to detect if the text is in Persian or Arabic (RTL)
+    function isRTL(text) {
+        const persianCharPattern = /[\u0600-\u06FF]/;
+        return persianCharPattern.test(text);
+    }
+
+    // Function to calculate the number of hours until midnight
+    function calculateHoursUntilReset() {
+        const currentDateTime = new Date();
+        const resetDateTime = new Date();
+        resetDateTime.setHours(24, 0, 0, 0); // Midnight
+        const diffMilliseconds = resetDateTime - currentDateTime;
+        return Math.ceil(diffMilliseconds / (1000 * 60 * 60));
+    }
+
+    // Function to format and style the AI response based on text direction
+    function formatResponse(text) {
+        const direction = isRTL(text) ? "rtl" : "ltr";
+        const alignment = isRTL(text) ? "right" : "left";
+
+        // Markdown-like formatting
+        text = text.replace(/\*\*\*(.*?)\*\*\*/g, "<strong><em>$1</em></strong>");
+        text = text.replace(/\*\*(.*?)\*\*/g, "<strong>$1</strong>");
+        text = text.replace(/\*(.*?)\*/g, "<em>$1</em>");
+
+        // Handling list items
+        text = text.replace(/^\s*\*\s+(.*)$/gm, "<li>$1</li>");
+        if (text.includes("<li>")) {
+            text = text.replace(/(<li>.*?<\/li>)/gms, "<ul>$1</ul>");
+        }
+
+        // Convert paragraphs
+        text = text.replace(/\n\s*\n/g, "</p><p>");
+
+        return `<p style="direction:${direction}; text-align:${alignment};">${text}</p>`;
+    }
+
+    form.addEventListener("submit", async function (event) {
+        event.preventDefault();
+
+        // Show loading state
+        submitButton.value = loadingButtonText;
+        submitButton.style.backgroundColor = "#cccccc";
+        submitButton.disabled = true;
+
+        const userPrompt = document.getElementById("gemini_user_prompt_exp").value; // Fixed ID
+        const historyDiv = document.getElementById("gemini-chat-history-exp");
+
+        // Display user query
+        const userQuery = document.createElement("div");
+        userQuery.innerHTML = "<strong>شما:</strong> " + userPrompt;
+        userQuery.style.marginBottom = "10px";
+        userQuery.style.padding = "10px";
+        userQuery.style.borderRadius = "5px";
+        userQuery.style.backgroundColor = "#e0f7fa";
+        userQuery.style.textAlign = "right";
+        userQuery.style.direction = "rtl";
+        historyDiv.appendChild(userQuery);
+
+        try {
+            // Send the request to the server
+            const response = await fetch(window.location.href, {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/x-www-form-urlencoded",
+                },
+                body: new URLSearchParams({
+                    "gemini_user_prompt_exp": userPrompt,
+                }),
+            });
+
+            const responseText = await response.text();
+            const responseDiv = document.createElement("div");
+
+            // Handle query limit
+            if (responseText.includes("max_queries_reached")) {
+                const hoursUntilReset = calculateHoursUntilReset();
+                responseDiv.innerHTML = `<strong>ثبات:</strong> شما به حداکثر تعداد پرسش‌های مجاز رسیده‌اید. لطفاً ${hoursUntilReset} ساعت دیگر دوباره امتحان کنید.`;
+            } else {
+                // Parse the AI response
+                const aiResponseMatch = responseText.match(/\{"response":"(.*?)"\}/);
+
+                if (aiResponseMatch) {
+                    const result = JSON.parse(aiResponseMatch[0]);
+                    const formattedResponse = formatResponse(result.response);
+                    responseDiv.innerHTML = "<strong>ثبات:</strong> " + (formattedResponse || "متأسفم، پاسخی دریافت نکردم. لطفاً دوباره تلاش کنید.");
+                } else {
+                    responseDiv.innerHTML = "<strong>ثبات:</strong> مشکلی در دریافت پاسخ رخ داد.";
+                }
+            }
+
+            responseDiv.style.marginBottom = "10px";
+            responseDiv.style.padding = "10px";
+            responseDiv.style.borderRadius = "5px";
+            responseDiv.style.backgroundColor = "#e8f5e9";
+            historyDiv.appendChild(responseDiv);
+        } catch (error) {
+            const responseDiv = document.createElement("div");
+            responseDiv.innerHTML = "<strong>ثبات:</strong> مشکلی در ارتباط با سرور پیش آمد.";
+            responseDiv.style.direction = "rtl";
+            responseDiv.style.marginBottom = "10px";
+            responseDiv.style.padding = "10px";
+            responseDiv.style.borderRadius = "5px";
+            responseDiv.style.backgroundColor = "#e8f5e9";
+            historyDiv.appendChild(responseDiv);
+        } finally {
+            submitButton.value = originalButtonText;
+            submitButton.style.backgroundColor = "";
+            submitButton.disabled = false;
+            document.getElementById("gemini_user_prompt_exp").value = "";
+        }
+    });
+});
+
+    </script>
+    {"id":2333,"date":"2024-12-06T15:23:05","date_gmt":"2024-12-06T15:23:05","guid":{"rendered":"https:\/\/sabaat.ir\/?page_id=2333"},"modified":"2024-12-06T18:38:44","modified_gmt":"2024-12-06T18:38:44","slug":"sachat","status":"publish","type":"page","link":"https:\/\/sabaat.ir\/sachat\/","title":{"rendered":"\u062e\u0648\u062f\u06cc\u0627\u0631 \u0633\u0627\u0628\u0627\u0637"},"content":{"rendered":"\n<div class=\"wp-block-cover\" style=\"min-height:129px;aspect-ratio:unset;\"><span aria-hidden=\"true\" class=\"wp-block-cover__background has-background-dim\"><\/span><img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"1024\" class=\"wp-block-cover__image-background wp-image-2340\" alt=\"\" src=\"https:\/\/sabaat.ir\/chipsylr\/2024\/12\/symbol.webp\" data-object-fit=\"cover\" srcset=\"https:\/\/sabaat.ir\/chipsylr\/2024\/12\/symbol.webp 1024w, https:\/\/sabaat.ir\/chipsylr\/2024\/12\/symbol-300x300.webp 300w, https:\/\/sabaat.ir\/chipsylr\/2024\/12\/symbol-150x150.webp 150w, https:\/\/sabaat.ir\/chipsylr\/2024\/12\/symbol-768x768.webp 768w\" sizes=\"auto, (max-width: 1024px) 100vw, 1024px\" \/><div class=\"wp-block-cover__inner-container is-layout-flow wp-block-cover-is-layout-flow\">\n<p class=\"wp-block-paragraph\">\u06af\u0641\u062a\u06af\u0648 \u0628\u0627 \u062b\u0628\u0627\u062a<\/p>\n<\/div><\/div>\n\n\n\n<p class=\"wp-block-paragraph\"><\/p>\n\n\n\n<p class=\"wp-block-paragraph\"><\/p>\n","protected":false},"excerpt":{"rendered":"","protected":false},"author":1,"featured_media":0,"parent":0,"menu_order":0,"comment_status":"closed","ping_status":"closed","template":"","meta":{"_acf_changed":false,"advanced_seo_description":"","jetpack_seo_html_title":"","jetpack_seo_noindex":false,"jetpack_seo_schema_type":"","_kadence_starter_templates_imported_post":false,"_kad_post_transparent":"","_kad_post_title":"","_kad_post_layout":"","_kad_post_sidebar_id":"","_kad_post_content_style":"","_kad_post_vertical_padding":"","_kad_post_feature":"","_kad_post_feature_position":"","_kad_post_header":false,"_kad_post_footer":false,"_kad_post_classname":"","_jetpack_hide_featured_image":false,"_jetpack_featured_image_duplicate_dismissed":0,"footnotes":""},"project-control":[],"class_list":["post-2333","page","type-page","status-publish","hentry"],"acf":[],"jetpack_sharing_enabled":true,"_links":{"self":[{"href":"https:\/\/sabaat.ir\/wp-json\/wp\/v2\/pages\/2333","targetHints":{"allow":["GET"]}}],"collection":[{"href":"https:\/\/sabaat.ir\/wp-json\/wp\/v2\/pages"}],"about":[{"href":"https:\/\/sabaat.ir\/wp-json\/wp\/v2\/types\/page"}],"author":[{"embeddable":true,"href":"https:\/\/sabaat.ir\/wp-json\/wp\/v2\/users\/1"}],"replies":[{"embeddable":true,"href":"https:\/\/sabaat.ir\/wp-json\/wp\/v2\/comments?post=2333"}],"version-history":[{"count":6,"href":"https:\/\/sabaat.ir\/wp-json\/wp\/v2\/pages\/2333\/revisions"}],"predecessor-version":[{"id":2342,"href":"https:\/\/sabaat.ir\/wp-json\/wp\/v2\/pages\/2333\/revisions\/2342"}],"wp:attachment":[{"href":"https:\/\/sabaat.ir\/wp-json\/wp\/v2\/media?parent=2333"}],"wp:term":[{"taxonomy":"project-control","embeddable":true,"href":"https:\/\/sabaat.ir\/wp-json\/wp\/v2\/project-control?post=2333"}],"curies":[{"name":"wp","href":"https:\/\/api.w.org\/{rel}","templated":true}]}}
